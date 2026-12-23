@@ -9,4 +9,3 @@ ressource: School of SRE, Package Management | https://linkedin.github.io/school
 ressource: Linux Upskill Challenge, Day 15 - Deeper into repositories… | https://linuxupskillchallenge.org/15/ | anglais | exercice | CC BY
 ressource: tldr, apt | https://github.com/tldr-pages/tldr/blob/main/pages.fr/linux/apt.md | français | exemples | CC BY
 ressource: Wikipédia, Gestionnaire de paquets | https://fr.wikipedia.org/wiki/Gestionnaire_de_paquets | français | article | CC BY-SA
-ressource: ArchWiki, Pacman/Rosetta | https://wiki.archlinux.org/title/Pacman/Rosetta | anglais | référence | GNU FDL

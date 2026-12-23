@@ -7,5 +7,5 @@ ressource: Cahier de l'administrateur Debian, X.509 certificates | https://debia
 ressource: Computer Networking, UCLouvain, Transport Layer Security | https://beta.computer-networking.info/syllabus/default/protocols/tls.html | anglais | cours | CC BY-SA
 ressource: Rosetta Code, HTTPS | https://rosettacode.org/wiki/HTTPS | anglais | exemples | GNU FDL
 ressource: Wikipédia, Transport Layer Security | https://fr.wikipedia.org/wiki/Transport_Layer_Security | français | article | CC BY-SA
-ressource: Wikipédia, Certificat électronique | https://fr.wikipedia.org/wiki/Certificat_%C3%A9lectronique | français | article | CC BY-SA
+ressource: Wikipédia, La pièce d'identité d'un site | https://fr.wikipedia.org/wiki/Certificat_%C3%A9lectronique | français | article | CC BY-SA
 ressource: MDN, Transport Layer Security (TLS) | https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Transport_Layer_Security | anglais | référence | CC BY-SA
