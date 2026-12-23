@@ -1,0 +1,16 @@
+titre: Trouver l'erreur dans un script
+genre: liens
+
+ressource: Linux Goffinet, Débogage de script | https://linux.goffinet.org/administration/scripts-shell/#d%C3%A9boggage-de-script | français | cours | CC BY-SA
+ressource: Wikilivres, Problèmes connus | https://fr.wikibooks.org/wiki/Programmation_Bash/Probl%C3%A8mes_connus | français | cours | CC BY-SA
+ressource: Bash Guide for Beginners, Debugging Bash scripts | https://tldp.org/LDP/Bash-Beginners-Guide/html/sect_02_03.html | anglais | cours | BSD
+ressource: Wikibooks, Debugging and signal handling | https://en.wikibooks.org/wiki/Bourne_Shell_Scripting/Debugging_and_signal_handling | anglais | cours | CC BY-SA
+ressource: Advanced Bash-Scripting Guide, Debugging | https://tldp.org/LDP/abs/html/debugging.html | anglais | cours | domaine public
+ressource: Advanced Bash-Scripting Guide, Gotchas | https://tldp.org/LDP/abs/html/gotchas.html | anglais | cours | domaine public
+ressource: bash-handbook, Debugging | https://github.com/denysdovhan/bash-handbook#debugging | anglais | cours | CC BY
+ressource: Exercism, Gestion des erreurs | https://exercism.org/fr/tracks/bash/exercises/error-handling | français | exercice | MIT
+ressource: Bash Guide for Beginners, Exercises on scripts | https://tldp.org/LDP/Bash-Beginners-Guide/html/sect_02_06.html | anglais | exercice | BSD
+ressource: Learn Shell, Bash trap command | https://www.learnshell.org/en/Bash_trap_command | anglais | exercice | Apache 2.0
+ressource: ArchWiki, Checking errors by analyzing scripts | https://wiki.archlinux.org/title/Bash#Checking_errors_by_analyzing_scripts | anglais | référence | GNU FDL
+ressource: Google, Shell Style Guide | https://google.github.io/styleguide/shellguide.html | anglais | référence | CC BY
+ressource: ShellCheck, ShellCheck, il analyse ton script | https://www.shellcheck.net/ | anglais | outil | GPL

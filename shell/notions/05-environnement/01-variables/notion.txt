@@ -1,0 +1,20 @@
+titre: Les variables
+genre: liens
+
+ressource: Linux Goffinet, Les variables | https://linux.goffinet.org/administration/scripts-shell/#4-variables--concepts-avanc%C3%A9s | français | cours | CC BY-SA
+ressource: Wikilivres, Variables | https://fr.wikibooks.org/wiki/Programmation_Bash/Notions_essentielles_du_shell_bash#Variables | français | cours | CC BY-SA
+ressource: Wikilivres, Variables d'environnement | https://fr.wikibooks.org/wiki/Le_syst%C3%A8me_d'exploitation_GNU-Linux/Variables_d'environnement | français | cours | CC BY-SA
+ressource: Learn X in Y minutes, Bash en français | https://learnxinyminutes.com/fr/bash/ | français | cours | CC BY-SA
+ressource: Carpentries Incubator, Shell Variables | https://carpentries-incubator.github.io/shell-extras/08-environment-variables/index.html | anglais | cours | CC BY
+ressource: Wikibooks, Variables | https://en.wikibooks.org/wiki/Bash_Shell_Scripting/Variables | anglais | cours | CC BY-SA
+ressource: Bash Guide for Beginners, Variables | https://tldp.org/LDP/Bash-Beginners-Guide/html/sect_03_02.html | anglais | cours | BSD
+ressource: Advanced Bash-Scripting Guide, Introduction to Variables and Parameters | https://tldp.org/LDP/abs/html/variables.html | anglais | cours | domaine public
+ressource: bash-handbook, Variables | https://github.com/denysdovhan/bash-handbook#variables | anglais | cours | CC BY
+ressource: Exercism, Two Fer | https://exercism.org/fr/tracks/bash/exercises/two-fer | français | exercice | MIT
+ressource: Learn Shell, Variables | https://www.learnshell.org/en/Variables | anglais | exercice | Apache 2.0
+ressource: pwn.college, Shell Variables | https://pwn.college/linux-luminarium/variables | anglais | exercice | BSD
+ressource: tldr, env | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/env.md | français | exemples | CC BY
+ressource: tldr, export | https://github.com/tldr-pages/tldr/blob/main/pages/common/export.md | anglais | exemples | CC BY
+ressource: Wikipédia, Variable d'environnement | https://fr.wikipedia.org/wiki/Variable_d'environnement | français | article | CC BY-SA
+ressource: Wikipedia, Environment variable | https://en.wikipedia.org/wiki/Environment_variable | anglais | article | CC BY-SA
+ressource: ArchWiki, Environment variables | https://wiki.archlinux.org/title/Environment_variables | anglais | référence | GNU FDL

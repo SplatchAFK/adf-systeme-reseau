@@ -1,0 +1,16 @@
+titre: Répéter avec for et while
+genre: liens
+
+ressource: Linux Goffinet, Boucles | https://linux.goffinet.org/administration/scripts-shell/#3-boucles | français | cours | CC BY-SA
+ressource: Wikilivres, Boucles | https://fr.wikibooks.org/wiki/Programmation_Bash/Boucles | français | cours | CC BY-SA
+ressource: HPC Carpentry, Scripts, variables, and loops | https://hpc-carpentry.github.io/hpc-shell/05-scripts/index.html | anglais | cours | CC BY
+ressource: Wikibooks, Loops | https://en.wikibooks.org/wiki/Bash_Shell_Scripting/Loops | anglais | cours | CC BY-SA
+ressource: Bash Guide for Beginners, The for loop | https://tldp.org/LDP/Bash-Beginners-Guide/html/sect_09_01.html | anglais | cours | BSD
+ressource: Advanced Bash-Scripting Guide, Loops | https://tldp.org/LDP/abs/html/loops1.html | anglais | cours | domaine public
+ressource: bash-handbook, Loops | https://github.com/denysdovhan/bash-handbook#loops | anglais | cours | CC BY
+ressource: Exercism, Nombres d'Armstrong | https://exercism.org/fr/tracks/bash/exercises/armstrong-numbers | français | exercice | MIT
+ressource: Software Carpentry, Loops | https://swcarpentry.github.io/shell-novice/05-loop.html | anglais | exercice | CC BY
+ressource: Library Carpentry, Automating the tedious with loops | https://librarycarpentry.github.io/lc-shell/04-loops.html | anglais | exercice | CC BY
+ressource: Bash Guide for Beginners, Exercises on loops | https://tldp.org/LDP/Bash-Beginners-Guide/html/sect_09_09.html | anglais | exercice | BSD
+ressource: Learn Shell, Loops | https://www.learnshell.org/en/Loops | anglais | exercice | Apache 2.0
+ressource: Rosetta Code, FizzBuzz, UNIX Shell | https://rosettacode.org/wiki/FizzBuzz#UNIX_Shell | anglais | exemples | GNU FDL

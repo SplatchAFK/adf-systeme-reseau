@@ -1,0 +1,17 @@
+titre: Les erreurs à part
+genre: liens
+
+ressource: Linux Goffinet, Redirection de la sortie erreur standard | https://linux.goffinet.org/administration/traitement-du-texte/outils-de-base-traitement-du-texte/#16-redirection-de-la-sortie-erreur-standard | français | cours | CC BY-SA
+ressource: Wikilivres, Redirection de la sortie d'erreur | https://fr.wikibooks.org/wiki/Programmation_Bash/Flux_et_redirections#Redirection_de_la_sortie_d'erreur_standard | français | cours | CC BY-SA
+ressource: Introduction to Linux, Advanced redirection features | https://tldp.org/LDP/intro-linux/html/sect_05_02.html | anglais | cours | BSD
+ressource: Wikibooks, Input-Output | https://en.wikibooks.org/wiki/Bash_Shell_Scripting/Input-Output | anglais | cours | CC BY-SA
+ressource: Wikibooks, Files and streams | https://en.wikibooks.org/wiki/Bourne_Shell_Scripting/Files_and_streams | anglais | cours | CC BY-SA
+ressource: Advanced Bash-Scripting Guide, I/O Redirection | https://tldp.org/LDP/abs/html/io-redirection.html | anglais | cours | domaine public
+ressource: Linux Goffinet, Travailler avec les redirections | https://linux.goffinet.org/administration/traitement-du-texte/outils-de-base-traitement-du-texte/#17-travailler-avec-les-redirections | français | exercice | CC BY-SA
+ressource: Exercism, Gestion des erreurs | https://exercism.org/fr/tracks/bash/exercises/error-handling | français | exercice | MIT
+ressource: GameShell, missions dans un vrai terminal | https://github.com/phyver/GameShell/blob/master/README-fr.md | français | exercice | GPL
+ressource: pwn.college, Practicing Piping | https://pwn.college/linux-luminarium/piping | anglais | exercice | BSD
+ressource: Rosetta Code, Hello world on standard error, UNIX Shell | https://rosettacode.org/wiki/Hello_world/Standard_error#UNIX_Shell | anglais | exemples | GNU FDL
+ressource: Wikipédia, Flux standard | https://fr.wikipedia.org/wiki/Flux_standard | français | article | CC BY-SA
+ressource: Wikipedia, Standard streams | https://en.wikipedia.org/wiki/Standard_streams | anglais | article | CC BY-SA
+ressource: Google, STDOUT vs STDERR | https://google.github.io/styleguide/shellguide.html#stdout-vs-stderr | anglais | référence | CC BY

@@ -1,0 +1,16 @@
+titre: Les noms avec des espaces
+genre: liens
+
+ressource: Linux Goffinet, Protection des variables | https://linux.goffinet.org/administration/scripts-shell/#42-protection-des-variables | français | cours | CC BY-SA
+ressource: Wikilivres, Apostrophes et guillemets | https://fr.wikibooks.org/wiki/Programmation_Bash/Notions_essentielles_du_shell_bash#Quotes,_apostrophe,_guillemets_et_apostrophe_invers%C3%A9e | français | cours | CC BY-SA
+ressource: Software Carpentry, Good names for files and directories | https://swcarpentry.github.io/shell-novice/03-create.html#create-a-directory | anglais | cours | CC BY
+ressource: Bash Guide for Beginners, Quoting characters | https://tldp.org/LDP/Bash-Beginners-Guide/html/sect_03_03.html | anglais | cours | BSD
+ressource: Advanced Bash-Scripting Guide, Quoting Variables | https://tldp.org/LDP/abs/html/quotingvar.html | anglais | cours | domaine public
+ressource: Advanced Bash-Scripting Guide, Escaping | https://tldp.org/LDP/abs/html/escapingsection.html | anglais | cours | domaine public
+ressource: Wikibooks, Variable Expansion | https://en.wikibooks.org/wiki/Bourne_Shell_Scripting/Variable_Expansion | anglais | cours | CC BY-SA
+ressource: Software Carpentry, Loops, with quoting exercises | https://swcarpentry.github.io/shell-novice/05-loop.html | anglais | exercice | CC BY
+ressource: Bash Guide for Beginners, Exercises on the environment | https://tldp.org/LDP/Bash-Beginners-Guide/html/sect_03_08.html | anglais | exercice | BSD
+ressource: CMD Challenge, défis dans le navigateur | https://cmdchallenge.com/ | anglais | exercice | MIT
+ressource: pwn.college, Abusing Expansion | https://pwn.college/shell-lin-do/expansion | anglais | exercice | BSD
+ressource: Google, Quoting | https://google.github.io/styleguide/shellguide.html#quoting | anglais | référence | CC BY
+ressource: ShellCheck, ShellCheck, il repère les guillemets oubliés | https://www.shellcheck.net/ | anglais | outil | GPL

@@ -1,0 +1,17 @@
+titre: Changer de dossier
+genre: liens
+
+ressource: MDN, Navigation dans l'invite de commande | https://developer.mozilla.org/fr/docs/Learn_web_development/Getting_started/Environment_setup/Command_line#navigation_dans_linvite_de_commande | français | cours | CC BY-SA
+ressource: Linux Goffinet, Chemins relatifs et absolus | https://linux.goffinet.org/administration/arborescence-de-fichiers/filesystem-hierachy-standard/#4-chemins-relatifs-et-absolus | français | cours | CC BY-SA
+ressource: Wikilivres, Les commandes cd et pwd | https://fr.wikibooks.org/wiki/Programmation_Bash/Interactions_avec_le_syst%C3%A8me_de_fichiers#Les_commandes_cd_et_pwd | français | cours | CC BY-SA
+ressource: Data Carpentry, Navigating Files and Directories | https://datacarpentry.github.io/shell-genomics/02-the-filesystem.html | anglais | cours | CC BY
+ressource: HPC Carpentry, Moving around and looking at things | https://hpc-carpentry.github.io/hpc-shell/02-navigation/index.html | anglais | cours | CC BY
+ressource: Wikibooks, Pathnames | https://en.wikibooks.org/wiki/A_Quick_Introduction_to_Unix/Pathnames | anglais | cours | CC BY-SA
+ressource: Linux Goffinet, Se déplacer, exercices | https://linux.goffinet.org/administration/arborescence-de-fichiers/filesystem-hierachy-standard/#7-exercices | français | exercice | CC BY-SA
+ressource: GameShell, missions dans un vrai terminal | https://github.com/phyver/GameShell/blob/master/README-fr.md | français | exercice | GPL
+ressource: Software Carpentry, Exploring Other Directories | https://swcarpentry.github.io/shell-novice/02-filedir.html#exploring-other-directories | anglais | exercice | CC BY
+ressource: pwn.college, Pondering Paths | https://pwn.college/linux-luminarium/paths | anglais | exercice | BSD
+ressource: tldr, cd | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/cd.md | français | exemples | CC BY
+ressource: Wikipédia, Cd (commande) | https://fr.wikipedia.org/wiki/Cd_(commande) | français | article | CC BY-SA
+ressource: Wikipédia, Chemin d'accès | https://fr.wikipedia.org/wiki/Chemin_d'acc%C3%A8s | français | article | CC BY-SA
+ressource: Wikipedia, Path (computing) | https://en.wikipedia.org/wiki/Path_(computing) | anglais | article | CC BY-SA

@@ -1,0 +1,17 @@
+titre: Supprimer sans danger
+genre: liens
+
+ressource: Linux Goffinet, Commande rm | https://linux.goffinet.org/administration/arborescence-de-fichiers/operations-sur-les-fichiers/#12-commande-rm | français | cours | CC BY-SA
+ressource: MDN, Terminal, à manier avec précaution | https://developer.mozilla.org/fr/docs/Learn_web_development/Getting_started/Environment_setup/Command_line#terminal_%E2%80%94_%C3%A0_manier_avec_pr%C3%A9caution | français | cours | CC BY-SA
+ressource: Wikilivres, Supprimer | https://fr.wikibooks.org/wiki/Programmation_Bash/Interactions_avec_le_syst%C3%A8me_de_fichiers#Supprimer | français | cours | CC BY-SA
+ressource: Wikibooks, Deleting Files | https://en.wikibooks.org/wiki/A_Quick_Introduction_to_Unix/Deleting_Files | anglais | cours | CC BY-SA
+ressource: Wikiversité, Supprimer des fichiers et des répertoires | https://fr.wikiversity.org/wiki/Certification_Linux_LPI/Administrateur_syst%C3%A8me_d%C3%A9butant/Examen_101/GNU_et_commandes_Unix/Gestion_de_base_des_fichiers#Supprimer_des_fichiers_et_des_r%C3%A9pertoires | français | exercice | CC BY-SA
+ressource: Software Carpentry, Removing files and directories | https://swcarpentry.github.io/shell-novice/03-create.html#removing-files-and-directories | anglais | exercice | CC BY
+ressource: CMD Challenge, défis dans le navigateur | https://cmdchallenge.com/ | anglais | exercice | MIT
+ressource: pwn.college, Daring Destruction | https://pwn.college/linux-luminarium/destruction | anglais | exercice | BSD
+ressource: tldr, rm | https://github.com/tldr-pages/tldr/blob/main/pages/common/rm.md | anglais | exemples | CC BY
+ressource: tldr, rmdir | https://github.com/tldr-pages/tldr/blob/main/pages/common/rmdir.md | anglais | exemples | CC BY
+ressource: Rosetta Code, Delete a file, UNIX Shell | https://rosettacode.org/wiki/Delete_a_file#UNIX_Shell | anglais | exemples | GNU FDL
+ressource: Wikipédia, Rm (Unix) | https://fr.wikipedia.org/wiki/Rm_(Unix) | français | article | CC BY-SA
+ressource: Wikipedia, Rm (Unix) | https://en.wikipedia.org/wiki/Rm_(Unix) | anglais | article | CC BY-SA
+ressource: ArchWiki, Preventing data loss | https://wiki.archlinux.org/title/Core_utilities#Preventing_data_loss | anglais | référence | GNU FDL

@@ -1,0 +1,10 @@
+titre: Les feuilles au vent
+niveau: 2
+consigne: Le dossier feuilles contient des dizaines de petits fichiers mélangés. Chacun porte un numéro de page et un signe. Remets les signes dans l'ordre pour lire le drapeau.
+piece: memoire
+apres: shell/defi-tiroir
+apres: shell/defi-foule
+notion: shell/trier
+notion: shell/tube
+notion: shell/extraire-et-remplacer
+empreinte: a33412e2999dfd7cbcf706e1bc61f8c43d33a61ef4745b376312f8e3b5977f09

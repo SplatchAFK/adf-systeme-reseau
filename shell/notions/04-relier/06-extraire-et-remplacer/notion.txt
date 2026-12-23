@@ -1,0 +1,18 @@
+titre: Extraire et remplacer (cut, sed)
+genre: liens
+
+ressource: Linux Goffinet, Sélectionner avec cut | https://linux.goffinet.org/administration/traitement-du-texte/outils-de-base-traitement-du-texte/#35-s%C3%A9lectionner-les-champs-et-les-caract%C3%A8res-avec-cut | français | cours | CC BY-SA
+ressource: Linux Goffinet, sed | https://linux.goffinet.org/administration/traitement-du-texte/outils-avances-traitement-du-texte/#3-sed | français | cours | CC BY-SA
+ressource: Bash Guide for Beginners, Non-interactive editing | https://tldp.org/LDP/Bash-Beginners-Guide/html/sect_05_03.html | anglais | cours | BSD
+ressource: Advanced Bash-Scripting Guide, Sed | https://tldp.org/LDP/abs/html/x23170.html | anglais | cours | domaine public
+ressource: Wikiversité, Les filtres de texte, avec exercices | https://fr.wikiversity.org/wiki/Certification_Linux_LPI/Administrateur_syst%C3%A8me_d%C3%A9butant/Examen_101/GNU_et_commandes_Unix/Ex%C3%A9cution_de_flux_de_textes_en_utilisant_des_filtres | français | exercice | CC BY-SA
+ressource: Exercism, Acronyme | https://exercism.org/fr/tracks/bash/exercises/acronym | français | exercice | MIT
+ressource: Bash Guide for Beginners, Exercises with sed | https://tldp.org/LDP/Bash-Beginners-Guide/html/sect_05_05.html | anglais | exercice | BSD
+ressource: CMD Challenge, défis dans le navigateur | https://cmdchallenge.com/ | anglais | exercice | MIT
+ressource: pwn.college, Data Manipulation | https://pwn.college/linux-luminarium/data | anglais | exercice | BSD
+ressource: tldr, tr | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/tr.md | français | exemples | CC BY
+ressource: tldr, cut | https://github.com/tldr-pages/tldr/blob/main/pages/common/cut.md | anglais | exemples | CC BY
+ressource: tldr, sed | https://github.com/tldr-pages/tldr/blob/main/pages/common/sed.md | anglais | exemples | CC BY
+ressource: Wikipédia, Cut (Unix) | https://fr.wikipedia.org/wiki/Cut_(Unix) | français | article | CC BY-SA
+ressource: Wikipédia, Sed (Unix) | https://fr.wikipedia.org/wiki/Sed_(Unix) | français | article | CC BY-SA
+ressource: Wikipedia, Sed | https://en.wikipedia.org/wiki/Sed | anglais | article | CC BY-SA

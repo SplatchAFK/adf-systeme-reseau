@@ -1,0 +1,9 @@
+titre: La radio du phare
+niveau: 2
+consigne: message.txt a été capté par la radio. Chaque lettre a été remplacée par une autre, toujours décalée du même nombre de places dans l'alphabet. Trouve le décalage : tu sais à quoi ressemble un drapeau.
+piece: radio
+apres: shell/defi-aiguille
+apres: shell/defi-tiroir
+notion: shell/extraire-et-remplacer
+notion: shell/tube
+empreinte: fe6f04b581e2b43b9ce6976fae177bafd4d0d35cb8b404e81b3ae6066d6fdfa5

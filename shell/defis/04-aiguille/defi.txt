@@ -1,0 +1,8 @@
+titre: Trois mille lignes
+niveau: 1
+consigne: carnet.txt est bien trop long à lire. Retrouve la seule ligne qui parle du phare, puis traduis le code qui la termine.
+piece: clavier
+apres: shell/defi-bonjour
+notion: shell/chercher-un-mot
+notion: shell/tube
+empreinte: 4dda22beedb962f0bc649960c6ffdc8f2d651c7bae4b485f163e791dc52294ab

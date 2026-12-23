@@ -1,0 +1,16 @@
+titre: Régler ton shell au démarrage
+genre: liens
+
+ressource: Linux Goffinet, Étude de ~/.bashrc | https://linux.goffinet.org/administration/scripts-shell/#etude-de-bashrc | français | cours | CC BY-SA
+ressource: Linux Goffinet, La variable PS1 | https://linux.goffinet.org/administration/scripts-shell/#variable-shell-ps1 | français | cours | CC BY-SA
+ressource: Joshua Levy, L'art de la ligne de commande, l'utilisation quotidienne | https://github.com/jlevy/the-art-of-command-line/blob/master/README-fr.md | français | cours | CC BY-SA
+ressource: Carpentries Incubator, Aliases and bash customization | https://carpentries-incubator.github.io/shell-extras/07-aliases/index.html | anglais | cours | CC BY
+ressource: Bash Guide for Beginners, Shell initialization files | https://tldp.org/LDP/Bash-Beginners-Guide/html/sect_03_01.html | anglais | cours | BSD
+ressource: Introduction to Linux, Your text environment | https://tldp.org/LDP/intro-linux/html/sect_07_02.html | anglais | cours | BSD
+ressource: Wikibooks, Environment | https://en.wikibooks.org/wiki/Bash_Shell_Scripting/Environment | anglais | cours | CC BY-SA
+ressource: Bash Guide for Beginners, Exercises on the environment | https://tldp.org/LDP/Bash-Beginners-Guide/html/sect_03_08.html | anglais | exercice | BSD
+ressource: pwn.college, Silly Shenanigans | https://pwn.college/linux-luminarium/shenanigans | anglais | exercice | BSD
+ressource: Advanced Bash-Scripting Guide, Sample .bashrc and .bash_profile Files | https://tldp.org/LDP/abs/html/sample-bashrc.html | anglais | exemples | domaine public
+ressource: tldr, source | https://github.com/tldr-pages/tldr/blob/main/pages/common/source.md | anglais | exemples | CC BY
+ressource: Wikipédia, Bourne-Again shell | https://fr.wikipedia.org/wiki/Bourne-Again_shell | français | article | CC BY-SA
+ressource: ArchWiki, Configuration files | https://wiki.archlinux.org/title/Bash#Configuration_files | anglais | référence | GNU FDL

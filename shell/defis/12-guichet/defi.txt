@@ -1,0 +1,10 @@
+titre: Le guichet trop poli
+niveau: 3
+consigne: guichet.sh connaît le drapeau et répète ce que tu lui dis. Sans changer le programme, fais-lui dire son secret. Lis-le bien : une commande y est dangereuse.
+consigne: Ici tout est à toi : c'est l'endroit pour s'exercer.
+piece: serrure
+apres: shell/defi-permission
+apres: shell/defi-variable
+notion: shell/variables
+notion: shell/resultat-d-une-commande
+empreinte: f48209e0119759f33c53b1318c2ebbacbd659ee2ef5707be4d9060a7403ffa7b

@@ -1,0 +1,18 @@
+titre: Le tube : enchaîner avec |
+genre: liens
+
+ressource: Linux Goffinet, Les tubes | https://linux.goffinet.org/administration/traitement-du-texte/outils-de-base-traitement-du-texte/#18-tubes | français | cours | CC BY-SA
+ressource: MDN, Chaîner des commandes avec les pipes | https://developer.mozilla.org/fr/docs/Learn_web_development/Getting_started/Environment_setup/Command_line#cha%C3%AEner_des_commandes_avec_les_pipes | français | cours | CC BY-SA
+ressource: Wikilivres, Les tubes | https://fr.wikibooks.org/wiki/Programmation_Bash/Flux_et_redirections#Tubes | français | cours | CC BY-SA
+ressource: HPC Carpentry, Wildcards and pipes | https://hpc-carpentry.github.io/hpc-shell/04-wildcards-pipes/index.html | anglais | cours | CC BY
+ressource: Wikibooks, Pipelines And Substitution | https://en.wikibooks.org/wiki/Bash_Shell_Scripting/Pipelines_And_Substitution | anglais | cours | CC BY-SA
+ressource: Introduction to Linux, Filters | https://tldp.org/LDP/intro-linux/html/sect_05_03.html | anglais | cours | BSD
+ressource: bash-handbook, Pipes | https://github.com/denysdovhan/bash-handbook#pipes | anglais | cours | CC BY
+ressource: Wikiversité, Flux, tubes et redirections, avec exercices | https://fr.wikiversity.org/wiki/Certification_Linux_LPI/Administrateur_syst%C3%A8me_d%C3%A9butant/Examen_101/GNU_et_commandes_Unix/Utiliser_les_streams,_pipes,_et_redirections | français | exercice | CC BY-SA
+ressource: Software Carpentry, Passing output to another command | https://swcarpentry.github.io/shell-novice/04-pipefilter.html#passing-output-to-another-command | anglais | exercice | CC BY
+ressource: Learn Shell, Pipelines | https://www.learnshell.org/en/Pipelines | anglais | exercice | Apache 2.0
+ressource: The Command Line Murders, une enquête à résoudre | https://github.com/veltman/clmystery | anglais | exercice | MIT
+ressource: pwn.college, Practicing Piping | https://pwn.college/linux-luminarium/piping | anglais | exercice | BSD
+ressource: tldr, xargs | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/xargs.md | français | exemples | CC BY
+ressource: Wikipédia, Tube (shell) | https://fr.wikipedia.org/wiki/Tube_(shell) | français | article | CC BY-SA
+ressource: Wikipedia, Pipeline (Unix) | https://en.wikipedia.org/wiki/Pipeline_(Unix) | anglais | article | CC BY-SA

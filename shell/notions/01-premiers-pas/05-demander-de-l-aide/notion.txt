@@ -1,0 +1,17 @@
+titre: Demander de l'aide avec man
+genre: liens
+
+ressource: Linux Goffinet, Aide sous Linux | https://linux.goffinet.org/administration/le-shell/aide-sous-linux/ | français | cours | CC BY-SA
+ressource: Wikilivres, L'aide en ligne man | https://fr.wikibooks.org/wiki/Le_syst%C3%A8me_d'exploitation_GNU-Linux/L'aide_en_ligne_man | français | cours | CC BY-SA
+ressource: Wikilivres, Le manuel | https://fr.wikibooks.org/wiki/Programmation_Bash/Notions_essentielles_du_shell_bash#Manuel | français | cours | CC BY-SA
+ressource: Software Carpentry, Getting help | https://swcarpentry.github.io/shell-novice/02-filedir.html#getting-help | anglais | cours | CC BY
+ressource: Carpentries Incubator, Manual Pages | https://carpentries-incubator.github.io/shell-extras/01-man-pages/index.html | anglais | cours | CC BY
+ressource: Introduction to Linux, Getting help | https://tldp.org/LDP/intro-linux/html/sect_02_03.html | anglais | cours | BSD
+ressource: Wikibooks, Getting Help | https://en.wikibooks.org/wiki/Guide_to_Unix/Commands/Getting_Help | anglais | cours | CC BY-SA
+ressource: Wikiversité, Les pages de manuel | https://fr.wikiversity.org/wiki/Certification_Linux_LPI/Administrateur_syst%C3%A8me_d%C3%A9butant/Examen_101/GNU_et_commandes_Unix/Travailler_en_ligne_de_commande#Man_pages | français | exercice | CC BY-SA
+ressource: pwn.college, Digesting Documentation | https://pwn.college/linux-luminarium/man | anglais | exercice | BSD
+ressource: tldr, apropos | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/apropos.md | français | exemples | CC BY
+ressource: tldr, man | https://github.com/tldr-pages/tldr/blob/main/pages/common/man.md | anglais | exemples | CC BY
+ressource: Wikipédia, Man (Unix) | https://fr.wikipedia.org/wiki/Man_(Unix) | français | article | CC BY-SA
+ressource: Wikipedia, Man page | https://en.wikipedia.org/wiki/Man_page | anglais | article | CC BY-SA
+ressource: ArchWiki, Man page | https://wiki.archlinux.org/title/Man_page | anglais | référence | GNU FDL

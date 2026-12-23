@@ -1,0 +1,17 @@
+titre: Ton premier script
+genre: liens
+
+ressource: Linux Goffinet, Premier script shell | https://linux.goffinet.org/administration/le-shell/premier-script-shell/ | français | cours | CC BY-SA
+ressource: Wikilivres, Hello World | https://fr.wikibooks.org/wiki/Programmation_Bash/Hello_World | français | cours | CC BY-SA
+ressource: Wikilivres, Scripts | https://fr.wikibooks.org/wiki/Programmation_Bash/Scripts | français | cours | CC BY-SA
+ressource: Data Carpentry, Writing Scripts and Working with Data | https://datacarpentry.github.io/shell-genomics/05-writing-scripts.html | anglais | cours | CC BY
+ressource: Wikibooks, My First Shell Script | https://en.wikibooks.org/wiki/A_Quick_Introduction_to_Unix/My_First_Shell_Script | anglais | cours | CC BY-SA
+ressource: Bash Guide for Beginners, Creating and running a script | https://tldp.org/LDP/Bash-Beginners-Guide/html/sect_02_01.html | anglais | cours | BSD
+ressource: Advanced Bash-Scripting Guide, Starting Off With a Sha-Bang | https://tldp.org/LDP/abs/html/sha-bang.html | anglais | cours | domaine public
+ressource: Linux Goffinet, Premier script, exercices | https://linux.goffinet.org/administration/le-shell/premier-script-shell/#4-exercice | français | exercice | CC BY-SA
+ressource: Exercism, Hello World | https://exercism.org/fr/tracks/bash/exercises/hello-world | français | exercice | MIT
+ressource: Software Carpentry, Shell Scripts | https://swcarpentry.github.io/shell-novice/06-script.html | anglais | exercice | CC BY
+ressource: pwn.college, Chaining Commands | https://pwn.college/linux-luminarium/chaining | anglais | exercice | BSD
+ressource: Wikipédia, Shebang | https://fr.wikipedia.org/wiki/Shebang | français | article | CC BY-SA
+ressource: Wikipédia, Script shell | https://fr.wikipedia.org/wiki/Script_shell | français | article | CC BY-SA
+ressource: Wikipedia, Shebang (Unix) | https://en.wikipedia.org/wiki/Shebang_(Unix) | anglais | article | CC BY-SA

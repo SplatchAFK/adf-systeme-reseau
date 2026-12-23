@@ -1,0 +1,16 @@
+titre: Copier, déplacer, renommer
+genre: liens
+
+ressource: Linux Goffinet, Commande cp | https://linux.goffinet.org/administration/arborescence-de-fichiers/operations-sur-les-fichiers/#6-commande-cp | français | cours | CC BY-SA
+ressource: Linux Goffinet, Commande mv | https://linux.goffinet.org/administration/arborescence-de-fichiers/operations-sur-les-fichiers/#8-commande-mv | français | cours | CC BY-SA
+ressource: Wikilivres, Déplacer et renommer | https://fr.wikibooks.org/wiki/Programmation_Bash/Interactions_avec_le_syst%C3%A8me_de_fichiers#D%C3%A9placer_et_renommer | français | cours | CC BY-SA
+ressource: HPC Carpentry, Writing and reading files | https://hpc-carpentry.github.io/hpc-shell/03-files/index.html | anglais | cours | CC BY
+ressource: Wikibooks, Copying Files | https://en.wikibooks.org/wiki/A_Quick_Introduction_to_Unix/Copying_Files | anglais | cours | CC BY-SA
+ressource: Wikiversité, Copier des fichiers et des répertoires | https://fr.wikiversity.org/wiki/Certification_Linux_LPI/Administrateur_syst%C3%A8me_d%C3%A9butant/Examen_101/GNU_et_commandes_Unix/Gestion_de_base_des_fichiers#Copier_des_fichiers_et_des_r%C3%A9pertoires | français | exercice | CC BY-SA
+ressource: GameShell, missions dans un vrai terminal | https://github.com/phyver/GameShell/blob/master/README-fr.md | français | exercice | GPL
+ressource: Software Carpentry, Moving files and directories | https://swcarpentry.github.io/shell-novice/03-create.html#moving-files-and-directories | anglais | exercice | CC BY
+ressource: tldr, cp | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/cp.md | français | exemples | CC BY
+ressource: tldr, mv | https://github.com/tldr-pages/tldr/blob/main/pages/common/mv.md | anglais | exemples | CC BY
+ressource: Rosetta Code, Rename a file, UNIX Shell | https://rosettacode.org/wiki/Rename_a_file#UNIX_Shell | anglais | exemples | GNU FDL
+ressource: Wikipédia, Cp (Unix) | https://fr.wikipedia.org/wiki/Cp_(Unix) | français | article | CC BY-SA
+ressource: Wikipedia, Mv (Unix) | https://en.wikipedia.org/wiki/Mv_(Unix) | anglais | article | CC BY-SA

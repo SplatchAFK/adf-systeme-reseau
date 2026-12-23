@@ -1,0 +1,7 @@
+titre: La petite fabrique
+niveau: 1
+consigne: Crée un dossier nommé atelier, et dedans un fichier vide nommé plan.txt. Puis lance sh porte.sh : il vérifie ton travail et te donne le drapeau.
+piece: clavier
+apres: shell/defi-bonjour
+notion: shell/creer
+empreinte: 0011b253ebdd814eb6fabc0259734b8dbfd20413def258b51ca97d0a822cc5ad

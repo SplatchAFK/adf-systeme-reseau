@@ -1,0 +1,16 @@
+titre: Savoir où tu es et ce qu'il y a
+genre: liens
+
+ressource: Linux Goffinet, Commande ls | https://linux.goffinet.org/administration/le-shell/la-ligne-de-commande/#18-commande-ls | français | cours | CC BY-SA
+ressource: Linux Goffinet, L'arborescence de fichiers | https://linux.goffinet.org/administration/arborescence-de-fichiers/filesystem-hierachy-standard/ | français | cours | CC BY-SA
+ressource: MDN, Lister le contenu d'un répertoire | https://developer.mozilla.org/fr/docs/Learn_web_development/Getting_started/Environment_setup/Command_line#lister_le_contenu_dun_r%C3%A9pertoire | français | cours | CC BY-SA
+ressource: Wikilivres, Lister des fichiers | https://fr.wikibooks.org/wiki/Programmation_Bash/Interactions_avec_le_syst%C3%A8me_de_fichiers#Lister | français | cours | CC BY-SA
+ressource: Cahier de l'administrateur Debian, Déplacement dans l'arborescence | https://debian-handbook.info/browse/fr-FR/stable/short-remedial-course.html#id-1.21.4.5 | français | cours | CC BY-SA
+ressource: Library Carpentry, Navigating the filesystem | https://librarycarpentry.github.io/lc-shell/02-navigating-the-filesystem.html | anglais | cours | CC BY
+ressource: Wikibooks, Listing Files and Directories | https://en.wikibooks.org/wiki/A_Quick_Introduction_to_Unix/Listing_Files_and_Directories | anglais | cours | CC BY-SA
+ressource: Software Carpentry, Navigating Files and Directories, with exercises | https://swcarpentry.github.io/shell-novice/02-filedir.html | anglais | exercice | CC BY
+ressource: tldr, ls | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/ls.md | français | exemples | CC BY
+ressource: tldr, pwd | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/pwd.md | français | exemples | CC BY
+ressource: Wikipédia, Ls | https://fr.wikipedia.org/wiki/Ls | français | article | CC BY-SA
+ressource: Wikipédia, Pwd | https://fr.wikipedia.org/wiki/Pwd | français | article | CC BY-SA
+ressource: Wikipedia, Working directory | https://en.wikipedia.org/wiki/Working_directory | anglais | article | CC BY-SA

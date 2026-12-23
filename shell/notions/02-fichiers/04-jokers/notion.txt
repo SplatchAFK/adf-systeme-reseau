@@ -1,0 +1,15 @@
+titre: Viser plusieurs fichiers avec * et ?
+genre: liens
+
+ressource: Linux Goffinet, Filtres sur les fichiers (globbing) | https://linux.goffinet.org/administration/le-shell/filtres-sur-les-fichiers-globbing/ | français | cours | CC BY-SA
+ressource: Wikilivres, Les jokers | https://fr.wikibooks.org/wiki/Le_syst%C3%A8me_d'exploitation_GNU-Linux/Les_jokers | français | cours | CC BY-SA
+ressource: HPC Carpentry, Wildcards and pipes | https://hpc-carpentry.github.io/hpc-shell/04-wildcards-pipes/index.html | anglais | cours | CC BY
+ressource: Wikibooks, Wildcards | https://en.wikibooks.org/wiki/A_Quick_Introduction_to_Unix/Wildcards | anglais | cours | CC BY-SA
+ressource: Bash Guide for Beginners, Shell expansion | https://tldp.org/LDP/Bash-Beginners-Guide/html/sect_03_04.html | anglais | cours | BSD
+ressource: Bash Guide for Beginners, Pattern matching using Bash features | https://tldp.org/LDP/Bash-Beginners-Guide/html/sect_04_03.html | anglais | cours | BSD
+ressource: Advanced Bash-Scripting Guide, Globbing | https://tldp.org/LDP/abs/html/globbingref.html | anglais | cours | domaine public
+ressource: GameShell, missions dans un vrai terminal | https://github.com/phyver/GameShell/blob/master/README-fr.md | français | exercice | GPL
+ressource: Software Carpentry, Using wildcards | https://swcarpentry.github.io/shell-novice/03-create.html#using-wildcards-for-accessing-multiple-files-at-once | anglais | exercice | CC BY
+ressource: pwn.college, File Globbing | https://pwn.college/linux-luminarium/globbing | anglais | exercice | BSD
+ressource: Wikipédia, Métacaractère | https://fr.wikipedia.org/wiki/M%C3%A9tacaract%C3%A8re | français | article | CC BY-SA
+ressource: Wikipedia, Glob (programming) | https://en.wikipedia.org/wiki/Glob_(programming) | anglais | article | CC BY-SA

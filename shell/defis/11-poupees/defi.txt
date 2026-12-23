@@ -1,0 +1,9 @@
+titre: Les poupées
+niveau: 3
+consigne: Le fichier poupee en cache un autre, qui en cache un autre. Ouvre-les une par une jusqu'au drapeau.
+piece: radio
+apres: shell/defi-foule
+apres: shell/defi-lettres
+notion: shell/archives
+notion: shell/tube
+empreinte: df395c14adaf4baf2fc6a3aa87ce51270e9e11729d51a64cf608ff6a9d36f189

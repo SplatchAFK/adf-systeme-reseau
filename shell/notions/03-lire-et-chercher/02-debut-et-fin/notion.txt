@@ -1,0 +1,16 @@
+titre: Voir le début ou la fin
+genre: liens
+
+ressource: Linux Goffinet, head et tail | https://linux.goffinet.org/administration/traitement-du-texte/outils-de-base-traitement-du-texte/#24-head-et-tail | français | cours | CC BY-SA
+ressource: Wikilivres, Commandes de base | https://fr.wikibooks.org/wiki/Le_syst%C3%A8me_d'exploitation_GNU-Linux/Commandes_de_base | français | cours | CC BY-SA
+ressource: HPC Carpentry, Writing and reading files | https://hpc-carpentry.github.io/hpc-shell/03-files/index.html | anglais | cours | CC BY
+ressource: Advanced Bash-Scripting Guide, Miscellaneous Commands | https://tldp.org/LDP/abs/html/extmisc.html | anglais | cours | domaine public
+ressource: GameShell, missions dans un vrai terminal | https://github.com/phyver/GameShell/blob/master/README-fr.md | français | exercice | GPL
+ressource: Software Carpentry, Filtering output | https://swcarpentry.github.io/shell-novice/04-pipefilter.html#filtering-output | anglais | exercice | CC BY
+ressource: The Command Line Murders, une enquête à résoudre | https://github.com/veltman/clmystery | anglais | exercice | MIT
+ressource: tldr, head | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/head.md | français | exemples | CC BY
+ressource: tldr, tail | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/tail.md | français | exemples | CC BY
+ressource: tldr, head | https://github.com/tldr-pages/tldr/blob/main/pages/common/head.md | anglais | exemples | CC BY
+ressource: Wikipédia, Head (Unix) | https://fr.wikipedia.org/wiki/Head_(Unix) | français | article | CC BY-SA
+ressource: Wikipédia, Tail (Unix) | https://fr.wikipedia.org/wiki/Tail_(Unix) | français | article | CC BY-SA
+ressource: Wikipedia, Tail (Unix) | https://en.wikipedia.org/wiki/Tail_(Unix) | anglais | article | CC BY-SA

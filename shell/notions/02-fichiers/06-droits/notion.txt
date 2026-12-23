@@ -1,0 +1,18 @@
+titre: Lire et changer les droits
+genre: liens
+
+ressource: Linux Goffinet, Permissions Linux | https://linux.goffinet.org/administration/securite-locale/permissions-linux/ | français | cours | CC BY-SA
+ressource: Wikilivres, Propriétaires et droits d'accès | https://fr.wikibooks.org/wiki/Le_syst%C3%A8me_d'exploitation_GNU-Linux/Propri%C3%A9taires_et_droits_d'acc%C3%A8s | français | cours | CC BY-SA
+ressource: Carpentries Incubator, Permissions | https://carpentries-incubator.github.io/shell-extras/04-permissions/index.html | anglais | cours | CC BY
+ressource: Wikibooks, Permissions | https://en.wikibooks.org/wiki/A_Quick_Introduction_to_Unix/Permissions | anglais | cours | CC BY-SA
+ressource: Introduction to Linux, File security | https://tldp.org/LDP/intro-linux/html/sect_03_04.html | anglais | cours | BSD
+ressource: Linux Goffinet, Exercice permissions | https://linux.goffinet.org/administration/securite-locale/permissions-linux/#17-exercice-permissions | français | exercice | CC BY-SA
+ressource: GameShell, missions dans un vrai terminal | https://github.com/phyver/GameShell/blob/master/README-fr.md | français | exercice | GPL
+ressource: Introduction to Linux, Exercises on files | https://tldp.org/LDP/intro-linux/html/sect_03_06.html | anglais | exercice | BSD
+ressource: pwn.college, Perceiving Permissions | https://pwn.college/linux-luminarium/permissions | anglais | exercice | BSD
+ressource: tldr, chmod | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/chmod.md | français | exemples | CC BY
+ressource: tldr, chown | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/chown.md | français | exemples | CC BY
+ressource: Wikipédia, Permissions UNIX | https://fr.wikipedia.org/wiki/Permissions_UNIX | français | article | CC BY-SA
+ressource: Wikipédia, Chmod | https://fr.wikipedia.org/wiki/Chmod | français | article | CC BY-SA
+ressource: Wikipedia, File-system permissions | https://en.wikipedia.org/wiki/File-system_permissions | anglais | article | CC BY-SA
+ressource: ArchWiki, File permissions and attributes | https://wiki.archlinux.org/title/File_permissions_and_attributes | anglais | référence | GNU FDL

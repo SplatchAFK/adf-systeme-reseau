@@ -1,0 +1,16 @@
+titre: Envoyer un résultat dans un fichier
+genre: liens
+
+ressource: Linux Goffinet, Redirection de la sortie standard | https://linux.goffinet.org/administration/traitement-du-texte/outils-de-base-traitement-du-texte/#14-redirection-de-la-sortie-standard | français | cours | CC BY-SA
+ressource: Wikilivres, Flux et redirections | https://fr.wikibooks.org/wiki/Programmation_Bash/Flux_et_redirections | français | cours | CC BY-SA
+ressource: Wikilivres, Redirection des entrées/sorties | https://fr.wikibooks.org/wiki/Le_syst%C3%A8me_d'exploitation_GNU-Linux/Redirection_des_entr%C3%A9es/sorties | français | cours | CC BY-SA
+ressource: Data Carpentry, Redirection | https://datacarpentry.github.io/shell-genomics/04-redirection.html | anglais | cours | CC BY
+ressource: Introduction to Linux, Simple redirections | https://tldp.org/LDP/intro-linux/html/sect_05_01.html | anglais | cours | BSD
+ressource: Wikibooks, Redirection | https://en.wikibooks.org/wiki/A_Quick_Introduction_to_Unix/Redirection | anglais | cours | CC BY-SA
+ressource: bash-handbook, Streams | https://github.com/denysdovhan/bash-handbook#streams | anglais | cours | CC BY
+ressource: Wikiversité, Flux, tubes et redirections, avec exercices | https://fr.wikiversity.org/wiki/Certification_Linux_LPI/Administrateur_syst%C3%A8me_d%C3%A9butant/Examen_101/GNU_et_commandes_Unix/Utiliser_les_streams,_pipes,_et_redirections | français | exercice | CC BY-SA
+ressource: Introduction to Linux, Exercises on redirection | https://tldp.org/LDP/intro-linux/html/sect_05_05.html | anglais | exercice | BSD
+ressource: pwn.college, Practicing Piping | https://pwn.college/linux-luminarium/piping | anglais | exercice | BSD
+ressource: tldr, tee | https://github.com/tldr-pages/tldr/blob/main/pages/common/tee.md | anglais | exemples | CC BY
+ressource: Wikipédia, Flux standard | https://fr.wikipedia.org/wiki/Flux_standard | français | article | CC BY-SA
+ressource: Wikipedia, Redirection (computing) | https://en.wikipedia.org/wiki/Redirection_(computing) | anglais | article | CC BY-SA

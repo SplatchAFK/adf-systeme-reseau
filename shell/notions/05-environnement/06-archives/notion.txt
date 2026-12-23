@@ -1,0 +1,16 @@
+titre: Archiver et compresser
+genre: liens
+
+ressource: Linux Goffinet, Archivage et compression | https://linux.goffinet.org/administration/arborescence-de-fichiers/archivage-et-compression/ | français | cours | CC BY-SA
+ressource: Wikilivres, Le backup : tar et gzip | https://fr.wikibooks.org/wiki/Le_syst%C3%A8me_d'exploitation_GNU-Linux/Le_backup_:_tar_et_gzip | français | cours | CC BY-SA
+ressource: Wikibooks, File Compression | https://en.wikibooks.org/wiki/Guide_to_Unix/Commands/File_Compression | anglais | cours | CC BY-SA
+ressource: Advanced Bash-Scripting Guide, File and Archiving Commands | https://tldp.org/LDP/abs/html/filearchiv.html | anglais | cours | domaine public
+ressource: Introduction to Linux, Moving your data to a backup device | https://tldp.org/LDP/intro-linux/html/sect_09_02.html | anglais | cours | BSD
+ressource: Linux Goffinet, Exercices sur les archives | https://linux.goffinet.org/administration/arborescence-de-fichiers/archivage-et-compression/#7-exercices | français | exercice | CC BY-SA
+ressource: tldr, tar | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/tar.md | français | exemples | CC BY
+ressource: tldr, zip | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/zip.md | français | exemples | CC BY
+ressource: tldr, gzip | https://github.com/tldr-pages/tldr/blob/main/pages/common/gzip.md | anglais | exemples | CC BY
+ressource: Wikipédia, Tar (informatique) | https://fr.wikipedia.org/wiki/Tar_(informatique) | français | article | CC BY-SA
+ressource: Wikipédia, Gzip | https://fr.wikipedia.org/wiki/Gzip | français | article | CC BY-SA
+ressource: Wikipedia, Tar (computing) | https://en.wikipedia.org/wiki/Tar_(computing) | anglais | article | CC BY-SA
+ressource: ArchWiki, Archiving and compression | https://wiki.archlinux.org/title/Archiving_and_compression | anglais | référence | GNU FDL

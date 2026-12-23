@@ -1,0 +1,14 @@
+titre: Où le shell trouve les commandes (PATH)
+genre: liens
+
+ressource: Linux Goffinet, Commandes hors du PATH | https://linux.goffinet.org/administration/le-shell/la-ligne-de-commande/#23-commandes-hors-du-path | français | cours | CC BY-SA
+ressource: Wikilivres, Variables d'environnement | https://fr.wikibooks.org/wiki/Le_syst%C3%A8me_d'exploitation_GNU-Linux/Variables_d'environnement | français | cours | CC BY-SA
+ressource: Carpentries Incubator, Shell Variables | https://carpentries-incubator.github.io/shell-extras/08-environment-variables/index.html | anglais | cours | CC BY
+ressource: Introduction to Linux, Orientation in the file system | https://tldp.org/LDP/intro-linux/html/sect_03_02.html | anglais | cours | BSD
+ressource: Linux Goffinet, Exercices, dont un sur PATH | https://linux.goffinet.org/administration/le-shell/premier-script-shell/#4-exercice | français | exercice | CC BY-SA
+ressource: Wikiversité, Variables du shell | https://fr.wikiversity.org/wiki/Certification_Linux_LPI/Administrateur_syst%C3%A8me_d%C3%A9butant/Examen_101/GNU_et_commandes_Unix/Travailler_en_ligne_de_commande#Variables_du_Shell | français | exercice | CC BY-SA
+ressource: pwn.college, Pondering PATH | https://pwn.college/linux-luminarium/path | anglais | exercice | BSD
+ressource: tldr, which | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/which.md | français | exemples | CC BY
+ressource: tldr, type | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/type.md | français | exemples | CC BY
+ressource: Wikipedia, PATH (variable) | https://en.wikipedia.org/wiki/PATH_(variable) | anglais | article | CC BY-SA
+ressource: ArchWiki, Command not found | https://wiki.archlinux.org/title/Bash#Command_not_found | anglais | référence | GNU FDL

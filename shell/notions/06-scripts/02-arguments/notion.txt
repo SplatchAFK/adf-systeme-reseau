@@ -1,0 +1,15 @@
+titre: Donner des arguments à un script
+genre: liens
+
+ressource: Linux Goffinet, Paramètres positionnels | https://linux.goffinet.org/administration/scripts-shell/#48-param%C3%A8tres-positionnels | français | cours | CC BY-SA
+ressource: Linux Goffinet, Variables prépositionnées | https://linux.goffinet.org/administration/scripts-shell/#14-variables-pr%C3%A9positionn%C3%A9es | français | cours | CC BY-SA
+ressource: Learn X in Y minutes, Bash en français | https://learnxinyminutes.com/fr/bash/ | français | cours | CC BY-SA
+ressource: Wikibooks, Positional Parameters | https://en.wikibooks.org/wiki/Bash_Shell_Scripting/Positional_Parameters | anglais | cours | CC BY-SA
+ressource: Advanced Bash-Scripting Guide, Special Variable Types | https://tldp.org/LDP/abs/html/othertypesv.html | anglais | cours | domaine public
+ressource: Bash Guide for Beginners, The shift built-in | https://tldp.org/LDP/Bash-Beginners-Guide/html/sect_09_07.html | anglais | cours | BSD
+ressource: bash-handbook, Positional parameters | https://github.com/denysdovhan/bash-handbook#positional-parameters | anglais | cours | CC BY
+ressource: Exercism, Two Fer | https://exercism.org/fr/tracks/bash/exercises/two-fer | français | exercice | MIT
+ressource: Software Carpentry, Shell Scripts | https://swcarpentry.github.io/shell-novice/06-script.html | anglais | exercice | CC BY
+ressource: Learn Shell, Passing Arguments to the Script | https://www.learnshell.org/en/Passing_Arguments_to_the_Script | anglais | exercice | Apache 2.0
+ressource: Learn Shell, Input Parameter Parsing | https://www.learnshell.org/en/Input_Parameter_Parsing | anglais | exercice | Apache 2.0
+ressource: Rosetta Code, Command-line arguments, UNIX Shell | https://rosettacode.org/wiki/Command-line_arguments#UNIX_Shell | anglais | exemples | GNU FDL

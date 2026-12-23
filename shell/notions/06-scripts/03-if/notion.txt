@@ -1,0 +1,17 @@
+titre: Faire un choix avec if
+genre: liens
+
+ressource: Linux Goffinet, Structures conditionnelles | https://linux.goffinet.org/administration/scripts-shell/#2-structures-conditionnelles | français | cours | CC BY-SA
+ressource: Wikilivres, Structures conditionnelles | https://fr.wikibooks.org/wiki/Programmation_Bash/Structures_conditionnelles | français | cours | CC BY-SA
+ressource: Wikilivres, Tests | https://fr.wikibooks.org/wiki/Programmation_Bash/Tests | français | cours | CC BY-SA
+ressource: Wikibooks, Conditional Expressions | https://en.wikibooks.org/wiki/Bash_Shell_Scripting/Conditional_Expressions | anglais | cours | CC BY-SA
+ressource: Bash Guide for Beginners, Introduction to if | https://tldp.org/LDP/Bash-Beginners-Guide/html/sect_07_01.html | anglais | cours | BSD
+ressource: Advanced Bash-Scripting Guide, Tests | https://tldp.org/LDP/abs/html/tests.html | anglais | cours | domaine public
+ressource: bash-handbook, Conditional statements | https://github.com/denysdovhan/bash-handbook#conditional-statements | anglais | cours | CC BY
+ressource: Exercism, Année bissextile | https://exercism.org/fr/tracks/bash/exercises/leap | français | exercice | MIT
+ressource: Exercism, Gouttes de pluie | https://exercism.org/fr/tracks/bash/exercises/raindrops | français | exercice | MIT
+ressource: Bash Guide for Beginners, Exercises on conditions | https://tldp.org/LDP/Bash-Beginners-Guide/html/sect_07_05.html | anglais | exercice | BSD
+ressource: Learn Shell, Decision Making | https://www.learnshell.org/en/Decision_Making | anglais | exercice | Apache 2.0
+ressource: Learn Shell, File Testing | https://www.learnshell.org/en/File_Testing | anglais | exercice | Apache 2.0
+ressource: Rosetta Code, Conditional structures, UNIX Shell | https://rosettacode.org/wiki/Conditional_structures#UNIX_Shell | anglais | exemples | GNU FDL
+ressource: Wikipedia, Test (Unix) | https://en.wikipedia.org/wiki/Test_(Unix) | anglais | article | CC BY-SA

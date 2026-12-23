@@ -1,0 +1,17 @@
+titre: Chercher un mot dans des fichiers
+genre: liens
+
+ressource: Linux Goffinet, Recherche de texte | https://linux.goffinet.org/administration/traitement-du-texte/outils-avances-traitement-du-texte/#1-recherche-de-texte | français | cours | CC BY-SA
+ressource: Cahier de l'administrateur Debian, Recherche de fichiers et dans les fichiers | https://debian-handbook.info/browse/fr-FR/stable/short-remedial-course.html#id-1.21.4.7 | français | cours | CC BY-SA
+ressource: Library Carpentry, Counting and mining with the shell | https://librarycarpentry.github.io/lc-shell/05-counting-mining.html | anglais | cours | CC BY
+ressource: Bash Guide for Beginners, Examples using grep | https://tldp.org/LDP/Bash-Beginners-Guide/html/sect_04_02.html | anglais | cours | BSD
+ressource: Wikibooks, More grep examples | https://en.wikibooks.org/wiki/A_Quick_Introduction_to_Unix/More_grep_examples | anglais | cours | CC BY-SA
+ressource: Linux Goffinet, Exercices grep | https://linux.goffinet.org/administration/traitement-du-texte/outils-avances-traitement-du-texte/#212-exercices-grep | français | exercice | CC BY-SA
+ressource: Software Carpentry, Finding Things | https://swcarpentry.github.io/shell-novice/07-find.html | anglais | exercice | CC BY
+ressource: Bash Guide for Beginners, Exercises with grep | https://tldp.org/LDP/Bash-Beginners-Guide/html/sect_04_05.html | anglais | exercice | BSD
+ressource: The Command Line Murders, une enquête à résoudre | https://github.com/veltman/clmystery | anglais | exercice | MIT
+ressource: CMD Challenge, défis dans le navigateur | https://cmdchallenge.com/ | anglais | exercice | MIT
+ressource: tldr, grep | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/grep.md | français | exemples | CC BY
+ressource: Wikipédia, Grep | https://fr.wikipedia.org/wiki/Grep | français | article | CC BY-SA
+ressource: Wikipedia, Grep | https://en.wikipedia.org/wiki/Grep | anglais | article | CC BY-SA
+ressource: ArchWiki, grep alternatives | https://wiki.archlinux.org/title/Core_utilities#grep_alternatives | anglais | référence | GNU FDL

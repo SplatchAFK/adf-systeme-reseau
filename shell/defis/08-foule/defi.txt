@@ -1,0 +1,8 @@
+titre: Seul dans la foule
+niveau: 2
+consigne: temoins.txt contient plus de mille lignes qui ressemblent toutes à un drapeau. Le vrai est la seule ligne écrite une seule fois.
+piece: memoire
+apres: shell/defi-aiguille
+notion: shell/trier
+notion: shell/tube
+empreinte: a71ff7a8f1c3150110b0acb99563fe1a1a91b57b2f934e2a645a51343aa95527

@@ -1,0 +1,15 @@
+titre: Lire un fichier sans l'ouvrir
+genre: liens
+
+ressource: Linux Goffinet, Lire avec cat | https://linux.goffinet.org/administration/traitement-du-texte/outils-de-base-traitement-du-texte/#22-cat-lecteur-de-texte | français | cours | CC BY-SA
+ressource: Linux Goffinet, Commandes less et more | https://linux.goffinet.org/administration/le-shell/aide-sous-linux/#1-commandes-less-et-more | français | cours | CC BY-SA
+ressource: Cahier de l'administrateur Debian, Consultation et modification des fichiers texte | https://debian-handbook.info/browse/fr-FR/stable/short-remedial-course.html#id-1.21.4.6 | français | cours | CC BY-SA
+ressource: Data Carpentry, Working with Files and Directories | https://datacarpentry.github.io/shell-genomics/03-working-with-files.html | anglais | cours | CC BY
+ressource: Wikibooks, File Viewing | https://en.wikibooks.org/wiki/Guide_to_Unix/Commands/File_Viewing | anglais | cours | CC BY-SA
+ressource: Wikiversité, Les filtres de texte, avec exercices | https://fr.wikiversity.org/wiki/Certification_Linux_LPI/Administrateur_syst%C3%A8me_d%C3%A9butant/Examen_101/GNU_et_commandes_Unix/Ex%C3%A9cution_de_flux_de_textes_en_utilisant_des_filtres | français | exercice | CC BY-SA
+ressource: The Command Line Murders, une enquête à résoudre | https://github.com/veltman/clmystery | anglais | exercice | MIT
+ressource: tldr, cat | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/cat.md | français | exemples | CC BY
+ressource: tldr, less | https://github.com/tldr-pages/tldr/blob/main/pages/common/less.md | anglais | exemples | CC BY
+ressource: Wikipédia, Cat (Unix) | https://fr.wikipedia.org/wiki/Cat_(Unix) | français | article | CC BY-SA
+ressource: Wikipédia, Less (Unix) | https://fr.wikipedia.org/wiki/Less_(Unix) | français | article | CC BY-SA
+ressource: Wikipedia, Less (Unix) | https://en.wikipedia.org/wiki/Less_(Unix) | anglais | article | CC BY-SA

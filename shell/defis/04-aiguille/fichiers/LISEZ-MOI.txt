@@ -1,0 +1,1 @@
+Le mot « phare » n'apparaît qu'une fois. Ce qui le suit est en base64 : la commande base64 -d le traduit.

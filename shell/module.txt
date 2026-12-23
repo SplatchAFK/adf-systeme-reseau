@@ -1,0 +1,12 @@
+id: shell
+genre: cursus
+nom: Le shell
+description: Parler à ton ordinateur avec des mots. Tu l'utilises déjà un peu en ouvrant cet outil.
+version: 0.1.0
+base: 0.1.0
+groupe: premiers-pas | Premiers pas
+groupe: fichiers | Fichiers et dossiers
+groupe: lire-et-chercher | Lire et chercher
+groupe: relier | Relier les commandes
+groupe: environnement | Ton environnement
+groupe: scripts | Écrire des scripts

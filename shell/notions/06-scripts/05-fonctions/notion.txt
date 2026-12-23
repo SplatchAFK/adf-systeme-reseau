@@ -1,0 +1,16 @@
+titre: Ranger son code dans des fonctions
+genre: liens
+
+ressource: Linux Goffinet, Fonctions | https://linux.goffinet.org/administration/scripts-shell/#17-fonctions | français | cours | CC BY-SA
+ressource: Wikilivres, Fonctions | https://fr.wikibooks.org/wiki/Programmation_Bash/Fonctions | français | cours | CC BY-SA
+ressource: Learn X in Y minutes, Bash en français | https://learnxinyminutes.com/fr/bash/ | français | cours | CC BY-SA
+ressource: Wikibooks, Shell Functions | https://en.wikibooks.org/wiki/Bash_Shell_Scripting/Shell_Functions | anglais | cours | CC BY-SA
+ressource: Wikibooks, Modularization | https://en.wikibooks.org/wiki/Bourne_Shell_Scripting/Modularization | anglais | cours | CC BY-SA
+ressource: Bash Guide for Beginners, Introduction to functions | https://tldp.org/LDP/Bash-Beginners-Guide/html/sect_11_01.html | anglais | cours | BSD
+ressource: Advanced Bash-Scripting Guide, Functions | https://tldp.org/LDP/abs/html/functions.html | anglais | cours | domaine public
+ressource: bash-handbook, Functions | https://github.com/denysdovhan/bash-handbook#functions | anglais | cours | CC BY
+ressource: Bash Guide for Beginners, Exercises on functions | https://tldp.org/LDP/Bash-Beginners-Guide/html/sect_11_04.html | anglais | exercice | BSD
+ressource: Learn Shell, Shell Functions | https://www.learnshell.org/en/Shell_Functions | anglais | exercice | Apache 2.0
+ressource: Bash Guide for Beginners, Examples of functions in scripts | https://tldp.org/LDP/Bash-Beginners-Guide/html/sect_11_02.html | anglais | exemples | BSD
+ressource: Rosetta Code, Call a function, UNIX Shell | https://rosettacode.org/wiki/Call_a_function#UNIX_Shell | anglais | exemples | GNU FDL
+ressource: Google, Function Names | https://google.github.io/styleguide/shellguide.html#function-names | anglais | référence | CC BY

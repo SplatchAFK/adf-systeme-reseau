@@ -1,0 +1,7 @@
+titre: Lire un fichier
+niveau: 1
+consigne: Un seul fichier t'attend ici. Affiche ce qu'il contient : le drapeau est dedans.
+piece: clavier
+lieu: outil
+notion: shell/lire-un-fichier
+empreinte: 22eac66daab2e6bddc8dec07cf6957ed6c8bf8a532f11463ff36b2240d4a4172

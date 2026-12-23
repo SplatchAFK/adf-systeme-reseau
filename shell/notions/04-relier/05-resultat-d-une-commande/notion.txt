@@ -1,0 +1,16 @@
+titre: Utiliser le résultat d'une commande
+genre: liens
+
+ressource: Linux Goffinet, Substitution de commandes | https://linux.goffinet.org/administration/le-shell/la-ligne-de-commande/#29-substitution-de-commandes | français | cours | CC BY-SA
+ressource: Linux Goffinet, Substitution de commandes dans un script | https://linux.goffinet.org/administration/scripts-shell/#410-substitution-de-commandes | français | cours | CC BY-SA
+ressource: Learn X in Y minutes, Bash en français | https://learnxinyminutes.com/fr/bash/ | français | cours | CC BY-SA
+ressource: Carpentries Incubator, Command substitution | https://carpentries-incubator.github.io/shell-extras/09-commandsubstitution/index.html | anglais | cours | CC BY
+ressource: Advanced Bash-Scripting Guide, Command Substitution | https://tldp.org/LDP/abs/html/commandsub.html | anglais | cours | domaine public
+ressource: Wikibooks, Pipelines And Substitution | https://en.wikibooks.org/wiki/Bash_Shell_Scripting/Pipelines_And_Substitution | anglais | cours | CC BY-SA
+ressource: Wikibooks, Variable Expansion | https://en.wikibooks.org/wiki/Bourne_Shell_Scripting/Variable_Expansion | anglais | cours | CC BY-SA
+ressource: Bash Guide for Beginners, Shell expansion | https://tldp.org/LDP/Bash-Beginners-Guide/html/sect_03_04.html | anglais | cours | BSD
+ressource: bash-handbook, Command substitution | https://github.com/denysdovhan/bash-handbook#command-substitution | anglais | cours | CC BY
+ressource: Learn Shell, Variables | https://www.learnshell.org/en/Variables | anglais | exercice | Apache 2.0
+ressource: Bash Guide for Beginners, Exercises on the environment | https://tldp.org/LDP/Bash-Beginners-Guide/html/sect_03_08.html | anglais | exercice | BSD
+ressource: Wikipedia, Command substitution | https://en.wikipedia.org/wiki/Command_substitution | anglais | article | CC BY-SA
+ressource: Google, Command Substitution | https://google.github.io/styleguide/shellguide.html#command-substitution | anglais | référence | CC BY

@@ -1,0 +1,15 @@
+titre: Trouver un fichier
+genre: liens
+
+ressource: Linux Goffinet, Recherche de fichiers | https://linux.goffinet.org/administration/arborescence-de-fichiers/recherche-de-fichiers/ | français | cours | CC BY-SA
+ressource: Cahier de l'administrateur Debian, Recherche de fichiers et dans les fichiers | https://debian-handbook.info/browse/fr-FR/stable/short-remedial-course.html#id-1.21.4.7 | français | cours | CC BY-SA
+ressource: Wikibooks, Finding Files | https://en.wikibooks.org/wiki/Guide_to_Unix/Commands/Finding_Files | anglais | cours | CC BY-SA
+ressource: Advanced Bash-Scripting Guide, Complex Commands | https://tldp.org/LDP/abs/html/moreadv.html | anglais | cours | domaine public
+ressource: Linux Goffinet, Exercice de recherche de fichiers | https://linux.goffinet.org/administration/arborescence-de-fichiers/recherche-de-fichiers/#2-exercice-de-recherche-de-fichiers | français | exercice | CC BY-SA
+ressource: Wikiversité, Trouver des fichiers | https://fr.wikiversity.org/wiki/Certification_Linux_LPI/Administrateur_syst%C3%A8me_d%C3%A9butant/Examen_101/GNU_et_commandes_Unix/Gestion_de_base_des_fichiers#Trouver_des_fichiers_dans_le_sous-r%C3%A9pertoire_d'une_arborescence | français | exercice | CC BY-SA
+ressource: GameShell, missions dans un vrai terminal | https://github.com/phyver/GameShell/blob/master/README-fr.md | français | exercice | GPL
+ressource: Software Carpentry, Finding Things | https://swcarpentry.github.io/shell-novice/07-find.html | anglais | exercice | CC BY
+ressource: tldr, find | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/find.md | français | exemples | CC BY
+ressource: Rosetta Code, Walk a directory recursively, UNIX Shell | https://rosettacode.org/wiki/Walk_a_directory/Recursively#UNIX_Shell | anglais | exemples | GNU FDL
+ressource: Wikipédia, Find | https://fr.wikipedia.org/wiki/Find | français | article | CC BY-SA
+ressource: Wikipedia, Find (Unix) | https://en.wikipedia.org/wiki/Find_(Unix) | anglais | article | CC BY-SA

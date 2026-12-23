@@ -1,0 +1,16 @@
+titre: Comprendre une commande et ses options
+genre: liens
+
+ressource: Linux Goffinet, Syntaxe des commandes | https://linux.goffinet.org/administration/le-shell/la-ligne-de-commande/#21-syntaxe-des-commandes | français | cours | CC BY-SA
+ressource: MDN, Introduction aux options de commande | https://developer.mozilla.org/fr/docs/Learn_web_development/Getting_started/Environment_setup/Command_line#introduction_aux_options_de_commande | français | cours | CC BY-SA
+ressource: Wikilivres, Syntaxe d'une commande | https://fr.wikibooks.org/wiki/Programmation_Bash/Notions_essentielles_du_shell_bash#Syntaxe | français | cours | CC BY-SA
+ressource: Wikilivres, Principes et commandes de base Unix | https://fr.wikibooks.org/wiki/Le_syst%C3%A8me_d'exploitation_GNU-Linux/Principes_et_commandes_de_base_Unix | français | cours | CC BY-SA
+ressource: Software Carpentry, General Syntax of a Shell Command | https://swcarpentry.github.io/shell-novice/02-filedir.html#general-syntax-of-a-shell-command | anglais | cours | CC BY
+ressource: Wikibooks, Simple Commands | https://en.wikibooks.org/wiki/Bash_Shell_Scripting/Simple_Commands | anglais | cours | CC BY-SA
+ressource: Introduction to Linux, Absolute basics | https://tldp.org/LDP/intro-linux/html/sect_02_02.html | anglais | cours | BSD
+ressource: Wikiversité, Travailler en ligne de commande, avec exercices | https://fr.wikiversity.org/wiki/Certification_Linux_LPI/Administrateur_syst%C3%A8me_d%C3%A9butant/Examen_101/GNU_et_commandes_Unix/Travailler_en_ligne_de_commande | français | exercice | CC BY-SA
+ressource: Exercism, Hello World | https://exercism.org/fr/tracks/bash/exercises/hello-world | français | exercice | MIT
+ressource: CMD Challenge, défis dans le navigateur | https://cmdchallenge.com/ | anglais | exercice | MIT
+ressource: tldr, echo | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/echo.md | français | exemples | CC BY
+ressource: Wikipédia, Interface en ligne de commande | https://fr.wikipedia.org/wiki/Interface_en_ligne_de_commande | français | article | CC BY-SA
+ressource: Wikipedia, Command-line interface | https://en.wikipedia.org/wiki/Command-line_interface | anglais | article | CC BY-SA

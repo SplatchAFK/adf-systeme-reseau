@@ -1,0 +1,15 @@
+titre: Gagner du temps : Tab et l'historique
+genre: liens
+
+ressource: Linux Goffinet, La tabulation | https://linux.goffinet.org/administration/le-shell/la-ligne-de-commande/#28-tabulation | français | cours | CC BY-SA
+ressource: Linux Goffinet, L'historique des commandes | https://linux.goffinet.org/administration/le-shell/la-ligne-de-commande/#27-historique-des-commandes | français | cours | CC BY-SA
+ressource: Wikilivres, La complétion | https://fr.wikibooks.org/wiki/Le_syst%C3%A8me_d'exploitation_GNU-Linux/La_compl%C3%A9tion | français | cours | CC BY-SA
+ressource: Joshua Levy, L'art de la ligne de commande, les notions de base | https://github.com/jlevy/the-art-of-command-line/blob/master/README-fr.md | français | cours | CC BY-SA
+ressource: Bash Guide for Beginners, Advantages of the Bourne Again SHell | https://tldp.org/LDP/Bash-Beginners-Guide/html/sect_01_02.html | anglais | cours | BSD
+ressource: Advanced Bash-Scripting Guide, History Commands | https://tldp.org/LDP/abs/html/histcommands.html | anglais | cours | domaine public
+ressource: tldr, history | https://github.com/tldr-pages/tldr/blob/main/pages/common/history.md | anglais | exemples | CC BY
+ressource: tldr, bind | https://github.com/tldr-pages/tldr/blob/main/pages/common/bind.md | anglais | exemples | CC BY
+ressource: Wikipedia, Command-line completion | https://en.wikipedia.org/wiki/Command-line_completion | anglais | article | CC BY-SA
+ressource: Wikipedia, Command history | https://en.wikipedia.org/wiki/Command_history | anglais | article | CC BY-SA
+ressource: ArchWiki, Tab completion | https://wiki.archlinux.org/title/Bash#Tab_completion | anglais | référence | GNU FDL
+ressource: ArchWiki, History | https://wiki.archlinux.org/title/Bash#History | anglais | référence | GNU FDL

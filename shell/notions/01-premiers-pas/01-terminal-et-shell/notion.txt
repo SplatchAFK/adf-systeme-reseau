@@ -1,0 +1,18 @@
+titre: Le terminal et le shell, c'est quoi ?
+genre: liens
+
+ressource: MDN, Bienvenue dans le terminal | https://developer.mozilla.org/fr/docs/Learn_web_development/Getting_started/Environment_setup/Command_line#bienvenue_dans_le_terminal | français | cours | CC BY-SA
+ressource: Linux Goffinet, La ligne de commande | https://linux.goffinet.org/administration/le-shell/la-ligne-de-commande/ | français | cours | CC BY-SA
+ressource: Wikilivres, Les shells | https://fr.wikibooks.org/wiki/Le_syst%C3%A8me_d'exploitation_GNU-Linux/Les_shells | français | cours | CC BY-SA
+ressource: Software Carpentry, Introducing the Shell | https://swcarpentry.github.io/shell-novice/01-intro.html | anglais | cours | CC BY
+ressource: Library Carpentry, What is the shell? | https://librarycarpentry.github.io/lc-shell/01-intro-shell.html | anglais | cours | CC BY
+ressource: Data Carpentry, Introducing the Shell | https://datacarpentry.github.io/shell-genomics/01-introduction.html | anglais | cours | CC BY
+ressource: Bash Guide for Beginners, Common shell programs | https://tldp.org/LDP/Bash-Beginners-Guide/html/sect_01_01.html | anglais | cours | BSD
+ressource: Wikiversité, Unix et Linux, avec exercices | https://fr.wikiversity.org/wiki/Certification_Linux_LPI/Administrateur_syst%C3%A8me_d%C3%A9butant/Examen_101/GNU_et_commandes_Unix/Unix_et_Linux | français | exercice | CC BY-SA
+ressource: Learn Shell, Hello, World! | https://www.learnshell.org/en/Hello%2C_World%21 | anglais | exercice | Apache 2.0
+ressource: pwn.college, Hello Hackers | https://pwn.college/linux-luminarium/hello | anglais | exercice | BSD
+ressource: Wikipédia, Interpréteur de commandes | https://fr.wikipedia.org/wiki/Interpr%C3%A9teur_de_commandes | français | article | CC BY-SA
+ressource: Wikipédia, Shell Unix | https://fr.wikipedia.org/wiki/Shell_Unix | français | article | CC BY-SA
+ressource: Wikipédia, Émulateur de terminal | https://fr.wikipedia.org/wiki/%C3%89mulateur_de_terminal | français | article | CC BY-SA
+ressource: Wikipedia, Terminal emulator | https://en.wikipedia.org/wiki/Terminal_emulator | anglais | article | CC BY-SA
+ressource: ArchWiki, Command-line shell | https://wiki.archlinux.org/title/Command-line_shell | anglais | référence | GNU FDL

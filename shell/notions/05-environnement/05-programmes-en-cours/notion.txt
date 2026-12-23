@@ -1,0 +1,18 @@
+titre: Arrêter ou mettre en pause un programme
+genre: liens
+
+ressource: Linux Goffinet, Processus Linux | https://linux.goffinet.org/administration/processus-et-demarrage/processus-linux/ | français | cours | CC BY-SA
+ressource: Wikilivres, Invoquer un programme en tâche de fond | https://fr.wikibooks.org/wiki/Le_syst%C3%A8me_d'exploitation_GNU-Linux/Invoquer_un_programme_en_t%C3%A2che_de_fond | français | cours | CC BY-SA
+ressource: Wikilivres, Processus | https://fr.wikibooks.org/wiki/Le_syst%C3%A8me_d'exploitation_GNU-Linux/Processus | français | cours | CC BY-SA
+ressource: Cahier de l'administrateur Debian, Gestion des processus | https://debian-handbook.info/browse/fr-FR/stable/short-remedial-course.html#id-1.21.4.8 | français | cours | CC BY-SA
+ressource: Carpentries Incubator, Job control | https://carpentries-incubator.github.io/shell-extras/06-job-control/index.html | anglais | cours | CC BY
+ressource: Wikibooks, Job Control | https://en.wikibooks.org/wiki/A_Quick_Introduction_to_Unix/Job_Control | anglais | cours | CC BY-SA
+ressource: Wikiversité, Processus, avec exercices | https://fr.wikiversity.org/wiki/Certification_Linux_LPI/Administrateur_syst%C3%A8me_d%C3%A9butant/Examen_101/GNU_et_commandes_Unix/Cr%C3%A9er,_surveiller_et_terminer_des_processus | français | exercice | CC BY-SA
+ressource: GameShell, missions dans un vrai terminal | https://github.com/phyver/GameShell/blob/master/README-fr.md | français | exercice | GPL
+ressource: Introduction to Linux, Exercises on processes | https://tldp.org/LDP/intro-linux/html/sect_04_06.html | anglais | exercice | BSD
+ressource: pwn.college, Processes and Jobs | https://pwn.college/linux-luminarium/processes | anglais | exercice | BSD
+ressource: tldr, kill | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/kill.md | français | exemples | CC BY
+ressource: tldr, bg | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/bg.md | français | exemples | CC BY
+ressource: Wikipédia, Kill (Unix) | https://fr.wikipedia.org/wiki/Kill_(Unix) | français | article | CC BY-SA
+ressource: Wikipédia, Signal (informatique) | https://fr.wikipedia.org/wiki/Signal_(informatique) | français | article | CC BY-SA
+ressource: Wikipedia, Job control (Unix) | https://en.wikipedia.org/wiki/Job_control_(Unix) | anglais | article | CC BY-SA

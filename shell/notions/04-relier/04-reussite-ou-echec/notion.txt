@@ -1,0 +1,16 @@
+titre: Réussite ou échec : && et ||
+genre: liens
+
+ressource: Linux Goffinet, Codes de retour | https://linux.goffinet.org/administration/le-shell/la-ligne-de-commande/#26-codes-de-retour | français | cours | CC BY-SA
+ressource: Linux Goffinet, Exécutions conditionnelles | https://linux.goffinet.org/administration/le-shell/la-ligne-de-commande/#27-ex%C3%A9cutions-conditionnelles-de-base | français | cours | CC BY-SA
+ressource: Wikilivres, Enchaînements conditionnels | https://fr.wikibooks.org/wiki/Programmation_Bash/Notions_essentielles_du_shell_bash#Encha%C3%AEnements_conditionnels | français | cours | CC BY-SA
+ressource: Wikibooks, Exit Status | https://en.wikibooks.org/wiki/Bash_Shell_Scripting/Exit_Status | anglais | cours | CC BY-SA
+ressource: Advanced Bash-Scripting Guide, Exit and Exit Status | https://tldp.org/LDP/abs/html/exit-status.html | anglais | cours | domaine public
+ressource: Advanced Bash-Scripting Guide, List Constructs | https://tldp.org/LDP/abs/html/list-cons.html | anglais | cours | domaine public
+ressource: bash-handbook, Lists of commands | https://github.com/denysdovhan/bash-handbook#lists-of-commands | anglais | cours | CC BY
+ressource: Exercism, Gestion des erreurs | https://exercism.org/fr/tracks/bash/exercises/error-handling | français | exercice | MIT
+ressource: Learn Shell, Special Variables | https://www.learnshell.org/en/Special_Variables | anglais | exercice | Apache 2.0
+ressource: pwn.college, Chaining Commands | https://pwn.college/linux-luminarium/chaining | anglais | exercice | BSD
+ressource: Rosetta Code, Short-circuit evaluation, UNIX Shell | https://rosettacode.org/wiki/Short-circuit_evaluation#UNIX_Shell | anglais | exemples | GNU FDL
+ressource: Wikipedia, Exit status | https://en.wikipedia.org/wiki/Exit_status | anglais | article | CC BY-SA
+ressource: Advanced Bash-Scripting Guide, Exit Codes With Special Meanings | https://tldp.org/LDP/abs/html/exitcodes.html | anglais | référence | domaine public

@@ -1,0 +1,18 @@
+titre: Créer un dossier ou un fichier
+genre: liens
+
+ressource: Linux Goffinet, Création d'un répertoire | https://linux.goffinet.org/administration/arborescence-de-fichiers/operations-sur-les-fichiers/#3-cr%C3%A9ation-dun-r%C3%A9pertoire | français | cours | CC BY-SA
+ressource: MDN, Créer, copier, déplacer, supprimer | https://developer.mozilla.org/fr/docs/Learn_web_development/Getting_started/Environment_setup/Command_line#cr%C3%A9er_copier_d%C3%A9placer_supprimer | français | cours | CC BY-SA
+ressource: Wikilivres, Créer un fichier ou un répertoire | https://fr.wikibooks.org/wiki/Programmation_Bash/Interactions_avec_le_syst%C3%A8me_de_fichiers#Cr%C3%A9er | français | cours | CC BY-SA
+ressource: Library Carpentry, Working with files and directories | https://librarycarpentry.github.io/lc-shell/03-working-with-files-and-folders.html | anglais | cours | CC BY
+ressource: Wikibooks, Creating Directories | https://en.wikibooks.org/wiki/A_Quick_Introduction_to_Unix/Creating_Directories | anglais | cours | CC BY-SA
+ressource: Wikibooks, Creating Files | https://en.wikibooks.org/wiki/A_Quick_Introduction_to_Unix/Creating_Files | anglais | cours | CC BY-SA
+ressource: Wikiversité, Créer et supprimer des répertoires | https://fr.wikiversity.org/wiki/Certification_Linux_LPI/Administrateur_syst%C3%A8me_d%C3%A9butant/Examen_101/GNU_et_commandes_Unix/Gestion_de_base_des_fichiers#Cr%C3%A9er_et_supprimer_des_r%C3%A9pertoires | français | exercice | CC BY-SA
+ressource: GameShell, missions dans un vrai terminal | https://github.com/phyver/GameShell/blob/master/README-fr.md | français | exercice | GPL
+ressource: Software Carpentry, Creating directories | https://swcarpentry.github.io/shell-novice/03-create.html#creating-directories | anglais | exercice | CC BY
+ressource: pwn.college, Comprehending Commands | https://pwn.college/linux-luminarium/commands | anglais | exercice | BSD
+ressource: tldr, mkdir | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/mkdir.md | français | exemples | CC BY
+ressource: tldr, touch | https://github.com/tldr-pages/tldr/blob/main/pages/common/touch.md | anglais | exemples | CC BY
+ressource: Rosetta Code, Create a file, UNIX Shell | https://rosettacode.org/wiki/Create_a_file#UNIX_Shell | anglais | exemples | GNU FDL
+ressource: Wikipédia, Mkdir | https://fr.wikipedia.org/wiki/Mkdir | français | article | CC BY-SA
+ressource: Wikipédia, Touch (Unix) | https://fr.wikipedia.org/wiki/Touch_(Unix) | français | article | CC BY-SA

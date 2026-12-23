@@ -1,0 +1,14 @@
+titre: Créer tes raccourcis (alias)
+genre: liens
+
+ressource: Linux Goffinet, Les alias | https://linux.goffinet.org/administration/le-shell/la-ligne-de-commande/#210-alias | français | cours | CC BY-SA
+ressource: Learn X in Y minutes, Bash en français | https://learnxinyminutes.com/fr/bash/ | français | cours | CC BY-SA
+ressource: Bash Guide for Beginners, Aliases | https://tldp.org/LDP/Bash-Beginners-Guide/html/sect_03_05.html | anglais | cours | BSD
+ressource: Advanced Bash-Scripting Guide, Aliases | https://tldp.org/LDP/abs/html/aliases.html | anglais | cours | domaine public
+ressource: GameShell, missions dans un vrai terminal | https://github.com/phyver/GameShell/blob/master/README-fr.md | français | exercice | GPL
+ressource: Carpentries Incubator, Aliases and bash customization | https://carpentries-incubator.github.io/shell-extras/07-aliases/index.html | anglais | exercice | CC BY
+ressource: tldr, alias | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/alias.md | français | exemples | CC BY
+ressource: tldr, unalias | https://github.com/tldr-pages/tldr/blob/main/pages/common/unalias.md | anglais | exemples | CC BY
+ressource: Wikipedia, Alias (command) | https://en.wikipedia.org/wiki/Alias_(command) | anglais | article | CC BY-SA
+ressource: ArchWiki, Aliases | https://wiki.archlinux.org/title/Bash#Aliases | anglais | référence | GNU FDL
+ressource: Google, Aliases | https://google.github.io/styleguide/shellguide.html#aliases | anglais | référence | CC BY
