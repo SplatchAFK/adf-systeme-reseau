@@ -1,0 +1,11 @@
+titre: Voir ce qui tourne
+genre: liens
+
+ressource: Linux Goffinet, Processus Linux | https://linux.goffinet.org/administration/processus-et-demarrage/processus-linux/ | français | cours | CC BY-SA
+ressource: School of SRE, Linux Server Administration | https://linkedin.github.io/school-of-sre/level101/linux_basics/linux_server_administration/ | anglais | cours | CC BY
+ressource: pwn.college, Processes and Jobs | https://pwn.college/linux-luminarium/processes | anglais | exercice | BSD
+ressource: tldr, ps | https://github.com/tldr-pages/tldr/blob/main/pages/common/ps.md | anglais | exemples | CC BY
+ressource: tldr, pstree | https://github.com/tldr-pages/tldr/blob/main/pages/linux/pstree.md | anglais | exemples | CC BY
+ressource: tldr, htop | https://github.com/tldr-pages/tldr/blob/main/pages/common/htop.md | anglais | exemples | CC BY
+ressource: Wikipédia, Ps (Unix) | https://fr.wikipedia.org/wiki/Ps_(Unix) | français | article | CC BY-SA
+ressource: Wikipedia, Top (software) | https://en.wikipedia.org/wiki/Top_(software) | anglais | article | CC BY-SA

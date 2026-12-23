@@ -1,0 +1,13 @@
+titre: Sauvegarder avant l'accident
+genre: liens
+
+ressource: Linux Goffinet, Logiciels de sauvegarde (Backup) | https://linux.goffinet.org/administration/gestion-securisee/logiciels-sauvegarde-backup/ | français | cours | CC BY-SA
+ressource: Linux Goffinet, Archivage et compression | https://linux.goffinet.org/administration/arborescence-de-fichiers/archivage-et-compression/ | français | cours | CC BY-SA
+ressource: Cahier de l'administrateur Debian, Sauvegarde | https://debian-handbook.info/browse/fr-FR/stable/sect.backup.html | français | cours | CC BY-SA
+ressource: Wikilivres, Sauvegarde de fichiers avec rsync | https://fr.wikibooks.org/wiki/Le_syst%C3%A8me_d'exploitation_GNU-Linux/sauvegarde_de_fichiers_avec_rsync | français | cours | CC BY-SA
+ressource: School of SRE, Archiving and Backup | https://linkedin.github.io/school-of-sre/level102/linux_intermediate/archiving_backup/ | anglais | cours | CC BY
+ressource: Linux Upskill Challenge, Day 16 - Archiving and compressing | https://linuxupskillchallenge.org/16/ | anglais | exercice | CC BY
+ressource: tldr, rsync | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/rsync.md | français | exemples | CC BY
+ressource: tldr, tar | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/tar.md | français | exemples | CC BY
+ressource: Wikipédia, Sauvegarde (informatique) | https://fr.wikipedia.org/wiki/Sauvegarde_(informatique) | français | article | CC BY-SA
+ressource: ArchWiki, Rsync | https://wiki.archlinux.org/title/Rsync | anglais | référence | GNU FDL

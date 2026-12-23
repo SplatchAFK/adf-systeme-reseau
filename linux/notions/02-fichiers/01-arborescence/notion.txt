@@ -1,0 +1,10 @@
+titre: Où sont rangées les choses
+genre: liens
+
+ressource: Linux Goffinet, Filesystem Hierachy Standard (FHS) | https://linux.goffinet.org/administration/arborescence-de-fichiers/filesystem-hierachy-standard/ | français | cours | CC BY-SA
+ressource: Cahier de l'administrateur Debian, Organisation de l'arborescence des fichiers | https://debian-handbook.info/browse/fr-FR/stable/sect.filesystem-hierarchy.html | français | cours | CC BY-SA
+ressource: Wikilivres, Les répertoires importants | https://fr.wikibooks.org/wiki/Le_syst%C3%A8me_d'exploitation_GNU-Linux/Les_r%C3%A9pertoires_importants | français | cours | CC BY-SA
+ressource: Introduction to Linux, About files and the file system | https://tldp.org/LDP/intro-linux/html/chap_03.html | anglais | cours | BSD
+ressource: Linux Upskill Challenge, Day 2 - Basic navigation | https://linuxupskillchallenge.org/02/ | anglais | exercice | CC BY
+ressource: tldr, tree | https://github.com/tldr-pages/tldr/blob/main/pages/common/tree.md | anglais | exemples | CC BY
+ressource: Wikipédia, Filesystem Hierarchy Standard | https://fr.wikipedia.org/wiki/Filesystem_Hierarchy_Standard | français | article | CC BY-SA

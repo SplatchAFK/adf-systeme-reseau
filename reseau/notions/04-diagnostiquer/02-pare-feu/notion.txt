@@ -1,0 +1,10 @@
+titre: Filtrer avec un pare-feu
+genre: liens
+
+ressource: Linux Goffinet, Routage et Pare-feu | https://linux.goffinet.org/administration/routage-et-pare-feu/ | français | cours | CC BY-SA
+ressource: Wikilivres, Protection avec iptables | https://fr.wikibooks.org/wiki/Le_syst%C3%A8me_d'exploitation_GNU-Linux/Protection_avec_iptables | français | cours | CC BY-SA
+ressource: Cahier de l'administrateur Debian, Pare-feu ou filtre de paquets | https://debian-handbook.info/browse/fr-FR/stable/sect.firewall-packet-filtering.html | anglais | cours | CC BY-SA
+ressource: School of SRE, Part II: Network Security | https://linkedin.github.io/school-of-sre/level101/security/network_security/ | anglais | cours | CC BY
+ressource: tldr, ufw | https://github.com/tldr-pages/tldr/blob/main/pages.fr/linux/ufw.md | français | exemples | CC BY
+ressource: Wikipédia, Pare-feu (informatique) | https://fr.wikipedia.org/wiki/Pare-feu_(informatique) | français | article | CC BY-SA
+ressource: ArchWiki, Uncomplicated Firewall | https://wiki.archlinux.org/title/Uncomplicated_Firewall | anglais | référence | GNU FDL

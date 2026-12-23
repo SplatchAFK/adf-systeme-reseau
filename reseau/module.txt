@@ -1,0 +1,10 @@
+id: reseau
+genre: cursus
+nom: Les réseaux
+description: Ce qui se passe entre le moment où tu valides une adresse et celui où la page s'affiche.
+version: 0.1.0
+base: 0.1.0
+groupe: vue-ensemble | La vue d'ensemble
+groupe: adresses | Adresses et chemins
+groupe: transport | Transporter
+groupe: diagnostiquer | Trouver la panne

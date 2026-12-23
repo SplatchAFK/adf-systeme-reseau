@@ -1,0 +1,10 @@
+titre: Ce qui se passe quand tu ouvres une page
+genre: liens
+
+ressource: MDN, Le fonctionnement de l'Internet | https://developer.mozilla.org/fr/docs/Learn_web_development/Howto/Web_mechanics/How_does_the_Internet_work | français | cours | CC BY-SA
+ressource: MDN, Comment fonctionne le Web | https://developer.mozilla.org/fr/docs/Learn_web_development/Getting_started/Web_standards/How_the_web_works | français | cours | CC BY-SA
+ressource: Wikilivres, Introduction aux réseaux | https://fr.wikibooks.org/wiki/Les_r%C3%A9seaux_informatiques/Introduction_aux_r%C3%A9seaux | français | cours | CC BY-SA
+ressource: Security in a Box, Comment fonctionne internet et comment il peut être censuré | https://securityinabox.org/fr/internet-connection/how-the-internet-works | français | cours | CC BY-SA
+ressource: School of SRE, Linux Networking Fundamentals | https://linkedin.github.io/school-of-sre/level101/linux_networking/intro/ | anglais | cours | CC BY
+ressource: Computer Networks, A Systems Approach, Applications | https://book.systemsapproach.org/foundation/applications.html | anglais | cours | CC BY
+ressource: Wikipédia, Internet | https://fr.wikipedia.org/wiki/Internet | français | article | CC BY-SA

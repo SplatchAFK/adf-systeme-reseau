@@ -1,0 +1,10 @@
+id: linux
+genre: cursus
+nom: Linux
+description: Le système qui fait tourner la plupart des serveurs, vu de l'intérieur.
+version: 0.1.0
+base: 0.1.0
+groupe: decouvrir | Découvrir Linux
+groupe: fichiers | Fichiers et droits
+groupe: vivre-avec | Vivre avec
+groupe: tenir | Garder une machine saine

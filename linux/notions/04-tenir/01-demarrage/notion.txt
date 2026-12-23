@@ -1,0 +1,9 @@
+titre: Du bouton à l'écran d'accueil
+genre: liens
+
+ressource: Linux Goffinet, Noyau Linux | https://linux.goffinet.org/administration/processus-et-demarrage/noyau-linux/ | français | cours | CC BY-SA
+ressource: Wikilivres, Le démarrage de l'ordinateur | https://fr.wikibooks.org/wiki/Les_syst%C3%A8mes_d'exploitation/Le_d%C3%A9marrage_de_l'ordinateur | français | cours | CC BY-SA
+ressource: Wikilivres, Le noyau Linux et les modules | https://fr.wikibooks.org/wiki/Le_syst%C3%A8me_d'exploitation_GNU-Linux/Le_noyau_Linux_et_les_modules | français | cours | CC BY-SA
+ressource: Cahier de l'administrateur Debian, Configuration du chargeur d'amorçage | https://debian-handbook.info/browse/fr-FR/stable/sect.config-bootloader.html | anglais | cours | CC BY-SA
+ressource: Wikipédia, GNU GRUB | https://fr.wikipedia.org/wiki/GNU_GRUB | français | article | CC BY-SA
+ressource: ArchWiki, Arch boot process | https://wiki.archlinux.org/title/Arch_boot_process | anglais | référence | GNU FDL

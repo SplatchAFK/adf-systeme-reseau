@@ -1,0 +1,11 @@
+titre: Installer Linux
+genre: liens
+
+ressource: Linux Goffinet, Installation Linux Debian | https://linux.goffinet.org/administration/introduction-a-linux/installation-linux-debian/ | français | cours | CC BY-SA
+ressource: Cahier de l'administrateur Debian, Étapes du programme d'installation | https://debian-handbook.info/browse/fr-FR/stable/sect.installation-steps.html | français | cours | CC BY-SA
+ressource: Cahier de l'administrateur Debian, Après le premier démarrage | https://debian-handbook.info/browse/fr-FR/stable/sect.after-first-boot.html | français | cours | CC BY-SA
+ressource: Wikilivres, Installation | https://fr.wikibooks.org/wiki/Le_syst%C3%A8me_d'exploitation_GNU-Linux/Installation | français | cours | CC BY-SA
+ressource: Wikilivres, Partitionnement du disque | https://fr.wikibooks.org/wiki/Le_syst%C3%A8me_d'exploitation_GNU-Linux/Partitionnement_du_disque | français | cours | CC BY-SA
+ressource: Linux Upskill Challenge, Day 0 - Creating Your Own Server in the Cloud | https://linuxupskillchallenge.org/00-VPS-big/ | anglais | exercice | CC BY
+ressource: Wikipédia, Live USB | https://fr.wikipedia.org/wiki/Live_USB | français | article | CC BY-SA
+ressource: ArchWiki, Installation guide | https://wiki.archlinux.org/title/Installation_guide | anglais | référence | GNU FDL

@@ -1,0 +1,10 @@
+titre: Linux, c'est quoi ?
+genre: liens
+
+ressource: Linux Goffinet, Évolution de Linux | https://linux.goffinet.org/administration/introduction-a-linux/evolution-de-linux/ | français | cours | CC BY-SA
+ressource: Wikilivres, Unix et Linux | https://fr.wikibooks.org/wiki/Le_syst%C3%A8me_d'exploitation_GNU-Linux/Unix_et_Linux | français | cours | CC BY-SA
+ressource: Wikilivres, Qu'est-ce qu'un système d'exploitation ? | https://fr.wikibooks.org/wiki/Le_syst%C3%A8me_d'exploitation_GNU-Linux/Qu'est-ce_qu'un_syst%C3%A8me_d'exploitation_%3F | français | cours | CC BY-SA
+ressource: Introduction to Linux, What is Linux? | https://tldp.org/LDP/intro-linux/html/chap_01.html | anglais | cours | BSD
+ressource: School of SRE, Linux Basics | https://linkedin.github.io/school-of-sre/level101/linux_basics/intro/ | anglais | cours | CC BY
+ressource: Wikipédia, Linux | https://fr.wikipedia.org/wiki/Linux | français | article | CC BY-SA
+ressource: Wikipédia, Système d'exploitation | https://fr.wikipedia.org/wiki/Syst%C3%A8me_d'exploitation | français | article | CC BY-SA

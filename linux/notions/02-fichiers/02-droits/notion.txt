@@ -1,0 +1,12 @@
+titre: Qui a le droit de faire quoi
+genre: liens
+
+ressource: Linux Goffinet, Permissions Linux | https://linux.goffinet.org/administration/securite-locale/permissions-linux/ | français | cours | CC BY-SA
+ressource: Wikilivres, Propriétaires et droits d'accès | https://fr.wikibooks.org/wiki/Le_syst%C3%A8me_d'exploitation_GNU-Linux/Propri%C3%A9taires_et_droits_d'acc%C3%A8s | français | cours | CC BY-SA
+ressource: Cahier de l'administrateur Debian, Gestion des droits | https://debian-handbook.info/browse/fr-FR/stable/sect.rights-management.html | anglais | cours | CC BY-SA
+ressource: Linux Upskill Challenge, Day 14 - Who has permission? | https://linuxupskillchallenge.org/14/ | anglais | exercice | CC BY
+ressource: pwn.college, Perceiving Permissions | https://pwn.college/linux-luminarium/permissions | anglais | exercice | BSD
+ressource: tldr, chmod | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/chmod.md | français | exemples | CC BY
+ressource: tldr, chown | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/chown.md | français | exemples | CC BY
+ressource: Wikipédia, Permissions UNIX | https://fr.wikipedia.org/wiki/Permissions_UNIX | français | article | CC BY-SA
+ressource: ArchWiki, File permissions and attributes | https://wiki.archlinux.org/title/File_permissions_and_attributes | anglais | référence | GNU FDL

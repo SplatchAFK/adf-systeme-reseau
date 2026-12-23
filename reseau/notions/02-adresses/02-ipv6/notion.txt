@@ -1,0 +1,10 @@
+titre: IPv6
+genre: liens
+
+ressource: Cahier de l'administrateur Debian, IPv6 | https://debian-handbook.info/browse/fr-FR/stable/sect.ipv6.html | anglais | cours | CC BY-SA
+ressource: Computer Networks, A Systems Approach, IP Version 6 | https://book.systemsapproach.org/scaling/ipv6.html | anglais | cours | CC BY
+ressource: Computer Networking, UCLouvain, The network layer | https://beta.computer-networking.info/syllabus/default/protocols/ipv6.html | anglais | cours | CC BY-SA
+ressource: Wikipédia, IPv6 | https://fr.wikipedia.org/wiki/IPv6 | français | article | CC BY-SA
+ressource: Wikipédia, Adresse IPv6 | https://fr.wikipedia.org/wiki/Adresse_IPv6 | français | article | CC BY-SA
+ressource: Wikipédia, Transition d'IPv4 vers IPv6 | https://fr.wikipedia.org/wiki/Transition_d'IPv4_vers_IPv6 | français | article | CC BY-SA
+ressource: ArchWiki, IPv6 | https://wiki.archlinux.org/title/IPv6 | anglais | référence | GNU FDL

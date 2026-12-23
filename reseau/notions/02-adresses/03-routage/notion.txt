@@ -1,0 +1,10 @@
+titre: Comment un paquet trouve son chemin
+genre: liens
+
+ressource: Wikilivres, Le matériel de couche réseau : les routeurs | https://fr.wikibooks.org/wiki/Les_r%C3%A9seaux_informatiques/Le_mat%C3%A9riel_de_couche_r%C3%A9seau_:_les_routeurs | français | cours | CC BY-SA
+ressource: Wikilivres, Les protocoles de routage | https://fr.wikibooks.org/wiki/Les_r%C3%A9seaux_informatiques/Les_protocoles_de_routage | français | cours | CC BY-SA
+ressource: Computer Networks, A Systems Approach, Routing | https://book.systemsapproach.org/internetworking/routing.html | anglais | cours | CC BY
+ressource: School of SRE, IP Routing and Data Link Layer | https://linkedin.github.io/school-of-sre/level101/linux_networking/ipr/ | anglais | cours | CC BY
+ressource: tldr, traceroute | https://github.com/tldr-pages/tldr/blob/main/pages/common/traceroute.md | anglais | exemples | CC BY
+ressource: Wikipédia, Routage | https://fr.wikipedia.org/wiki/Routage | français | article | CC BY-SA
+ressource: Wikipédia, Traceroute | https://fr.wikipedia.org/wiki/Traceroute | français | article | CC BY-SA

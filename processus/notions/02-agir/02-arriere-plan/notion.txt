@@ -1,0 +1,12 @@
+titre: Laisser tourner en arrière-plan
+genre: liens
+
+ressource: Wikilivres, Invoquer un programme en tâche de fond | https://fr.wikibooks.org/wiki/Le_syst%C3%A8me_d'exploitation_GNU-Linux/Invoquer_un_programme_en_t%C3%A2che_de_fond | français | cours | CC BY-SA
+ressource: Linux Goffinet, Consoles virtuelles screen | https://linux.goffinet.org/administration/processus-et-demarrage/consoles-virtuelles-screen/ | français | cours | CC BY-SA
+ressource: pwn.college, Terminal Multiplexing | https://pwn.college/linux-luminarium/terminal-multiplexing | anglais | exercice | BSD
+ressource: tldr, tmux | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/tmux.md | français | exemples | CC BY
+ressource: tldr, nohup | https://github.com/tldr-pages/tldr/blob/main/pages/common/nohup.md | anglais | exemples | CC BY
+ressource: tldr, jobs | https://github.com/tldr-pages/tldr/blob/main/pages/common/jobs.md | anglais | exemples | CC BY
+ressource: Wikipédia, GNU Screen | https://fr.wikipedia.org/wiki/GNU_Screen | français | article | CC BY-SA
+ressource: Wikipédia, Tmux | https://fr.wikipedia.org/wiki/Tmux | français | article | CC BY-SA
+ressource: ArchWiki, Tmux | https://wiki.archlinux.org/title/Tmux | anglais | référence | GNU FDL

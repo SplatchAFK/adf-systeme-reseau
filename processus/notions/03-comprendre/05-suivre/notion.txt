@@ -1,0 +1,12 @@
+titre: Suivre un programme à la trace
+genre: liens
+
+ressource: Wikilivres, Le noyau d'un système d'exploitation | https://fr.wikibooks.org/wiki/Les_syst%C3%A8mes_d'exploitation/Le_noyau_d'un_syst%C3%A8me_d'exploitation | français | cours | CC BY-SA
+ressource: School of SRE, System Calls | https://linkedin.github.io/school-of-sre/level102/system_calls_and_signals/system_calls/ | anglais | cours | CC BY
+ressource: School of SRE, Troubleshooting Example | https://linkedin.github.io/school-of-sre/level102/system_troubleshooting_and_performance/troubleshooting-example/ | anglais | cours | CC BY
+ressource: pwn.college, Software Introspection | https://pwn.college/computing-101/introspecting | anglais | exercice | BSD
+ressource: pwn.college, Debugging Refresher | https://pwn.college/computing-101/debugging-refresher | anglais | exercice | BSD
+ressource: tldr, strace | https://github.com/tldr-pages/tldr/blob/main/pages/linux/strace.md | anglais | exemples | CC BY
+ressource: Wikipédia, Appel système | https://fr.wikipedia.org/wiki/Appel_syst%C3%A8me | français | article | CC BY-SA
+ressource: Wikipédia, Strace | https://fr.wikipedia.org/wiki/Strace | français | article | CC BY-SA
+ressource: ArchWiki, Debugging | https://wiki.archlinux.org/title/Debugging | anglais | référence | GNU FDL

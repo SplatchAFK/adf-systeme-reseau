@@ -1,0 +1,14 @@
+titre: Pourquoi ça ne marche pas ?
+genre: liens
+
+ressource: Aide de GNOME, Dépannage du réseau sans fil | https://help.gnome.org/gnome-help/net-wireless-troubleshooting.html.fr | français | cours | CC BY-SA
+ressource: Linux Goffinet, Synthèse rapide des commandes réseau sous Linux | https://linux.goffinet.org/administration/configuration-du-reseau/synthese-des-commandes-reseau/ | français | cours | CC BY-SA
+ressource: Linux Goffinet, Outils Linux réseau | https://linux.goffinet.org/administration/configuration-du-reseau/outils-linux-reseau/ | français | cours | CC BY-SA
+ressource: Cahier de l'administrateur Debian, Outils de diagnostic réseau | https://debian-handbook.info/browse/fr-FR/stable/sect.network-diagnosis-tools.html | français | cours | CC BY-SA
+ressource: Wikilivres, La gestion des erreurs : le protocole ICMP | https://fr.wikibooks.org/wiki/Les_r%C3%A9seaux_informatiques/La_gestion_des_erreurs_:_le_protocole_ICMP | français | cours | CC BY-SA
+ressource: Linux Upskill Challenge, Day 9 - Diving into networking | https://linuxupskillchallenge.org/09/ | anglais | exercice | CC BY
+ressource: tldr, ip | https://github.com/tldr-pages/tldr/blob/main/pages.fr/linux/ip.md | français | exemples | CC BY
+ressource: tldr, ping | https://github.com/tldr-pages/tldr/blob/main/pages/common/ping.md | anglais | exemples | CC BY
+ressource: tldr, ss | https://github.com/tldr-pages/tldr/blob/main/pages/linux/ss.md | anglais | exemples | CC BY
+ressource: Wikipédia, Ping (logiciel) | https://fr.wikipedia.org/wiki/Ping_(logiciel) | français | article | CC BY-SA
+ressource: ArchWiki, Network configuration | https://wiki.archlinux.org/title/Network_configuration | anglais | référence | GNU FDL

@@ -1,0 +1,10 @@
+titre: Les services et systemd
+genre: liens
+
+ressource: Linux Goffinet, Démarrage du système Linux | https://linux.goffinet.org/administration/processus-et-demarrage/demarrage-du-systeme-linux/ | français | cours | CC BY-SA
+ressource: Wikilivres, Le processus d'initialisation | https://fr.wikibooks.org/wiki/Le_syst%C3%A8me_d'exploitation_GNU-Linux/Le_processus_d'initialisation | français | cours | CC BY-SA
+ressource: Cahier de l'administrateur Debian, Services Unix | https://debian-handbook.info/browse/fr-FR/stable/unix-services.html | anglais | cours | CC BY-SA
+ressource: Linux Upskill Challenge, Day 7 - The server and its services | https://linuxupskillchallenge.org/07/ | anglais | exercice | CC BY
+ressource: tldr, systemctl | https://github.com/tldr-pages/tldr/blob/main/pages.fr/linux/systemctl.md | français | exemples | CC BY
+ressource: Wikipédia, Systemd | https://fr.wikipedia.org/wiki/Systemd | français | article | CC BY-SA
+ressource: ArchWiki, Systemd | https://wiki.archlinux.org/title/Systemd | anglais | référence | GNU FDL

@@ -1,0 +1,10 @@
+titre: Choisir sa distribution
+genre: liens
+
+ressource: Linux Goffinet, Distributions Linux et cycles de maintenance | https://linux.goffinet.org/administration/introduction-a-linux/distributions-linux-et-cycles-de-maintenance/ | français | cours | CC BY-SA
+ressource: Linux Goffinet, Environnements de bureau Linux | https://linux.goffinet.org/administration/introduction-a-linux/environnements-de-bureau/ | français | cours | CC BY-SA
+ressource: Cahier de l'administrateur Debian, Rôle d'une distribution | https://debian-handbook.info/browse/fr-FR/stable/sect.role-of-distributions.html | français | cours | CC BY-SA
+ressource: Cahier de l'administrateur Debian, Annexe A. Distributions dérivées | https://debian-handbook.info/browse/fr-FR/stable/derivative-distributions.html | français | cours | CC BY-SA
+ressource: Wikilivres, Distributions Linux | https://fr.wikibooks.org/wiki/Le_syst%C3%A8me_d'exploitation_GNU-Linux/Distributions_Linux | français | cours | CC BY-SA
+ressource: Wikipédia, Distribution Linux | https://fr.wikipedia.org/wiki/Distribution_Linux | français | article | CC BY-SA
+ressource: Wikipedia, Comparison of Linux distributions | https://en.wikipedia.org/wiki/Comparison_of_Linux_distributions | anglais | article | CC BY-SA

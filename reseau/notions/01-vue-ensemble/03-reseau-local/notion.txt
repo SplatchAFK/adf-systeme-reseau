@@ -1,0 +1,11 @@
+titre: Le réseau de la maison
+genre: liens
+
+ressource: Aide de GNOME, Adresse MAC | https://help.gnome.org/gnome-help/net-macaddress.html.fr | français | cours | CC BY-SA
+ressource: Wikilivres, La couche liaison | https://fr.wikibooks.org/wiki/Les_r%C3%A9seaux_informatiques/La_couche_liaison | français | cours | CC BY-SA
+ressource: Wikilivres, Le matériel des couches 1 et 2 (physique et liaison) | https://fr.wikibooks.org/wiki/Les_r%C3%A9seaux_informatiques/Le_mat%C3%A9riel_des_couches_1_et_2_(physique_et_liaison) | français | cours | CC BY-SA
+ressource: Wikilivres, La traduction des adresses IP en adresses MAC : ARP et NDP | https://fr.wikibooks.org/wiki/Les_r%C3%A9seaux_informatiques/La_traduction_des_adresses_IP_en_adresses_MAC_:_ARP_et_NDP | français | cours | CC BY-SA
+ressource: Computer Networks, A Systems Approach, Switched Ethernet | https://book.systemsapproach.org/internetworking/ethernet.html | anglais | cours | CC BY
+ressource: Computer Networking, UCLouvain, Datalink layer technologies | https://beta.computer-networking.info/syllabus/default/protocols/lan.html | anglais | cours | CC BY-SA
+ressource: Wikipédia, Adresse MAC | https://fr.wikipedia.org/wiki/Adresse_MAC | français | article | CC BY-SA
+ressource: Wikipédia, Commutateur réseau | https://fr.wikipedia.org/wiki/Commutateur_r%C3%A9seau | français | article | CC BY-SA

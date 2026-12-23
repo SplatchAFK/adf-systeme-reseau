@@ -1,0 +1,11 @@
+titre: Le cadenas : TLS et HTTPS
+genre: liens
+
+ressource: Linux Goffinet, Transport Layer Security (TLS) | https://linux.goffinet.org/administration/confidentialite/transport-layer-security-tls | français | cours | CC BY-SA
+ressource: Autodéfense contre la surveillance, EFF, Que dois-je savoir sur le chiffrement ? | https://ssd.eff.org/fr/module/que-devrais-je-savoir-au-sujet-du-chiffrement%E2%80%89 | français | cours | CC BY
+ressource: Cahier de l'administrateur Debian, X.509 certificates | https://debian-handbook.info/browse/fr-FR/stable/sect.x509-cert.html | anglais | cours | CC BY-SA
+ressource: Computer Networking, UCLouvain, Transport Layer Security | https://beta.computer-networking.info/syllabus/default/protocols/tls.html | anglais | cours | CC BY-SA
+ressource: Rosetta Code, HTTPS | https://rosettacode.org/wiki/HTTPS | anglais | exemples | GNU FDL
+ressource: Wikipédia, Transport Layer Security | https://fr.wikipedia.org/wiki/Transport_Layer_Security | français | article | CC BY-SA
+ressource: Wikipédia, Certificat électronique | https://fr.wikipedia.org/wiki/Certificat_%C3%A9lectronique | français | article | CC BY-SA
+ressource: MDN, Transport Layer Security (TLS) | https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Transport_Layer_Security | anglais | référence | CC BY-SA

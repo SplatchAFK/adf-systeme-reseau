@@ -1,0 +1,12 @@
+titre: Des noms à la place des nombres
+genre: liens
+
+ressource: Wikilivres, Le serveur de noms BIND | https://fr.wikibooks.org/wiki/Le_syst%C3%A8me_d'exploitation_GNU-Linux/Le_serveur_de_noms_BIND | français | cours | CC BY-SA
+ressource: Privacy Guides, Introduction aux DNS | https://www.privacyguides.org/fr/advanced/dns-overview/ | français | cours | CC BY-SA
+ressource: MDN, Comprendre les noms de domaine | https://developer.mozilla.org/fr/docs/Learn_web_development/Howto/Web_mechanics/What_is_a_domain_name | français | cours | CC BY-SA
+ressource: School of SRE, DNS | https://linkedin.github.io/school-of-sre/level101/linux_networking/dns/ | anglais | cours | CC BY
+ressource: Cahier de l'administrateur Debian, Serveur de noms (DNS) | https://debian-handbook.info/browse/fr-FR/stable/sect.domain-name-servers.html | anglais | cours | CC BY-SA
+ressource: Computer Networking, UCLouvain, The Domain Name System | https://beta.computer-networking.info/syllabus/default/protocols/dns.html | anglais | cours | CC BY-SA
+ressource: Rosetta Code, DNS query | https://rosettacode.org/wiki/DNS_query | anglais | exemples | GNU FDL
+ressource: tldr, dig | https://github.com/tldr-pages/tldr/blob/main/pages/common/dig.md | anglais | exemples | CC BY
+ressource: Wikipédia, Domain Name System | https://fr.wikipedia.org/wiki/Domain_Name_System | français | article | CC BY-SA

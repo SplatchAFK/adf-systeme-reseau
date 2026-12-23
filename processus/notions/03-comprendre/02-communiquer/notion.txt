@@ -1,0 +1,11 @@
+titre: Se parler entre programmes
+genre: liens
+
+ressource: Wikilivres, Redirection des entrées/sorties | https://fr.wikibooks.org/wiki/Le_syst%C3%A8me_d'exploitation_GNU-Linux/Redirection_des_entr%C3%A9es/sorties | français | cours | CC BY-SA
+ressource: Software Carpentry, Pipes and Filters | https://swcarpentry.github.io/shell-novice/04-pipefilter.html | anglais | cours | CC BY
+ressource: pwn.college, Practicing Piping | https://pwn.college/linux-luminarium/piping | anglais | exercice | BSD
+ressource: tldr, mkfifo | https://github.com/tldr-pages/tldr/blob/main/pages/common/mkfifo.md | anglais | exemples | CC BY
+ressource: Wikipédia, Communication inter-processus | https://fr.wikipedia.org/wiki/Communication_inter-processus | français | article | CC BY-SA
+ressource: Wikipédia, Tube (shell) | https://fr.wikipedia.org/wiki/Tube_(shell) | français | article | CC BY-SA
+ressource: Wikipédia, Tube nommé | https://fr.wikipedia.org/wiki/Tube_nomm%C3%A9 | français | article | CC BY-SA
+ressource: Wikipedia, Inter-process communication | https://en.wikipedia.org/wiki/Inter-process_communication | anglais | article | CC BY-SA

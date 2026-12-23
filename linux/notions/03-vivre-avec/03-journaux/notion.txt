@@ -1,0 +1,11 @@
+titre: Lire les journaux
+genre: liens
+
+ressource: Linux Goffinet, Journalisation Systemd et Syslog | https://linux.goffinet.org/administration/gestion-securisee/journalisation-systemd-syslog/ | français | cours | CC BY-SA
+ressource: Cahier de l'administrateur Debian, Les événements système de syslog | https://debian-handbook.info/browse/fr-FR/stable/sect.syslog.html | français | cours | CC BY-SA
+ressource: Wikilivres, Les fichiers journaux syslog | https://fr.wikibooks.org/wiki/Le_syst%C3%A8me_d'exploitation_GNU-Linux/Les_fichiers_journaux_syslog | français | cours | CC BY-SA
+ressource: Linux Upskill Challenge, Day 18 - Logs, monitoring and troubleshooting | https://linuxupskillchallenge.org/18/ | anglais | exercice | CC BY
+ressource: tldr, journalctl | https://github.com/tldr-pages/tldr/blob/main/pages/linux/journalctl.md | anglais | exemples | CC BY
+ressource: tldr, dmesg | https://github.com/tldr-pages/tldr/blob/main/pages/linux/dmesg.md | anglais | exemples | CC BY
+ressource: Wikipédia, Syslog | https://fr.wikipedia.org/wiki/Syslog | français | article | CC BY-SA
+ressource: ArchWiki, Systemd/Journal | https://wiki.archlinux.org/title/Systemd/Journal | anglais | référence | GNU FDL

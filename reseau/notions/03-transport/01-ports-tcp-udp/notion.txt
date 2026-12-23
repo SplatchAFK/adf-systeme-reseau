@@ -1,0 +1,11 @@
+titre: Ports, TCP et UDP
+genre: liens
+
+ressource: Wikilivres, La couche transport : UDP et TCP | https://fr.wikibooks.org/wiki/Les_r%C3%A9seaux_informatiques/La_couche_transport_:_UDP_et_TCP | français | cours | CC BY-SA
+ressource: School of SRE, TCP | https://linkedin.github.io/school-of-sre/level101/linux_networking/tcp/ | anglais | cours | CC BY
+ressource: School of SRE, UDP | https://linkedin.github.io/school-of-sre/level101/linux_networking/udp/ | anglais | cours | CC BY
+ressource: Computer Networks, A Systems Approach, Reliable Byte Stream (TCP) | https://book.systemsapproach.org/e2e/tcp.html | anglais | cours | CC BY
+ressource: Computer Networking, UCLouvain, The Transmission Control Protocol | https://beta.computer-networking.info/syllabus/default/protocols/tcp.html | anglais | cours | CC BY-SA
+ressource: Wikipédia, Port (logiciel) | https://fr.wikipedia.org/wiki/Port_(logiciel) | français | article | CC BY-SA
+ressource: Wikipédia, Transmission Control Protocol | https://fr.wikipedia.org/wiki/Transmission_Control_Protocol | français | article | CC BY-SA
+ressource: Wikipédia, User Datagram Protocol | https://fr.wikipedia.org/wiki/User_Datagram_Protocol | français | article | CC BY-SA

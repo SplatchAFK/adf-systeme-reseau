@@ -1,0 +1,13 @@
+titre: Lire une adresse IP
+genre: liens
+
+ressource: Aide de GNOME, Qu’est-ce qu’une adresse IP ? | https://help.gnome.org/gnome-help/net-what-is-ip-address.html.fr | français | cours | CC BY-SA
+ressource: Aide de GNOME, Recherche de votre adresse IP | https://help.gnome.org/gnome-help/net-findip.html.fr | français | cours | CC BY-SA
+ressource: Wikilivres, L'adressage IP | https://fr.wikibooks.org/wiki/Les_r%C3%A9seaux_informatiques/L'adressage_IP | français | cours | CC BY-SA
+ressource: Wikilivres, Les masques de sous-réseau | https://fr.wikibooks.org/wiki/Les_r%C3%A9seaux_informatiques/Les_masques_de_sous-r%C3%A9seau | français | cours | CC BY-SA
+ressource: Computer Networks, A Systems Approach, Internet (IP) | https://book.systemsapproach.org/internetworking/basic-ip.html | anglais | cours | CC BY
+ressource: Rosetta Code, Canonicalize CIDR | https://rosettacode.org/wiki/Canonicalize_CIDR | anglais | exemples | GNU FDL
+ressource: Rosetta Code, Parse an IP Address | https://rosettacode.org/wiki/Parse_an_IP_Address | anglais | exemples | GNU FDL
+ressource: Wikipédia, Adresse IP | https://fr.wikipedia.org/wiki/Adresse_IP | français | article | CC BY-SA
+ressource: Wikipédia, Sous-réseau | https://fr.wikipedia.org/wiki/Sous-r%C3%A9seau | français | article | CC BY-SA
+ressource: Wikipedia, Classless Inter-Domain Routing | https://en.wikipedia.org/wiki/Classless_Inter-Domain_Routing | anglais | article | CC BY-SA

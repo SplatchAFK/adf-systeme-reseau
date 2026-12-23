@@ -1,0 +1,10 @@
+titre: Recevoir une adresse et sortir sur internet
+genre: liens
+
+ressource: Wikilivres, L'obtention d'une IPv4 : le protocole DHCP | https://fr.wikibooks.org/wiki/Les_r%C3%A9seaux_informatiques/L'obtention_d'une_IPv4_:_le_protocole_DHCP | français | cours | CC BY-SA
+ressource: Wikilivres, Le serveur de configuration réseau DHCP | https://fr.wikibooks.org/wiki/Le_syst%C3%A8me_d'exploitation_GNU-Linux/Le_serveur_de_configuration_r%C3%A9seau_DHCP | français | cours | CC BY-SA
+ressource: Cahier de l'administrateur Debian, DHCP | https://debian-handbook.info/browse/fr-FR/stable/sect.dhcp.html | anglais | cours | CC BY-SA
+ressource: Wikipédia, Dynamic Host Configuration Protocol | https://fr.wikipedia.org/wiki/Dynamic_Host_Configuration_Protocol | français | article | CC BY-SA
+ressource: Wikipédia, Network address translation | https://fr.wikipedia.org/wiki/Network_address_translation | français | article | CC BY-SA
+ressource: Wikipedia, Network address translation | https://en.wikipedia.org/wiki/Network_address_translation | anglais | article | CC BY-SA
+ressource: ArchWiki, Dhcpcd | https://wiki.archlinux.org/title/Dhcpcd | anglais | référence | GNU FDL

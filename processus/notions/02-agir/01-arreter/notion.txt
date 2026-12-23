@@ -1,0 +1,12 @@
+titre: Arrêter un programme bloqué
+genre: liens
+
+ressource: Linux Goffinet, Processus Linux | https://linux.goffinet.org/administration/processus-et-demarrage/processus-linux/ | français | cours | CC BY-SA
+ressource: Wikilivres, Processus | https://fr.wikibooks.org/wiki/Le_syst%C3%A8me_d'exploitation_GNU-Linux/Processus | français | cours | CC BY-SA
+ressource: School of SRE, Signals | https://linkedin.github.io/school-of-sre/level102/system_calls_and_signals/signals/ | anglais | cours | CC BY
+ressource: pwn.college, Processes and Jobs | https://pwn.college/linux-luminarium/processes | anglais | exercice | BSD
+ressource: tldr, kill | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/kill.md | français | exemples | CC BY
+ressource: tldr, killall | https://github.com/tldr-pages/tldr/blob/main/pages/common/killall.md | anglais | exemples | CC BY
+ressource: Wikipédia, Signal (informatique) | https://fr.wikipedia.org/wiki/Signal_(informatique) | français | article | CC BY-SA
+ressource: Wikipédia, Kill (Unix) | https://fr.wikipedia.org/wiki/Kill_(Unix) | français | article | CC BY-SA
+ressource: Wikipedia, Signal (IPC) | https://en.wikipedia.org/wiki/Signal_(IPC) | anglais | article | CC BY-SA

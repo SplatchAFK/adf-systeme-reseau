@@ -1,0 +1,9 @@
+titre: Lancer une tâche à heure fixe
+genre: liens
+
+ressource: Linux Goffinet, Tâches planifiées at cron | https://linux.goffinet.org/administration/gestion-securisee/taches-planifiees-at-cron-systemd/ | français | cours | CC BY-SA
+ressource: Cahier de l'administrateur Debian, Planification de tâches : cron et atd | https://debian-handbook.info/browse/fr-FR/stable/sect.task-scheduling-cron-atd.html | français | cours | CC BY-SA
+ressource: Wikilivres, L'ordonnanceur de travaux cron | https://fr.wikibooks.org/wiki/Le_syst%C3%A8me_d'exploitation_GNU-Linux/L'ordonnanceur_de_travaux_cron | français | cours | CC BY-SA
+ressource: Linux Upskill Challenge, Day 10 - Scheduling tasks | https://linuxupskillchallenge.org/10/ | anglais | exercice | CC BY
+ressource: Wikipédia, Cron | https://fr.wikipedia.org/wiki/Cron | français | article | CC BY-SA
+ressource: ArchWiki, Cron | https://wiki.archlinux.org/title/Cron | anglais | référence | GNU FDL

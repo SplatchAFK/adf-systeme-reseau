@@ -1,0 +1,11 @@
+titre: Parler à un serveur web
+genre: liens
+
+ressource: MDN, Un aperçu de HTTP | https://developer.mozilla.org/fr/docs/Web/HTTP/Guides/Overview | français | cours | CC BY-SA
+ressource: MDN, Messages HTTP | https://developer.mozilla.org/fr/docs/Web/HTTP/Guides/Messages | français | cours | CC BY-SA
+ressource: Wikilivres, La couche application : le web et ses protocoles | https://fr.wikibooks.org/wiki/Les_r%C3%A9seaux_informatiques/La_couche_application_:_le_web_et_ses_protocoles | français | cours | CC BY-SA
+ressource: School of SRE, HTTP | https://linkedin.github.io/school-of-sre/level101/linux_networking/http/ | anglais | cours | CC BY
+ressource: Everything curl, HTTP with curl | https://everything.curl.dev/http/index.html | anglais | cours | CC BY
+ressource: tldr, curl | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/curl.md | français | exemples | CC BY
+ressource: Rosetta Code, HTTP | https://rosettacode.org/wiki/HTTP | anglais | exemples | GNU FDL
+ressource: MDN, Codes de statut de réponse HTTP | https://developer.mozilla.org/fr/docs/Web/HTTP/Reference/Status | français | référence | CC BY-SA

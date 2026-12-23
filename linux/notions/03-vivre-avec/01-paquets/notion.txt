@@ -1,0 +1,12 @@
+titre: Installer et mettre à jour
+genre: liens
+
+ressource: Linux Goffinet, Paquets Linux | https://linux.goffinet.org/administration/installation-logiciels/paquets-linux/ | français | cours | CC BY-SA
+ressource: Cahier de l'administrateur Debian, Commandes aptitude, apt-get et apt | https://debian-handbook.info/browse/fr-FR/stable/sect.apt-get.html | français | cours | CC BY-SA
+ressource: Cahier de l'administrateur Debian, Recherche de paquets | https://debian-handbook.info/browse/fr-FR/stable/sect.searching-packages.html | français | cours | CC BY-SA
+ressource: Wikilivres, Installation de nouveaux logiciels | https://fr.wikibooks.org/wiki/Le_syst%C3%A8me_d'exploitation_GNU-Linux/Installation_de_nouveaux_logiciels | français | cours | CC BY-SA
+ressource: School of SRE, Package Management | https://linkedin.github.io/school-of-sre/level102/linux_intermediate/package_management/ | anglais | cours | CC BY
+ressource: Linux Upskill Challenge, Day 15 - Deeper into repositories… | https://linuxupskillchallenge.org/15/ | anglais | exercice | CC BY
+ressource: tldr, apt | https://github.com/tldr-pages/tldr/blob/main/pages.fr/linux/apt.md | français | exemples | CC BY
+ressource: Wikipédia, Gestionnaire de paquets | https://fr.wikipedia.org/wiki/Gestionnaire_de_paquets | français | article | CC BY-SA
+ressource: ArchWiki, Pacman/Rosetta | https://wiki.archlinux.org/title/Pacman/Rosetta | anglais | référence | GNU FDL

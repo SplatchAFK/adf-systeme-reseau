@@ -1,0 +1,10 @@
+titre: Donner la priorité
+genre: liens
+
+ressource: Wikilivres, La multiprogrammation | https://fr.wikibooks.org/wiki/Les_syst%C3%A8mes_d'exploitation/La_multiprogrammation | français | cours | CC BY-SA
+ressource: tldr, renice | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/renice.md | français | exemples | CC BY
+ressource: tldr, nice | https://github.com/tldr-pages/tldr/blob/main/pages/common/nice.md | anglais | exemples | CC BY
+ressource: Wikipédia, Nice (Unix) | https://fr.wikipedia.org/wiki/Nice_(Unix) | français | article | CC BY-SA
+ressource: Wikipédia, Ordonnancement (informatique) | https://fr.wikipedia.org/wiki/Ordonnancement_(informatique) | français | article | CC BY-SA
+ressource: Wikipedia, Nice (Unix) | https://en.wikipedia.org/wiki/Nice_(Unix) | anglais | article | CC BY-SA
+ressource: Noyau Linux, CFS Scheduler | https://docs.kernel.org/scheduler/sched-design-CFS.html | anglais | référence | GPL

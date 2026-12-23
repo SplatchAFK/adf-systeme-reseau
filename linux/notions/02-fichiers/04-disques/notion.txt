@@ -1,0 +1,11 @@
+titre: Disques et systèmes de fichiers
+genre: liens
+
+ressource: Linux Goffinet, Disques sous Linux | https://linux.goffinet.org/administration/disques-et-stockage-lvm/disques-linux/ | français | cours | CC BY-SA
+ressource: Wikilivres, Les systèmes de fichiers | https://fr.wikibooks.org/wiki/Le_syst%C3%A8me_d'exploitation_GNU-Linux/Les_syst%C3%A8mes_de_fichiers | français | cours | CC BY-SA
+ressource: Wikilivres, Les systèmes de fichiers | https://fr.wikibooks.org/wiki/Les_syst%C3%A8mes_d'exploitation/Les_syst%C3%A8mes_de_fichiers | français | cours | CC BY-SA
+ressource: School of SRE, Storage Media | https://linkedin.github.io/school-of-sre/level102/linux_intermediate/storage_media/ | anglais | cours | CC BY
+ressource: tldr, df | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/df.md | français | exemples | CC BY
+ressource: tldr, lsblk | https://github.com/tldr-pages/tldr/blob/main/pages/linux/lsblk.md | anglais | exemples | CC BY
+ressource: Wikipédia, Système de fichiers | https://fr.wikipedia.org/wiki/Syst%C3%A8me_de_fichiers | français | article | CC BY-SA
+ressource: ArchWiki, File systems | https://wiki.archlinux.org/title/File_systems | anglais | référence | GNU FDL

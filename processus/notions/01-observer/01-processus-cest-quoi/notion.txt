@@ -1,0 +1,10 @@
+titre: Un programme qui tourne, c'est quoi ?
+genre: liens
+
+ressource: Linux Goffinet, Processus Linux | https://linux.goffinet.org/administration/processus-et-demarrage/processus-linux/ | français | cours | CC BY-SA
+ressource: Wikilivres, La multiprogrammation | https://fr.wikibooks.org/wiki/Les_syst%C3%A8mes_d'exploitation/La_multiprogrammation | français | cours | CC BY-SA
+ressource: Wikilivres, Processus | https://fr.wikibooks.org/wiki/Le_syst%C3%A8me_d'exploitation_GNU-Linux/Processus | français | cours | CC BY-SA
+ressource: Introduction to Linux, Processes | https://tldp.org/LDP/intro-linux/html/chap_04.html | anglais | cours | BSD
+ressource: pwn.college, Your First Program | https://pwn.college/computing-101/your-first-program | anglais | exercice | BSD
+ressource: Wikipédia, Processus (informatique) | https://fr.wikipedia.org/wiki/Processus_(informatique) | français | article | CC BY-SA
+ressource: Wikipédia, Multitâche | https://fr.wikipedia.org/wiki/Multit%C3%A2che | français | article | CC BY-SA

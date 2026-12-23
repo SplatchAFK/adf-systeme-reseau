@@ -1,0 +1,11 @@
+titre: Qui prend toute la place ?
+genre: liens
+
+ressource: Wikilivres, La gestion de la mémoire | https://fr.wikibooks.org/wiki/Les_syst%C3%A8mes_d'exploitation/La_gestion_de_la_m%C3%A9moire | français | cours | CC BY-SA
+ressource: School of SRE, Command-line tools | https://linkedin.github.io/school-of-sre/level101/metrics_and_monitoring/command-line_tools/ | anglais | cours | CC BY
+ressource: School of SRE, Important Tools | https://linkedin.github.io/school-of-sre/level102/system_troubleshooting_and_performance/important-tools/ | anglais | cours | CC BY
+ressource: tldr, free | https://github.com/tldr-pages/tldr/blob/main/pages/linux/free.md | anglais | exemples | CC BY
+ressource: tldr, vmstat | https://github.com/tldr-pages/tldr/blob/main/pages/linux/vmstat.md | anglais | exemples | CC BY
+ressource: Wikipédia, Load average | https://fr.wikipedia.org/wiki/Load_average | français | article | CC BY-SA
+ressource: Wikipédia, Mémoire virtuelle | https://fr.wikipedia.org/wiki/M%C3%A9moire_virtuelle | français | article | CC BY-SA
+ressource: ArchWiki, Improving performance | https://wiki.archlinux.org/title/Improving_performance | anglais | référence | GNU FDL

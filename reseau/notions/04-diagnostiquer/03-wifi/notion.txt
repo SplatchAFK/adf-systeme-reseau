@@ -1,0 +1,11 @@
+titre: Le Wi-Fi
+genre: liens
+
+ressource: Aide de GNOME, Réseau sans fil | https://help.gnome.org/gnome-help/net-wireless.html.fr | français | cours | CC BY-SA
+ressource: Wikilivres, Réseaux sans fil | https://fr.wikibooks.org/wiki/Le_syst%C3%A8me_d'exploitation_GNU-Linux/R%C3%A9seaux_sans_fil | français | cours | CC BY-SA
+ressource: Privacy Guides, Micrologiciel de routeur | https://www.privacyguides.org/fr/router/ | français | cours | CC BY-SA
+ressource: Computer Networks, A Systems Approach, Wireless Networks | https://book.systemsapproach.org/direct/wireless.html | anglais | cours | CC BY
+ressource: Computer Networking, UCLouvain, Wireless networks | https://beta.computer-networking.info/syllabus/default/protocols/lan.html#wireless-networks | anglais | cours | CC BY-SA
+ressource: Wikipédia, Wi-Fi | https://fr.wikipedia.org/wiki/Wi-Fi | français | article | CC BY-SA
+ressource: Wikipédia, Wi-Fi Protected Access | https://fr.wikipedia.org/wiki/Wi-Fi_Protected_Access | français | article | CC BY-SA
+ressource: ArchWiki, Network configuration/Wireless | https://wiki.archlinux.org/title/Network_configuration/Wireless | anglais | référence | GNU FDL
