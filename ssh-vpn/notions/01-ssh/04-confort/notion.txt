@@ -1,0 +1,11 @@
+titre: Se faciliter la vie
+genre: liens
+
+ressource: Documentation de VS Code, Remote Development using SSH | https://code.visualstudio.com/docs/remote/ssh | anglais | cours | CC BY
+ressource: tldr, autossh | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/autossh.md | français | exemples | CC BY
+ressource: tldr, tmux | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/tmux.md | français | exemples | CC BY
+ressource: tldr, mosh | https://github.com/tldr-pages/tldr/blob/main/pages/common/mosh.md | anglais | exemples | CC BY
+ressource: Wikipedia, Mosh (software) | https://en.wikipedia.org/wiki/Mosh_(software) | anglais | article | CC BY-SA
+ressource: Manuel d'OpenBSD, Ssh_config(5) | https://man.openbsd.org/ssh_config.5 | anglais | référence | BSD
+ressource: ArchWiki, Configuration | https://wiki.archlinux.org/title/OpenSSH#Configuration | anglais | référence | GNU FDL
+ressource: Manuel d'OpenBSD, Ssh(1) | https://man.openbsd.org/ssh.1 | anglais | référence | BSD

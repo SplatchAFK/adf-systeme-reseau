@@ -1,0 +1,10 @@
+titre: Éviter les embouteillages
+genre: liens
+
+ressource: Computer Networks, A Systems Approach, TCP Congestion Control | https://book.systemsapproach.org/congestion/tcpcc.html | anglais | cours | CC BY
+ressource: Computer Networks, A Systems Approach, Issues in Resource Allocation | https://book.systemsapproach.org/congestion/issues.html | anglais | cours | CC BY
+ressource: Wikipédia, Algorithme TCP | https://fr.wikipedia.org/wiki/Algorithme_TCP | français | article | CC BY-SA
+ressource: Wikipédia, Qualité de service | https://fr.wikipedia.org/wiki/Qualit%C3%A9_de_service | français | article | CC BY-SA
+ressource: Wikipedia, TCP congestion control | https://en.wikipedia.org/wiki/TCP_congestion_control | anglais | article | CC BY-SA
+ressource: Wikipedia, Network congestion | https://en.wikipedia.org/wiki/Network_congestion | anglais | article | CC BY-SA
+ressource: Wikipedia, Bufferbloat | https://en.wikipedia.org/wiki/Bufferbloat | anglais | article | CC BY-SA

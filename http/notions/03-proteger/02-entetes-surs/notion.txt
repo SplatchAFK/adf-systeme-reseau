@@ -1,0 +1,10 @@
+titre: Des en-têtes qui protègent
+genre: liens
+
+ressource: MDN, Content Security Policy (CSP) | https://developer.mozilla.org/fr/docs/Web/HTTP/Guides/CSP | français | cours | CC BY-SA
+ressource: MDN, Practical security implementation guides | https://developer.mozilla.org/en-US/docs/Web/Security/Practical_implementation_guides | anglais | cours | CC BY-SA
+ressource: Wikipédia, Content Security Policy | https://fr.wikipedia.org/wiki/Content_Security_Policy | français | article | CC BY-SA
+ressource: Wikipédia, HTTP Strict Transport Security | https://fr.wikipedia.org/wiki/HTTP_Strict_Transport_Security | français | article | CC BY-SA
+ressource: Wikipedia, HTTP Strict Transport Security | https://en.wikipedia.org/wiki/HTTP_Strict_Transport_Security | anglais | article | CC BY-SA
+ressource: Wikipedia, Clickjacking | https://en.wikipedia.org/wiki/Clickjacking | anglais | article | CC BY-SA
+ressource: OWASP Cheat Sheets, HTTP Security Response Headers Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/HTTP_Headers_Cheat_Sheet.html | anglais | référence | CC BY-SA

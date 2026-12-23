@@ -1,0 +1,10 @@
+titre: Comment ça marche
+genre: liens
+
+ressource: Wikilivres, Les supports de transmission | https://fr.wikibooks.org/wiki/Les_r%C3%A9seaux_informatiques/Les_supports_de_transmission | français | cours | CC BY-SA
+ressource: Computer Networks, A Systems Approach, Wireless Networks | https://book.systemsapproach.org/direct/wireless.html | anglais | cours | CC BY
+ressource: Wikipédia, Wi-Fi | https://fr.wikipedia.org/wiki/Wi-Fi | français | article | CC BY-SA
+ressource: Wikipédia, IEEE 802.11 | https://fr.wikipedia.org/wiki/IEEE_802.11 | français | article | CC BY-SA
+ressource: Wikipédia, Onde radio | https://fr.wikipedia.org/wiki/Onde_radio | français | article | CC BY-SA
+ressource: Wikipedia, Wi-Fi | https://en.wikipedia.org/wiki/Wi-Fi | anglais | article | CC BY-SA
+ressource: Wikipedia, Radio wave | https://en.wikipedia.org/wiki/Radio_wave | anglais | article | CC BY-SA

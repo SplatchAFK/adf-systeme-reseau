@@ -1,0 +1,10 @@
+titre: Dans la même pièce
+genre: liens
+
+ressource: Wikilivres, La couche liaison | https://fr.wikibooks.org/wiki/Les_r%C3%A9seaux_informatiques/La_couche_liaison | français | cours | CC BY-SA
+ressource: Wikilivres, La traduction des adresses IP en adresses MAC : ARP et NDP | https://fr.wikibooks.org/wiki/Les_r%C3%A9seaux_informatiques/La_traduction_des_adresses_IP_en_adresses_MAC_:_ARP_et_NDP | français | cours | CC BY-SA
+ressource: Computer Networks, A Systems Approach, Multi-Access Networks | https://book.systemsapproach.org/direct/ethernet.html | anglais | cours | CC BY
+ressource: tldr, arp | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/arp.md | français | exemples | CC BY
+ressource: Wikipédia, Ethernet | https://fr.wikipedia.org/wiki/Ethernet | français | article | CC BY-SA
+ressource: Wikipédia, Adresse MAC | https://fr.wikipedia.org/wiki/Adresse_MAC | français | article | CC BY-SA
+ressource: Wikipédia, Address Resolution Protocol | https://fr.wikipedia.org/wiki/Address_Resolution_Protocol | français | article | CC BY-SA

@@ -1,0 +1,9 @@
+id: http
+genre: cursus
+nom: HTTP en détail
+description: Ce que ton navigateur dit vraiment au serveur.
+version: 0.1.0
+base: 0.1.0
+groupe: parler | La conversation
+groupe: souvenir | Se souvenir
+groupe: proteger | Protéger et accélérer

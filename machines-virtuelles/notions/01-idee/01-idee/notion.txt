@@ -1,0 +1,10 @@
+titre: Un ordinateur dans l'ordinateur
+genre: liens
+
+ressource: Wikilivres, L'accélération matérielle de la virtualisation | https://fr.wikibooks.org/wiki/Fonctionnement_d'un_ordinateur/L'acc%C3%A9l%C3%A9ration_mat%C3%A9rielle_de_la_virtualisation | français | cours | CC BY-SA
+ressource: Cahier de l'administrateur Debian, Virtualisation | https://debian-handbook.info/browse/fr-FR/stable/sect.virtualization.html | français | cours | CC BY-SA
+ressource: Wikipédia, Machine virtuelle | https://fr.wikipedia.org/wiki/Machine_virtuelle | français | article | CC BY-SA
+ressource: Wikipédia, Virtualisation | https://fr.wikipedia.org/wiki/Virtualisation | français | article | CC BY-SA
+ressource: Wikipédia, Hyperviseur | https://fr.wikipedia.org/wiki/Hyperviseur | français | article | CC BY-SA
+ressource: Wikipedia, Hypervisor | https://en.wikipedia.org/wiki/Hypervisor | anglais | article | CC BY-SA
+ressource: Wikipedia, Virtual machine | https://en.wikipedia.org/wiki/Virtual_machine | anglais | article | CC BY-SA

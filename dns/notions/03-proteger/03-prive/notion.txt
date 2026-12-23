@@ -1,0 +1,10 @@
+titre: Des questions plus discrètes
+genre: liens
+
+ressource: Privacy Guides, Introduction aux DNS | https://www.privacyguides.org/fr/advanced/dns-overview/ | français | cours | CC BY-SA
+ressource: Privacy Guides, Résolveurs DNS | https://www.privacyguides.org/fr/dns/ | français | cours | CC BY-SA
+ressource: Wikipédia, Pi-hole | https://fr.wikipedia.org/wiki/Pi-hole | français | article | CC BY-SA
+ressource: Wikipedia, DNS over HTTPS | https://en.wikipedia.org/wiki/DNS_over_HTTPS | anglais | article | CC BY-SA
+ressource: Wikipedia, DNS over TLS | https://en.wikipedia.org/wiki/DNS_over_TLS | anglais | article | CC BY-SA
+ressource: Wikipedia, Public recursive name server | https://en.wikipedia.org/wiki/Public_recursive_name_server | anglais | article | CC BY-SA
+ressource: Wikipedia, DNS blocking | https://en.wikipedia.org/wiki/DNS_blocking | anglais | article | CC BY-SA

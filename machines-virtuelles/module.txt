@@ -1,0 +1,9 @@
+id: machines-virtuelles
+genre: cursus
+nom: Les machines virtuelles
+description: Un ordinateur dans ton ordinateur, à casser sans risque.
+version: 0.1.0
+base: 0.1.0
+groupe: idee | L'idée
+groupe: faire | La faire tourner
+groupe: usage | S'en servir

@@ -1,0 +1,10 @@
+titre: Comprendre la réponse
+genre: liens
+
+ressource: MDN, Redirections en HTTP | https://developer.mozilla.org/fr/docs/Web/HTTP/Guides/Redirections | français | cours | CC BY-SA
+ressource: Everything curl, Responses | https://everything.curl.dev/http/response.html | anglais | cours | CC BY
+ressource: Wikipédia, Liste des codes HTTP | https://fr.wikipedia.org/wiki/Liste_des_codes_HTTP | français | article | CC BY-SA
+ressource: Wikipédia, Erreur HTTP 404 | https://fr.wikipedia.org/wiki/Erreur_HTTP_404 | français | article | CC BY-SA
+ressource: Wikipedia, List of HTTP status codes | https://en.wikipedia.org/wiki/List_of_HTTP_status_codes | anglais | article | CC BY-SA
+ressource: Wikipedia, URL redirection | https://en.wikipedia.org/wiki/URL_redirection | anglais | article | CC BY-SA
+ressource: MDN, Codes de statut de réponse HTTP | https://developer.mozilla.org/fr/docs/Web/HTTP/Reference/Status | français | référence | CC BY-SA

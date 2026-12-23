@@ -1,0 +1,11 @@
+titre: Portée et débit
+genre: liens
+
+ressource: Wikilivres, La couche physique | https://fr.wikibooks.org/wiki/Les_r%C3%A9seaux_informatiques/La_couche_physique | français | cours | CC BY-SA
+ressource: Wikipédia, Bilan de liaison | https://fr.wikipedia.org/wiki/Bilan_de_liaison | français | article | CC BY-SA
+ressource: Wikipédia, MIMO (télécommunications) | https://fr.wikipedia.org/wiki/MIMO_(t%C3%A9l%C3%A9communications) | français | article | CC BY-SA
+ressource: Wikipédia, IEEE 802.11ax | https://fr.wikipedia.org/wiki/IEEE_802.11ax | français | article | CC BY-SA
+ressource: Wikipedia, Free-space path loss | https://en.wikipedia.org/wiki/Free-space_path_loss | anglais | article | CC BY-SA
+ressource: Wikipedia, DBm | https://en.wikipedia.org/wiki/DBm | anglais | article | CC BY-SA
+ressource: Wikipedia, MIMO | https://en.wikipedia.org/wiki/MIMO | anglais | article | CC BY-SA
+ressource: Wikipedia, Wireless mesh network | https://en.wikipedia.org/wiki/Wireless_mesh_network | anglais | article | CC BY-SA

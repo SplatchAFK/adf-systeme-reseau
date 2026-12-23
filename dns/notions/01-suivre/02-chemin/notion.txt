@@ -1,0 +1,11 @@
+titre: Qui répond, et dans quel ordre
+genre: liens
+
+ressource: Computer Networks, A Systems Approach, Infrastructure Applications | https://book.systemsapproach.org/applications/infrastructure.html | anglais | cours | CC BY
+ressource: tldr, dig | https://github.com/tldr-pages/tldr/blob/main/pages/common/dig.md | anglais | exemples | CC BY
+ressource: tldr, nslookup | https://github.com/tldr-pages/tldr/blob/main/pages/common/nslookup.md | anglais | exemples | CC BY
+ressource: tldr, host | https://github.com/tldr-pages/tldr/blob/main/pages/common/host.md | anglais | exemples | CC BY
+ressource: Rosetta Code, DNS query | https://rosettacode.org/wiki/DNS_query | anglais | exemples | GNU FDL
+ressource: Wikipédia, Serveur racine du DNS | https://fr.wikipedia.org/wiki/Serveur_racine_du_DNS | français | article | CC BY-SA
+ressource: Wikipedia, Name server | https://en.wikipedia.org/wiki/Name_server | anglais | article | CC BY-SA
+ressource: ArchWiki, Domain name resolution | https://wiki.archlinux.org/title/Domain_name_resolution | anglais | référence | GNU FDL

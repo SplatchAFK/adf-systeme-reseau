@@ -1,0 +1,11 @@
+titre: Comptes et groupes
+genre: liens
+
+ressource: Linux Goffinet, Utilisateurs et groupes Linux | https://linux.goffinet.org/administration/securite-locale/utilisateurs-et-groupes-linux/ | français | cours | CC BY-SA
+ressource: Cahier de l'administrateur Debian, Base de données des utilisateurs et des groupes | https://debian-handbook.info/browse/fr-FR/stable/sect.user-group-databases.html | français | cours | CC BY-SA
+ressource: Cahier de l'administrateur Debian, Création de compte | https://debian-handbook.info/browse/fr-FR/stable/sect.creating-accounts.html | français | cours | CC BY-SA
+ressource: tldr, passwd | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/passwd.md | français | exemples | CC BY
+ressource: tldr, useradd | https://github.com/tldr-pages/tldr/blob/main/pages.fr/linux/useradd.md | français | exemples | CC BY
+ressource: tldr, usermod | https://github.com/tldr-pages/tldr/blob/main/pages.fr/linux/usermod.md | français | exemples | CC BY
+ressource: Wikipédia, Passwd | https://fr.wikipedia.org/wiki/Passwd | français | article | CC BY-SA
+ressource: ArchWiki, Users and groups | https://wiki.archlinux.org/title/Users_and_groups | anglais | référence | GNU FDL

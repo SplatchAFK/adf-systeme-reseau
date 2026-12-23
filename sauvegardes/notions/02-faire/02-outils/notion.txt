@@ -1,0 +1,11 @@
+titre: Des outils tout prêts
+genre: liens
+
+ressource: Cahier de l'administrateur Debian, Sauvegarde | https://debian-handbook.info/browse/fr-FR/stable/sect.backup.html | français | cours | CC BY-SA
+ressource: tldr, borg | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/borg.md | français | exemples | CC BY
+ressource: tldr, restic | https://github.com/tldr-pages/tldr/blob/main/pages/common/restic.md | anglais | exemples | CC BY
+ressource: Wikipedia, Borg (backup software) | https://en.wikipedia.org/wiki/Borg_(backup_software) | anglais | article | CC BY-SA
+ressource: Wikipedia, BackupPC | https://en.wikipedia.org/wiki/BackupPC | anglais | article | CC BY-SA
+ressource: ArchWiki, Synchronization and backup programs | https://wiki.archlinux.org/title/Synchronization_and_backup_programs | anglais | référence | GNU FDL
+ressource: ArchWiki, Borg backup | https://wiki.archlinux.org/title/Borg_backup | anglais | référence | GNU FDL
+ressource: ArchWiki, Duplicity | https://wiki.archlinux.org/title/Duplicity | anglais | référence | GNU FDL

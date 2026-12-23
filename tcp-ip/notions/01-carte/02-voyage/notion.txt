@@ -1,0 +1,9 @@
+titre: Le voyage d'un message
+genre: liens
+
+ressource: MDN, Comment fonctionne le Web | https://developer.mozilla.org/fr/docs/Learn_web_development/Getting_started/Web_standards/How_the_web_works | français | cours | CC BY-SA
+ressource: Computer Networks, A Systems Approach, Problem: Building a Network | https://book.systemsapproach.org/foundation/problem.html | anglais | cours | CC BY
+ressource: Wikipédia, Paquet (réseau) | https://fr.wikipedia.org/wiki/Paquet_(r%C3%A9seau) | français | article | CC BY-SA
+ressource: Wikipédia, Commutation de paquets | https://fr.wikipedia.org/wiki/Commutation_de_paquets | français | article | CC BY-SA
+ressource: Wikipedia, Packet switching | https://en.wikipedia.org/wiki/Packet_switching | anglais | article | CC BY-SA
+ressource: Wikipedia, End-to-end principle | https://en.wikipedia.org/wiki/End-to-end_principle | anglais | article | CC BY-SA

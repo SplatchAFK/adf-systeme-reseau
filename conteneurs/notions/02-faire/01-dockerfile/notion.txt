@@ -1,0 +1,11 @@
+titre: Écrire sa recette
+genre: liens
+
+ressource: Wikilivres, Dockerfile | https://fr.wikibooks.org/wiki/Docker/Dockerfile | français | cours | CC BY-SA
+ressource: Documentation de Docker, Write your first Dockerfile | https://docs.docker.com/get-started/docker-concepts/building-images/writing-a-dockerfile/ | anglais | cours | Apache 2.0
+ressource: Documentation de Docker, Building best practices | https://docs.docker.com/build/building/best-practices/ | anglais | cours | Apache 2.0
+ressource: tldr, docker build | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/docker-build.md | français | exemples | CC BY
+ressource: Learn X in Y minutes, Docker | https://learnxinyminutes.com/docker/ | anglais | exemples | CC BY-SA
+ressource: Wikipédia, Docker (logiciel) | https://fr.wikipedia.org/wiki/Docker_(logiciel) | français | article | CC BY-SA
+ressource: Wikipedia, Docker (software) | https://en.wikipedia.org/wiki/Docker_(software) | anglais | article | CC BY-SA
+ressource: Documentation de Docker, Dockerfile reference | https://docs.docker.com/reference/dockerfile/ | anglais | référence | Apache 2.0

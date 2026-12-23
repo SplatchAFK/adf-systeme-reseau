@@ -1,0 +1,11 @@
+titre: Le protéger
+genre: liens
+
+ressource: Linux Goffinet, Partie 12. Secure Shell | https://linux.goffinet.org/administration/secure-shell/introduction/ | français | cours | CC BY-SA
+ressource: Wikipédia, Authentification forte | https://fr.wikipedia.org/wiki/Authentification_forte | français | article | CC BY-SA
+ressource: Wikipedia, Multi-factor authentication | https://en.wikipedia.org/wiki/Multi-factor_authentication | anglais | article | CC BY-SA
+ressource: Wikipedia, Public key fingerprint | https://en.wikipedia.org/wiki/Public_key_fingerprint | anglais | article | CC BY-SA
+ressource: Wikipedia, Trust on first use | https://en.wikipedia.org/wiki/Trust_on_first_use | anglais | article | CC BY-SA
+ressource: Manuel d'OpenBSD, Sshd_config(5) | https://man.openbsd.org/sshd_config.5 | anglais | référence | BSD
+ressource: ArchWiki, Protection | https://wiki.archlinux.org/title/OpenSSH#Protection | anglais | référence | GNU FDL
+ressource: ArchWiki, Fail2ban | https://wiki.archlinux.org/title/Fail2ban | anglais | référence | GNU FDL

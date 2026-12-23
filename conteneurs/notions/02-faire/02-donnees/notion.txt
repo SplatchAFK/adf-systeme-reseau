@@ -1,0 +1,10 @@
+titre: Garder ses données
+genre: liens
+
+ressource: Documentation de Kubernetes, Volumes | https://kubernetes.io/fr/docs/concepts/storage/volumes/ | français | cours | CC BY
+ressource: Documentation de Docker, Storage | https://docs.docker.com/engine/storage/ | anglais | cours | Apache 2.0
+ressource: Documentation de Docker, Volumes | https://docs.docker.com/engine/storage/volumes/ | anglais | cours | Apache 2.0
+ressource: Documentation de Docker, Bind mounts | https://docs.docker.com/engine/storage/bind-mounts/ | anglais | cours | Apache 2.0
+ressource: Documentation de Docker, Keep data with volumes and bind mounts | https://docs.docker.com/get-started/docker-concepts/running-containers/persisting-container-data/ | anglais | cours | Apache 2.0
+ressource: tldr, docker volume | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/docker-volume.md | français | exemples | CC BY
+ressource: Wikipédia, Persistance (informatique) | https://fr.wikipedia.org/wiki/Persistance_(informatique) | français | article | CC BY-SA

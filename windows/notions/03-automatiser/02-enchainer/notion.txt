@@ -1,0 +1,10 @@
+titre: Enchaîner des objets
+genre: liens
+
+ressource: Documentation de PowerShell, Chapitre 4 : One-liners et pipeline | https://learn.microsoft.com/fr-fr/powershell/scripting/learn/ps101/04-pipelines | français | cours | CC BY
+ressource: Documentation de PowerShell, Chapitre 5 - Mise en forme, alias, fournisseurs, comparaison | https://learn.microsoft.com/fr-fr/powershell/scripting/learn/ps101/05-formatting-aliases-providers-comparison | français | cours | CC BY
+ressource: Documentation de PowerShell, Sélection de parties d’objets | https://learn.microsoft.com/fr-fr/powershell/scripting/samples/selecting-parts-of-objects--select-object- | français | cours | CC BY
+ressource: Documentation de PowerShell, Tri d’objets | https://learn.microsoft.com/fr-fr/powershell/scripting/samples/sorting-objects | français | cours | CC BY
+ressource: Documentation de PowerShell, Tout ce que vous avez toujours voulu savoir sur les tableaux | https://learn.microsoft.com/fr-fr/powershell/scripting/learn/deep-dives/everything-about-arrays | français | cours | CC BY
+ressource: Wikipédia, Tube (shell) | https://fr.wikipedia.org/wiki/Tube_(shell) | français | article | CC BY-SA
+ressource: Wikipedia, Pipeline (Unix) | https://en.wikipedia.org/wiki/Pipeline_(Unix) | anglais | article | CC BY-SA

@@ -1,0 +1,9 @@
+id: adressage
+genre: cursus
+nom: Adresses et sous-réseaux
+description: Découper un réseau sans se tromper dans les calculs.
+version: 0.1.0
+base: 0.1.0
+groupe: ipv4 | IPv4
+groupe: donner | Donner des adresses
+groupe: ipv6 | IPv6

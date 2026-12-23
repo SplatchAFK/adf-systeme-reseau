@@ -1,0 +1,11 @@
+titre: Une route de secours
+genre: liens
+
+ressource: Computer Networks, A Systems Approach, Routing | https://book.systemsapproach.org/internetworking/routing.html | anglais | cours | CC BY
+ressource: Wikipédia, Virtual Router Redundancy Protocol | https://fr.wikipedia.org/wiki/Virtual_Router_Redundancy_Protocol | français | article | CC BY-SA
+ressource: Wikipédia, Haute disponibilité | https://fr.wikipedia.org/wiki/Haute_disponibilit%C3%A9 | français | article | CC BY-SA
+ressource: Wikipédia, Agrégation de liens | https://fr.wikipedia.org/wiki/Agr%C3%A9gation_de_liens | français | article | CC BY-SA
+ressource: Wikipedia, Virtual Router Redundancy Protocol | https://en.wikipedia.org/wiki/Virtual_Router_Redundancy_Protocol | anglais | article | CC BY-SA
+ressource: Wikipedia, High availability | https://en.wikipedia.org/wiki/High_availability | anglais | article | CC BY-SA
+ressource: Wikipedia, Link aggregation | https://en.wikipedia.org/wiki/Link_aggregation | anglais | article | CC BY-SA
+ressource: Wikipedia, Multihoming | https://en.wikipedia.org/wiki/Multihoming | anglais | article | CC BY-SA

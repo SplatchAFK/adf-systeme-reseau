@@ -1,0 +1,12 @@
+titre: Sans mot de passe
+genre: liens
+
+ressource: Linux Goffinet, Partie 12. Secure Shell | https://linux.goffinet.org/administration/secure-shell/introduction/ | français | cours | CC BY-SA
+ressource: Cahier de l'administrateur Debian, Connexion à distance | https://debian-handbook.info/browse/fr-FR/stable/sect.remote-login.html | français | cours | CC BY-SA
+ressource: Documentation de GitHub, Génération d’une nouvelle clé SSH et ajout de celle-ci à ssh-agent | https://docs.github.com/fr/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent | français | cours | CC BY
+ressource: tldr, ssh keygen | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/ssh-keygen.md | français | exemples | CC BY
+ressource: tldr, ssh copy id | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/ssh-copy-id.md | français | exemples | CC BY
+ressource: tldr, ssh agent | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/ssh-agent.md | français | exemples | CC BY
+ressource: Wikipédia, Cryptographie asymétrique | https://fr.wikipedia.org/wiki/Cryptographie_asym%C3%A9trique | français | article | CC BY-SA
+ressource: ArchWiki, SSH keys | https://wiki.archlinux.org/title/SSH_keys | anglais | référence | GNU FDL
+ressource: Manuel d'OpenBSD, Ssh-keygen(1) | https://man.openbsd.org/ssh-keygen.1 | anglais | référence | BSD

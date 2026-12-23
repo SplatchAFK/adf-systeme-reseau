@@ -1,0 +1,10 @@
+titre: L'annuaire d'internet
+genre: liens
+
+ressource: MDN, Comprendre les noms de domaine | https://developer.mozilla.org/fr/docs/Learn_web_development/Howto/Web_mechanics/What_is_a_domain_name | français | cours | CC BY-SA
+ressource: Computer Networks, A Systems Approach, Infrastructure Applications | https://book.systemsapproach.org/applications/infrastructure.html | anglais | cours | CC BY
+ressource: Wikipédia, Domain Name System | https://fr.wikipedia.org/wiki/Domain_Name_System | français | article | CC BY-SA
+ressource: Wikipédia, Nom de domaine | https://fr.wikipedia.org/wiki/Nom_de_domaine | français | article | CC BY-SA
+ressource: Wikipédia, Domaine de premier niveau | https://fr.wikipedia.org/wiki/Domaine_de_premier_niveau | français | article | CC BY-SA
+ressource: Wikipedia, Domain Name System | https://en.wikipedia.org/wiki/Domain_Name_System | anglais | article | CC BY-SA
+ressource: Wikipedia, Root name server | https://en.wikipedia.org/wiki/Root_name_server | anglais | article | CC BY-SA

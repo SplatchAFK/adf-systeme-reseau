@@ -1,0 +1,11 @@
+titre: Sa première capture
+genre: liens
+
+ressource: Cahier de l'administrateur Debian, Outils de diagnostic réseau | https://debian-handbook.info/browse/fr-FR/stable/sect.network-diagnosis-tools.html | français | cours | CC BY-SA
+ressource: Wikipédia, Wireshark | https://fr.wikipedia.org/wiki/Wireshark | français | article | CC BY-SA
+ressource: Wikipédia, Analyseur de paquets | https://fr.wikipedia.org/wiki/Analyseur_de_paquets | français | article | CC BY-SA
+ressource: Wikipedia, Wireshark | https://en.wikipedia.org/wiki/Wireshark | anglais | article | CC BY-SA
+ressource: Guide de Wireshark, Introduction | https://www.wireshark.org/docs/wsug_html_chunked/ChapterIntroduction.html | anglais | référence | GPL
+ressource: Guide de Wireshark, Capturing Live Network Data | https://www.wireshark.org/docs/wsug_html_chunked/ChapterCapture.html | anglais | référence | GPL
+ressource: Guide de Wireshark, The “Capture Options” Dialog Box | https://www.wireshark.org/docs/wsug_html_chunked/ChCapCaptureOptions.html | anglais | référence | GPL
+ressource: ArchWiki, Wireshark | https://wiki.archlinux.org/title/Wireshark | anglais | référence | GNU FDL

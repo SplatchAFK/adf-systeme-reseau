@@ -1,0 +1,11 @@
+titre: Voir où part le temps
+genre: liens
+
+ressource: Manuel de Valgrind, The Valgrind Quick Start Guide | https://valgrind.org/docs/manual/quick-start.html | anglais | cours | GNU FDL
+ressource: tldr, perf | https://github.com/tldr-pages/tldr/blob/main/pages/linux/perf.md | anglais | exemples | CC BY
+ressource: Wikipedia, Perf (Linux) | https://en.wikipedia.org/wiki/Perf_(Linux) | anglais | article | CC BY-SA
+ressource: Wikipedia, Gprof | https://en.wikipedia.org/wiki/Gprof | anglais | article | CC BY-SA
+ressource: Wikipedia, Flame graph | https://en.wikipedia.org/wiki/Flame_graph | anglais | article | CC BY-SA
+ressource: Documentation de Python, tracemalloc --- Trace memory allocations | https://docs.python.org/fr/3.11/library/tracemalloc.html | français | référence | PSF
+ressource: Manuel de Valgrind, Callgrind: a call-graph generating cache and branch prediction profiler | https://valgrind.org/docs/manual/cl-manual.html | anglais | référence | GNU FDL
+ressource: Noyau Linux, Performance monitor support | https://docs.kernel.org/admin-guide/perf/index.html | anglais | référence | GPL

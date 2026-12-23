@@ -1,0 +1,10 @@
+titre: Les cookies
+genre: liens
+
+ressource: MDN, Utiliser les cookies HTTP | https://developer.mozilla.org/fr/docs/Web/HTTP/Guides/Cookies | français | cours | CC BY-SA
+ressource: web.dev, Tiers | https://web.dev/learn/privacy/third-parties?hl=fr | français | cours | CC BY
+ressource: Everything curl, Cookies | https://everything.curl.dev/http/cookies/index.html | anglais | cours | CC BY
+ressource: Wikipédia, Cookie (informatique) | https://fr.wikipedia.org/wiki/Cookie_(informatique) | français | article | CC BY-SA
+ressource: Wikipedia, HTTP cookie | https://en.wikipedia.org/wiki/HTTP_cookie | anglais | article | CC BY-SA
+ressource: Wikipedia, Third-party cookies | https://en.wikipedia.org/wiki/Third-party_cookies | anglais | article | CC BY-SA
+ressource: OWASP Cheat Sheets, Session Management Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html | anglais | référence | CC BY-SA

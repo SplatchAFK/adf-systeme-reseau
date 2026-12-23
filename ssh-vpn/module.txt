@@ -1,0 +1,8 @@
+id: ssh-vpn
+genre: cursus
+nom: SSH et VPN
+description: Travailler à distance par un chemin protégé.
+version: 0.1.0
+base: 0.1.0
+groupe: ssh | SSH
+groupe: vpn | Les VPN

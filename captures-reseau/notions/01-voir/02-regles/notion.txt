@@ -1,0 +1,11 @@
+titre: Le droit et le bon endroit
+genre: liens
+
+ressource: Exposing the Invisible, le kit, Vous Êtes Déjà Investigat⋅rice⋅eur | https://kit.exposingtheinvisible.org/fr/preamble.html | français | cours | CC BY-SA
+ressource: Wikipédia, Promiscuous mode | https://fr.wikipedia.org/wiki/Promiscuous_mode | français | article | CC BY-SA
+ressource: Wikipedia, Promiscuous mode | https://en.wikipedia.org/wiki/Promiscuous_mode | anglais | article | CC BY-SA
+ressource: Wikipedia, Port mirroring | https://en.wikipedia.org/wiki/Port_mirroring | anglais | article | CC BY-SA
+ressource: Wikipedia, Packet analyzer | https://en.wikipedia.org/wiki/Packet_analyzer | anglais | article | CC BY-SA
+ressource: Wikipedia, Deep packet inspection | https://en.wikipedia.org/wiki/Deep_packet_inspection | anglais | article | CC BY-SA
+ressource: Wikipedia, Wiretapping | https://en.wikipedia.org/wiki/Wiretapping | anglais | article | CC BY-SA
+ressource: Guide de Wireshark, Capturing Live Network Data | https://www.wireshark.org/docs/wsug_html_chunked/ChapterCapture.html | anglais | référence | GPL

@@ -1,0 +1,10 @@
+titre: Essayer sans risque
+genre: liens
+
+ressource: Cahier de l'administrateur Debian, Virtualisation | https://debian-handbook.info/browse/fr-FR/stable/sect.virtualization.html | français | cours | CC BY-SA
+ressource: Wikipédia, Sandbox (sécurité informatique) | https://fr.wikipedia.org/wiki/Sandbox_(s%C3%A9curit%C3%A9_informatique) | français | article | CC BY-SA
+ressource: Wikipédia, Machine virtuelle | https://fr.wikipedia.org/wiki/Machine_virtuelle | français | article | CC BY-SA
+ressource: Wikipédia, Honeypot | https://fr.wikipedia.org/wiki/Honeypot | français | article | CC BY-SA
+ressource: Wikipedia, Sandbox (computer security) | https://en.wikipedia.org/wiki/Sandbox_(computer_security) | anglais | article | CC BY-SA
+ressource: Wikipedia, Virtual machine escape | https://en.wikipedia.org/wiki/Virtual_machine_escape | anglais | article | CC BY-SA
+ressource: Wikipedia, Honeypot (computing) | https://en.wikipedia.org/wiki/Honeypot_(computing) | anglais | article | CC BY-SA

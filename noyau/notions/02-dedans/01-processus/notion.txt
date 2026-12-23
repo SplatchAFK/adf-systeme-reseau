@@ -1,0 +1,10 @@
+titre: Partager le processeur
+genre: liens
+
+ressource: Wikilivres, La multiprogrammation | https://fr.wikibooks.org/wiki/Les_syst%C3%A8mes_d'exploitation/La_multiprogrammation | français | cours | CC BY-SA
+ressource: Wikibooks, Processes/Scheduling | https://en.wikibooks.org/wiki/Operating_System_Design/Processes/Scheduling | anglais | cours | CC BY-SA
+ressource: Wikipédia, Ordonnancement (informatique) | https://fr.wikipedia.org/wiki/Ordonnancement_(informatique) | français | article | CC BY-SA
+ressource: Wikipédia, Commutation de contexte | https://fr.wikipedia.org/wiki/Commutation_de_contexte | français | article | CC BY-SA
+ressource: Wikipedia, Completely Fair Scheduler | https://en.wikipedia.org/wiki/Completely_Fair_Scheduler | anglais | article | CC BY-SA
+ressource: Noyau Linux, Scheduler | https://docs.kernel.org/scheduler/index.html | anglais | référence | GPL
+ressource: Noyau Linux, CFS Scheduler | https://docs.kernel.org/scheduler/sched-design-CFS.html | anglais | référence | GPL

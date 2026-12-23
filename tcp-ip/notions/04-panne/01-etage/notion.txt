@@ -1,0 +1,12 @@
+titre: Quel étage est en panne
+genre: liens
+
+ressource: Linux Goffinet, Outils Linux réseau | https://linux.goffinet.org/administration/configuration-du-reseau/outils-linux-reseau/ | français | cours | CC BY-SA
+ressource: Cahier de l'administrateur Debian, Outils de diagnostic réseau | https://debian-handbook.info/browse/fr-FR/stable/sect.network-diagnosis-tools.html | français | cours | CC BY-SA
+ressource: tldr, curl | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/curl.md | français | exemples | CC BY
+ressource: tldr, ip | https://github.com/tldr-pages/tldr/blob/main/pages.fr/linux/ip.md | français | exemples | CC BY
+ressource: tldr, ping | https://github.com/tldr-pages/tldr/blob/main/pages/common/ping.md | anglais | exemples | CC BY
+ressource: tldr, dig | https://github.com/tldr-pages/tldr/blob/main/pages/common/dig.md | anglais | exemples | CC BY
+ressource: tldr, mtr | https://github.com/tldr-pages/tldr/blob/main/pages/common/mtr.md | anglais | exemples | CC BY
+ressource: Wikipedia, MTR (software) | https://en.wikipedia.org/wiki/MTR_(software) | anglais | article | CC BY-SA
+ressource: ArchWiki, Network configuration | https://wiki.archlinux.org/title/Network_configuration | anglais | référence | GNU FDL

@@ -1,0 +1,10 @@
+titre: Le cache
+genre: liens
+
+ressource: MDN, Mise en cache HTTP | https://developer.mozilla.org/fr/docs/Web/HTTP/Guides/Caching | français | cours | CC BY-SA
+ressource: MDN, Requêtes conditionnelles HTTP | https://developer.mozilla.org/fr/docs/Web/HTTP/Guides/Conditional_requests | français | cours | CC BY-SA
+ressource: web.dev, Considérations générales sur les performances HTML | https://web.dev/learn/performance/general-html-performance?hl=fr | français | cours | CC BY
+ressource: Wikipédia, Cache web | https://fr.wikipedia.org/wiki/Cache_web | français | article | CC BY-SA
+ressource: Wikipedia, HTTP ETag | https://en.wikipedia.org/wiki/HTTP_ETag | anglais | article | CC BY-SA
+ressource: Wikipedia, Web cache | https://en.wikipedia.org/wiki/Web_cache | anglais | article | CC BY-SA
+ressource: MDN, En-tête Cache-Control | https://developer.mozilla.org/fr/docs/Web/HTTP/Reference/Headers/Cache-Control | français | référence | CC BY-SA

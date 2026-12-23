@@ -1,0 +1,11 @@
+titre: Des étages qui s'ignorent
+genre: liens
+
+ressource: Wikilivres, Les modèles OSI et TCP | https://fr.wikibooks.org/wiki/Les_r%C3%A9seaux_informatiques/Les_mod%C3%A8les_OSI_et_TCP | français | cours | CC BY-SA
+ressource: Wikilivres, Introduction aux réseaux | https://fr.wikibooks.org/wiki/Les_r%C3%A9seaux_informatiques/Introduction_aux_r%C3%A9seaux | français | cours | CC BY-SA
+ressource: Computer Networks, A Systems Approach, Architecture | https://book.systemsapproach.org/foundation/architecture.html | anglais | cours | CC BY
+ressource: Wikipédia, Suite des protocoles Internet | https://fr.wikipedia.org/wiki/Suite_des_protocoles_Internet | français | article | CC BY-SA
+ressource: Wikipédia, Modèle OSI | https://fr.wikipedia.org/wiki/Mod%C3%A8le_OSI | français | article | CC BY-SA
+ressource: Wikipédia, Encapsulation (réseau) | https://fr.wikipedia.org/wiki/Encapsulation_(r%C3%A9seau) | français | article | CC BY-SA
+ressource: Wikipedia, Internet protocol suite | https://en.wikipedia.org/wiki/Internet_protocol_suite | anglais | article | CC BY-SA
+ressource: Wikipedia, OSI model | https://en.wikipedia.org/wiki/OSI_model | anglais | article | CC BY-SA

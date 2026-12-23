@@ -1,0 +1,10 @@
+titre: Lire rwx et 755
+genre: liens
+
+ressource: Linux Goffinet, Permissions Linux | https://linux.goffinet.org/administration/securite-locale/permissions-linux/ | français | cours | CC BY-SA
+ressource: tldr, chmod | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/chmod.md | français | exemples | CC BY
+ressource: tldr, umask | https://github.com/tldr-pages/tldr/blob/main/pages/common/umask.md | anglais | exemples | CC BY
+ressource: Wikipédia, Permissions UNIX | https://fr.wikipedia.org/wiki/Permissions_UNIX | français | article | CC BY-SA
+ressource: Wikipédia, Chmod | https://fr.wikipedia.org/wiki/Chmod | français | article | CC BY-SA
+ressource: Wikipedia, Chmod | https://en.wikipedia.org/wiki/Chmod | anglais | article | CC BY-SA
+ressource: ArchWiki, Umask | https://wiki.archlinux.org/title/Umask | anglais | référence | GNU FDL

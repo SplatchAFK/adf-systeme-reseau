@@ -1,0 +1,10 @@
+titre: En tenir des dizaines
+genre: liens
+
+ressource: Documentation de Kubernetes, Apprendre les bases de Kubernetes | https://kubernetes.io/fr/docs/tutorials/kubernetes-basics/ | français | cours | CC BY
+ressource: Documentation de Kubernetes, Vue d'ensemble | https://kubernetes.io/fr/docs/concepts/overview/ | français | cours | CC BY
+ressource: Documentation de Kubernetes, Pods | https://kubernetes.io/fr/docs/concepts/workloads/pods/ | français | cours | CC BY
+ressource: Documentation de Kubernetes, Déploiements | https://kubernetes.io/fr/docs/concepts/workloads/controllers/deployment/ | français | cours | CC BY
+ressource: Wikilivres, Kubernetes | https://fr.wikibooks.org/wiki/Docker/Kubernetes | français | cours | CC BY-SA
+ressource: Wikipédia, Kubernetes | https://fr.wikipedia.org/wiki/Kubernetes | français | article | CC BY-SA
+ressource: Wikipedia, Kubernetes | https://en.wikipedia.org/wiki/Kubernetes | anglais | article | CC BY-SA

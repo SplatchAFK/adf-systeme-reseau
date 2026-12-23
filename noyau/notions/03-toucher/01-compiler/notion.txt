@@ -1,0 +1,10 @@
+titre: Le compiler
+genre: liens
+
+ressource: Cahier de l'administrateur Debian, Compilation d'un noyau | https://debian-handbook.info/browse/fr-FR/stable/sect.kernel-compilation.html | français | cours | CC BY-SA
+ressource: Wikipedia, Menuconfig | https://en.wikipedia.org/wiki/Menuconfig | anglais | article | CC BY-SA
+ressource: Noyau Linux, Linux kernel release 6.x <http://kernel.org/> | https://docs.kernel.org/admin-guide/README.html | anglais | référence | GPL
+ressource: Noyau Linux, Minimal requirements to compile the Kernel | https://docs.kernel.org/process/changes.html | anglais | référence | GPL
+ressource: ArchWiki, Kernel/Traditional compilation | https://wiki.archlinux.org/title/Kernel/Traditional_compilation | anglais | référence | GNU FDL
+ressource: Wiki de Gentoo, Kernel | https://wiki.gentoo.org/wiki/Kernel | anglais | référence | CC BY-SA
+ressource: Noyau Linux, Kconfig Language | https://docs.kernel.org/kbuild/kconfig-language.html | anglais | référence | GPL

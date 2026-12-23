@@ -1,0 +1,9 @@
+id: sauvegardes
+genre: cursus
+nom: Sauvegarder et restaurer
+description: Une copie qu'on n'a jamais testée n'est pas une sauvegarde.
+version: 0.1.0
+base: 0.1.0
+groupe: penser | Avant de copier
+groupe: faire | Les faire
+groupe: sauver | Le jour où ça casse

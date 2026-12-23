@@ -1,0 +1,13 @@
+titre: L'observer
+genre: liens
+
+ressource: Wikibooks, Debugging | https://en.wikibooks.org/wiki/The_Linux_Kernel/Debugging | anglais | cours | CC BY-SA
+ressource: tldr, dmesg | https://github.com/tldr-pages/tldr/blob/main/pages/linux/dmesg.md | anglais | exemples | CC BY
+ressource: tldr, perf | https://github.com/tldr-pages/tldr/blob/main/pages/linux/perf.md | anglais | exemples | CC BY
+ressource: Wikipédia, Panique du noyau | https://fr.wikipedia.org/wiki/Panique_du_noyau | français | article | CC BY-SA
+ressource: Wikipedia, EBPF | https://en.wikipedia.org/wiki/EBPF | anglais | article | CC BY-SA
+ressource: Wikipedia, Ftrace | https://en.wikipedia.org/wiki/Ftrace | anglais | article | CC BY-SA
+ressource: Wikipedia, Kernel panic | https://en.wikipedia.org/wiki/Kernel_panic | anglais | article | CC BY-SA
+ressource: Noyau Linux, Ftrace - Function Tracer | https://docs.kernel.org/trace/ftrace.html | anglais | référence | GPL
+ressource: Noyau Linux, BPF Documentation | https://docs.kernel.org/bpf/index.html | anglais | référence | GPL
+ressource: Noyau Linux, Linux Magic System Request Key Hacks | https://docs.kernel.org/admin-guide/sysrq.html | anglais | référence | GPL

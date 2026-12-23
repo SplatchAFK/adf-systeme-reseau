@@ -1,0 +1,10 @@
+titre: Installer sa borne
+genre: liens
+
+ressource: Aide de GNOME, Réseau sans fil | https://help.gnome.org/gnome-help/net-wireless.html.fr | français | cours | CC BY-SA
+ressource: Wikilivres, Le matériel des couches 1 et 2 (physique et liaison) | https://fr.wikibooks.org/wiki/Les_r%C3%A9seaux_informatiques/Le_mat%C3%A9riel_des_couches_1_et_2_(physique_et_liaison) | français | cours | CC BY-SA
+ressource: Wikipédia, Point d'accès sans fil | https://fr.wikipedia.org/wiki/Point_d'acc%C3%A8s_sans_fil | français | article | CC BY-SA
+ressource: Wikipédia, Box Internet | https://fr.wikipedia.org/wiki/Box_Internet | français | article | CC BY-SA
+ressource: Wikipedia, Wireless access point | https://en.wikipedia.org/wiki/Wireless_access_point | anglais | article | CC BY-SA
+ressource: Wikipedia, Wireless router | https://en.wikipedia.org/wiki/Wireless_router | anglais | article | CC BY-SA
+ressource: ArchWiki, Software access point | https://wiki.archlinux.org/title/Software_access_point | anglais | référence | GNU FDL

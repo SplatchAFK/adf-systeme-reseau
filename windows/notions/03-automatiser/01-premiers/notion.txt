@@ -1,0 +1,10 @@
+titre: Premières commandes
+genre: liens
+
+ressource: Documentation de PowerShell, Chapitre 1 - Prise en main de PowerShell | https://learn.microsoft.com/fr-fr/powershell/scripting/learn/ps101/01-getting-started | français | cours | CC BY
+ressource: Documentation de PowerShell, Chapitre 2 - Le système d’aide | https://learn.microsoft.com/fr-fr/powershell/scripting/learn/ps101/02-help-system | français | cours | CC BY
+ressource: Documentation de PowerShell, Qu’est-ce que PowerShell ? | https://learn.microsoft.com/fr-fr/powershell/scripting/overview | français | cours | CC BY
+ressource: Documentation de PowerShell, Chapitre 3 - Découverte des objets, propriétés et méthodes | https://learn.microsoft.com/fr-fr/powershell/scripting/learn/ps101/03-discovering-objects | français | cours | CC BY
+ressource: Learn X in Y minutes, PowerShell | https://learnxinyminutes.com/powershell/ | anglais | exemples | CC BY-SA
+ressource: Wikipédia, Windows PowerShell | https://fr.wikipedia.org/wiki/Windows_PowerShell | français | article | CC BY-SA
+ressource: Wikipedia, PowerShell | https://en.wikipedia.org/wiki/PowerShell | anglais | article | CC BY-SA

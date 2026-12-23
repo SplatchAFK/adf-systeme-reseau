@@ -1,0 +1,10 @@
+titre: Les messages de service
+genre: liens
+
+ressource: Wikilivres, La gestion des erreurs : le protocole ICMP | https://fr.wikibooks.org/wiki/Les_r%C3%A9seaux_informatiques/La_gestion_des_erreurs_:_le_protocole_ICMP | français | cours | CC BY-SA
+ressource: tldr, ping | https://github.com/tldr-pages/tldr/blob/main/pages/common/ping.md | anglais | exemples | CC BY
+ressource: tldr, traceroute | https://github.com/tldr-pages/tldr/blob/main/pages/common/traceroute.md | anglais | exemples | CC BY
+ressource: Wikipédia, Internet Control Message Protocol | https://fr.wikipedia.org/wiki/Internet_Control_Message_Protocol | français | article | CC BY-SA
+ressource: Wikipédia, Ping (logiciel) | https://fr.wikipedia.org/wiki/Ping_(logiciel) | français | article | CC BY-SA
+ressource: Wikipédia, Traceroute | https://fr.wikipedia.org/wiki/Traceroute | français | article | CC BY-SA
+ressource: Wikipedia, Path MTU Discovery | https://en.wikipedia.org/wiki/Path_MTU_Discovery | anglais | article | CC BY-SA

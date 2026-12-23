@@ -1,0 +1,10 @@
+titre: Restaurer, et s'entraîner
+genre: liens
+
+ressource: Cahier de l'administrateur Debian, Sauvegarde | https://debian-handbook.info/browse/fr-FR/stable/sect.backup.html | français | cours | CC BY-SA
+ressource: tldr, testdisk | https://github.com/tldr-pages/tldr/blob/main/pages/common/testdisk.md | anglais | exemples | CC BY
+ressource: Wikipédia, Récupération de données | https://fr.wikipedia.org/wiki/R%C3%A9cup%C3%A9ration_de_donn%C3%A9es | français | article | CC BY-SA
+ressource: Wikipédia, Perte de données maximale admissible | https://fr.wikipedia.org/wiki/Perte_de_donn%C3%A9es_maximale_admissible | français | article | CC BY-SA
+ressource: Wikipedia, Data recovery | https://en.wikipedia.org/wiki/Data_recovery | anglais | article | CC BY-SA
+ressource: Wikipedia, IT disaster recovery | https://en.wikipedia.org/wiki/IT_disaster_recovery | anglais | article | CC BY-SA
+ressource: ArchWiki, File recovery | https://wiki.archlinux.org/title/File_recovery | anglais | référence | GNU FDL

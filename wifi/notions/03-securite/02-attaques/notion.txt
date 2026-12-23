@@ -1,0 +1,10 @@
+titre: Ce qu'on risque
+genre: liens
+
+ressource: Aide de GNOME, Significations de WEP et WPA | https://help.gnome.org/gnome-help/net-wireless-wepwpa.html.fr | français | cours | CC BY-SA
+ressource: Wikipédia, KRACK | https://fr.wikipedia.org/wiki/KRACK | français | article | CC BY-SA
+ressource: Wikipédia, Attaque de l'homme du milieu | https://fr.wikipedia.org/wiki/Attaque_de_l'homme_du_milieu | français | article | CC BY-SA
+ressource: Wikipedia, Evil twin (wireless networks) | https://en.wikipedia.org/wiki/Evil_twin_(wireless_networks) | anglais | article | CC BY-SA
+ressource: Wikipedia, KRACK | https://en.wikipedia.org/wiki/KRACK | anglais | article | CC BY-SA
+ressource: Wikipedia, Wireless security | https://en.wikipedia.org/wiki/Wireless_security | anglais | article | CC BY-SA
+ressource: Wikipedia, Wi-Fi deauthentication attack | https://en.wikipedia.org/wiki/Wi-Fi_deauthentication_attack | anglais | article | CC BY-SA

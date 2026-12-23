@@ -1,0 +1,11 @@
+titre: Écrire un module
+genre: liens
+
+ressource: Wikibooks, Modules | https://en.wikibooks.org/wiki/The_Linux_Kernel/Modules | anglais | cours | CC BY-SA
+ressource: tldr, modprobe | https://github.com/tldr-pages/tldr/blob/main/pages/linux/modprobe.md | anglais | exemples | CC BY
+ressource: tldr, lsmod | https://github.com/tldr-pages/tldr/blob/main/pages/linux/lsmod.md | anglais | exemples | CC BY
+ressource: Wikipedia, Loadable kernel module | https://en.wikipedia.org/wiki/Loadable_kernel_module | anglais | article | CC BY-SA
+ressource: Noyau Linux, Building External Modules | https://docs.kernel.org/kbuild/modules.html | anglais | référence | GPL
+ressource: Noyau Linux, Driver implementer’s API guide | https://docs.kernel.org/driver-api/index.html | anglais | référence | GPL
+ressource: Noyau Linux, Unreliable Guide To Hacking The Linux Kernel | https://docs.kernel.org/kernel-hacking/hacking.html | anglais | référence | GPL
+ressource: ArchWiki, Kernel module | https://wiki.archlinux.org/title/Kernel_module | anglais | référence | GNU FDL

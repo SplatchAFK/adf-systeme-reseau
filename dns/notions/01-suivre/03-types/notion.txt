@@ -1,0 +1,10 @@
+titre: Les sortes de réponses
+genre: liens
+
+ressource: Cahier de l'administrateur Debian, Serveur de noms (DNS) | https://debian-handbook.info/browse/fr-FR/stable/sect.domain-name-servers.html | français | cours | CC BY-SA
+ressource: Documentation de GitHub, Gestion d’un domaine personnalisé pour votre site GitHub Pages | https://docs.github.com/fr/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site | français | cours | CC BY
+ressource: Wikipédia, Liste des enregistrements DNS | https://fr.wikipedia.org/wiki/Liste_des_enregistrements_DNS | français | article | CC BY-SA
+ressource: Wikipedia, List of DNS record types | https://en.wikipedia.org/wiki/List_of_DNS_record_types | anglais | article | CC BY-SA
+ressource: Wikipedia, CNAME record | https://en.wikipedia.org/wiki/CNAME_record | anglais | article | CC BY-SA
+ressource: Wikipedia, MX record | https://en.wikipedia.org/wiki/MX_record | anglais | article | CC BY-SA
+ressource: Wikipedia, Reverse DNS lookup | https://en.wikipedia.org/wiki/Reverse_DNS_lookup | anglais | article | CC BY-SA

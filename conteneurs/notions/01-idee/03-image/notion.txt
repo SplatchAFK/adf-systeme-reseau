@@ -1,0 +1,10 @@
+titre: Une image, des couches
+genre: liens
+
+ressource: Documentation de Docker, What is a container? | https://docs.docker.com/get-started/docker-concepts/the-basics/what-is-an-image/ | anglais | cours | Apache 2.0
+ressource: Documentation de Docker, How image layers and the build cache work | https://docs.docker.com/get-started/docker-concepts/building-images/understanding-image-layers/ | anglais | cours | Apache 2.0
+ressource: tldr, docker images | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/docker-images.md | français | exemples | CC BY
+ressource: Wikipédia, OverlayFS | https://fr.wikipedia.org/wiki/OverlayFS | français | article | CC BY-SA
+ressource: Wikipedia, Open Container Initiative | https://en.wikipedia.org/wiki/Open_Container_Initiative | anglais | article | CC BY-SA
+ressource: Wikipedia, UnionFS | https://en.wikipedia.org/wiki/UnionFS | anglais | article | CC BY-SA
+ressource: Wikipedia, OverlayFS | https://en.wikipedia.org/wiki/OverlayFS | anglais | article | CC BY-SA

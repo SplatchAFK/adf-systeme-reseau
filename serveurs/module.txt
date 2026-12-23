@@ -1,0 +1,9 @@
+id: serveurs
+genre: cursus
+nom: Tenir un serveur
+description: Installer un serveur et le garder en bonne santé.
+version: 0.1.0
+base: 0.1.0
+groupe: installer | L'installer
+groupe: servir | Servir
+groupe: tenir | Le garder en forme

@@ -1,0 +1,10 @@
+titre: Filtrer ce que disent les pages
+genre: liens
+
+ressource: OWASP Top 10, OWASP Top 10:2021 | https://top10.owasp.org/2021/ | anglais | cours | CC BY
+ressource: Wikipédia, Web application firewall | https://fr.wikipedia.org/wiki/Web_application_firewall | français | article | CC BY-SA
+ressource: Wikipedia, Web application firewall | https://en.wikipedia.org/wiki/Web_application_firewall | anglais | article | CC BY-SA
+ressource: Wikipedia, ModSecurity | https://en.wikipedia.org/wiki/ModSecurity | anglais | article | CC BY-SA
+ressource: Wikipedia, Application firewall | https://en.wikipedia.org/wiki/Application_firewall | anglais | article | CC BY-SA
+ressource: Wikipedia, Reverse proxy | https://en.wikipedia.org/wiki/Reverse_proxy | anglais | article | CC BY-SA
+ressource: OWASP Cheat Sheets, Virtual Patching Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Virtual_Patching_Cheat_Sheet.html | anglais | référence | CC BY-SA

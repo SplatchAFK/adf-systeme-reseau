@@ -1,0 +1,9 @@
+titre: Celui de Windows
+genre: liens
+
+ressource: Documentation de PowerShell, Exécution de tâches réseau | https://learn.microsoft.com/fr-fr/powershell/scripting/samples/performing-networking-tasks | français | cours | CC BY
+ressource: tldr, netsh | https://github.com/tldr-pages/tldr/blob/main/pages/windows/netsh.md | anglais | exemples | CC BY
+ressource: Wikipédia, Pare-feu Windows | https://fr.wikipedia.org/wiki/Pare-feu_Windows | français | article | CC BY-SA
+ressource: Wikipedia, Windows Firewall | https://en.wikipedia.org/wiki/Windows_Firewall | anglais | article | CC BY-SA
+ressource: Wikipedia, Personal firewall | https://en.wikipedia.org/wiki/Personal_firewall | anglais | article | CC BY-SA
+ressource: Documentation de Windows Server, Netsh (Network Shell) | https://learn.microsoft.com/fr-fr/windows-server/administration/windows-commands/netsh | français | référence | CC BY

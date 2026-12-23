@@ -1,0 +1,11 @@
+titre: De la version 1 à la version 3
+genre: liens
+
+ressource: MDN, L'évolution du protocole HTTP | https://developer.mozilla.org/fr/docs/Web/HTTP/Guides/Evolution_of_HTTP | français | cours | CC BY-SA
+ressource: MDN, Gestion des connexions dans HTTP/1.x | https://developer.mozilla.org/fr/docs/Web/HTTP/Guides/Connection_management_in_HTTP_1.x | français | cours | CC BY-SA
+ressource: Everything curl, HTTP versions | https://everything.curl.dev/http/versions/index.html | anglais | cours | CC BY
+ressource: Wikipédia, Hypertext Transfer Protocol/2 | https://fr.wikipedia.org/wiki/Hypertext_Transfer_Protocol/2 | français | article | CC BY-SA
+ressource: Wikipédia, Hypertext Transfer Protocol | https://fr.wikipedia.org/wiki/Hypertext_Transfer_Protocol | français | article | CC BY-SA
+ressource: Wikipedia, HTTP/2 | https://en.wikipedia.org/wiki/HTTP/2 | anglais | article | CC BY-SA
+ressource: Wikipedia, HTTP/3 | https://en.wikipedia.org/wiki/HTTP/3 | anglais | article | CC BY-SA
+ressource: Wikipedia, HTTP pipelining | https://en.wikipedia.org/wiki/HTTP_pipelining | anglais | article | CC BY-SA

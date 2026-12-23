@@ -1,0 +1,10 @@
+titre: Créer sa première machine
+genre: liens
+
+ressource: Cahier de l'administrateur Debian, Installation | https://debian-handbook.info/browse/fr-FR/stable/installation.html | français | cours | CC BY-SA
+ressource: tldr, qemu img | https://github.com/tldr-pages/tldr/blob/main/pages/common/qemu-img.md | anglais | exemples | CC BY
+ressource: tldr, vboxmanage | https://github.com/tldr-pages/tldr/blob/main/pages/common/vboxmanage.md | anglais | exemples | CC BY
+ressource: Wikipédia, Image disque | https://fr.wikipedia.org/wiki/Image_disque | français | article | CC BY-SA
+ressource: Documentation de QEMU, Introduction | https://www.qemu.org/docs/master/system/introduction.html | anglais | référence | GPL
+ressource: Documentation de QEMU, Invocation | https://www.qemu.org/docs/master/system/invocation.html | anglais | référence | GPL
+ressource: ArchWiki, VirtualBox/Install Arch Linux as a guest | https://wiki.archlinux.org/title/VirtualBox/Install_Arch_Linux_as_a_guest | anglais | référence | GNU FDL

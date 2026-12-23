@@ -1,0 +1,12 @@
+titre: Mesurer avant de toucher
+genre: liens
+
+ressource: Documentation de Python, The Python Profilers | https://docs.python.org/fr/3.11/library/profile.html | français | cours | PSF
+ressource: System Design Primer | https://github.com/donnemartin/system-design-primer | anglais | cours | CC BY
+ressource: tldr, time | https://github.com/tldr-pages/tldr/blob/main/pages/common/time.md | anglais | exemples | CC BY
+ressource: tldr, hyperfine | https://github.com/tldr-pages/tldr/blob/main/pages/common/hyperfine.md | anglais | exemples | CC BY
+ressource: Wikipédia, Profilage (programmation) | https://fr.wikipedia.org/wiki/Profilage_(programmation) | français | article | CC BY-SA
+ressource: Wikipédia, Optimisation de code | https://fr.wikipedia.org/wiki/Optimisation_de_code | français | article | CC BY-SA
+ressource: Wikipedia, Profiling (computer programming) | https://en.wikipedia.org/wiki/Profiling_(computer_programming) | anglais | article | CC BY-SA
+ressource: Wikipedia, Program optimization | https://en.wikipedia.org/wiki/Program_optimization | anglais | article | CC BY-SA
+ressource: Documentation de Python, timeit : Mesurer le temps d'exécution de fragments de code | https://docs.python.org/fr/3.11/library/timeit.html | français | référence | PSF

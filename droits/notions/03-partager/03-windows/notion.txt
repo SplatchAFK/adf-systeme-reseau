@@ -1,0 +1,10 @@
+titre: Et sous Windows
+genre: liens
+
+ressource: Documentation de PowerShell, Utilisation de fichiers et de dossiers | https://learn.microsoft.com/fr-fr/powershell/scripting/samples/working-with-files-and-folders | français | cours | CC BY
+ressource: tldr, attrib | https://github.com/tldr-pages/tldr/blob/main/pages/windows/attrib.md | anglais | exemples | CC BY
+ressource: Wikipédia, User Account Control | https://fr.wikipedia.org/wiki/User_Account_Control | français | article | CC BY-SA
+ressource: Wikipédia, NTFS | https://fr.wikipedia.org/wiki/NTFS | français | article | CC BY-SA
+ressource: Wikipedia, Access-control list | https://en.wikipedia.org/wiki/Access-control_list | anglais | article | CC BY-SA
+ressource: Wikipedia, Security Identifier | https://en.wikipedia.org/wiki/Security_Identifier | anglais | article | CC BY-SA
+ressource: Documentation de Windows Server, Identificateurs de sécurité | https://learn.microsoft.com/fr-fr/windows-server/identity/ad-ds/manage/understand-security-identifiers | français | référence | CC BY

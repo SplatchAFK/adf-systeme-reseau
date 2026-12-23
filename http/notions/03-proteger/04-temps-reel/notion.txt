@@ -1,0 +1,10 @@
+titre: Garder la ligne ouverte
+genre: liens
+
+ressource: MDN, API WebSocket (WebSockets) | https://developer.mozilla.org/fr/docs/Web/API/WebSockets_API | français | cours | CC BY-SA
+ressource: MDN, Ecrire des applications client WebSocket | https://developer.mozilla.org/fr/docs/Web/API/WebSockets_API/Writing_WebSocket_client_applications | français | cours | CC BY-SA
+ressource: MDN, Server-sent events | https://developer.mozilla.org/fr/docs/Web/API/Server-sent_events | français | cours | CC BY-SA
+ressource: Wikipédia, WebSocket | https://fr.wikipedia.org/wiki/WebSocket | français | article | CC BY-SA
+ressource: Wikipedia, WebSocket | https://en.wikipedia.org/wiki/WebSocket | anglais | article | CC BY-SA
+ressource: Wikipedia, Server-sent events | https://en.wikipedia.org/wiki/Server-sent_events | anglais | article | CC BY-SA
+ressource: Wikipedia, Push technology | https://en.wikipedia.org/wiki/Push_technology | anglais | article | CC BY-SA

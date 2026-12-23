@@ -1,0 +1,9 @@
+titre: Mettre à jour sans peur
+genre: liens
+
+ressource: Cahier de l'administrateur Debian, Maintenir un système à jour | https://debian-handbook.info/browse/fr-FR/stable/sect.regular-upgrades.html | français | cours | CC BY-SA
+ressource: Cahier de l'administrateur Debian, Mise à jour automatique | https://debian-handbook.info/browse/fr-FR/stable/sect.automatic-upgrades.html | français | cours | CC BY-SA
+ressource: Cahier de l'administrateur Debian, Commandes aptitude, apt-get et apt | https://debian-handbook.info/browse/fr-FR/stable/sect.apt-get.html | français | cours | CC BY-SA
+ressource: tldr, apt | https://github.com/tldr-pages/tldr/blob/main/pages.fr/linux/apt.md | français | exemples | CC BY
+ressource: Wikipédia, Advanced Package Tool | https://fr.wikipedia.org/wiki/Advanced_Package_Tool | français | article | CC BY-SA
+ressource: Wikipedia, Patch (computing) | https://en.wikipedia.org/wiki/Patch_(computing) | anglais | article | CC BY-SA

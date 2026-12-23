@@ -1,0 +1,11 @@
+titre: Vérifier une copie
+genre: liens
+
+ressource: Cahier de l'administrateur Debian, Sauvegarde | https://debian-handbook.info/browse/fr-FR/stable/sect.backup.html | français | cours | CC BY-SA
+ressource: tldr, sha256sum | https://github.com/tldr-pages/tldr/blob/main/pages/common/sha256sum.md | anglais | exemples | CC BY
+ressource: Wikipédia, Somme de contrôle | https://fr.wikipedia.org/wiki/Somme_de_contr%C3%B4le | français | article | CC BY-SA
+ressource: Wikipédia, Fonction de hachage cryptographique | https://fr.wikipedia.org/wiki/Fonction_de_hachage_cryptographique | français | article | CC BY-SA
+ressource: Wikipedia, Checksum | https://en.wikipedia.org/wiki/Checksum | anglais | article | CC BY-SA
+ressource: Wikipedia, Data corruption | https://en.wikipedia.org/wiki/Data_corruption | anglais | article | CC BY-SA
+ressource: Wikipedia, Data degradation | https://en.wikipedia.org/wiki/Data_degradation | anglais | article | CC BY-SA
+ressource: Documentation de Python, hashlib --- Algorithmes de hachage sécurisés et synthèse de messages | https://docs.python.org/fr/3.11/library/hashlib.html | français | référence | PSF

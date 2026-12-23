@@ -1,0 +1,11 @@
+titre: Quand il ne démarre plus
+genre: liens
+
+ressource: Documentation de PowerShell, Changement de l’état de l’ordinateur | https://learn.microsoft.com/fr-fr/powershell/scripting/samples/changing-computer-state | français | cours | CC BY
+ressource: Wikipédia, Mode sans échec | https://fr.wikipedia.org/wiki/Mode_sans_%C3%A9chec | français | article | CC BY-SA
+ressource: Wikipédia, UEFI | https://fr.wikipedia.org/wiki/UEFI | français | article | CC BY-SA
+ressource: Wikipédia, Restauration du système | https://fr.wikipedia.org/wiki/Restauration_du_syst%C3%A8me | français | article | CC BY-SA
+ressource: Wikipedia, Windows Preinstallation Environment | https://en.wikipedia.org/wiki/Windows_Preinstallation_Environment | anglais | article | CC BY-SA
+ressource: Wikipedia, Safe mode | https://en.wikipedia.org/wiki/Safe_mode | anglais | article | CC BY-SA
+ressource: Wikipedia, System Restore | https://en.wikipedia.org/wiki/System_Restore | anglais | article | CC BY-SA
+ressource: Documentation de Windows Server, Bcdedit | https://learn.microsoft.com/fr-fr/windows-server/administration/windows-commands/bcdedit | français | référence | CC BY

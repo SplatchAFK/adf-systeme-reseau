@@ -1,0 +1,11 @@
+titre: Installer et mettre à jour
+genre: liens
+
+ressource: Documentation de PowerShell, Utilisation des installations de logiciels | https://learn.microsoft.com/fr-fr/powershell/scripting/samples/working-with-software-installations | français | cours | CC BY
+ressource: Documentation de PowerShell, Installer PowerShell 7 sur Windows | https://learn.microsoft.com/fr-fr/powershell/scripting/install/installing-powershell-on-windows | français | cours | CC BY
+ressource: tldr, winget | https://github.com/tldr-pages/tldr/blob/main/pages.fr/windows/winget.md | français | exemples | CC BY
+ressource: tldr, choco | https://github.com/tldr-pages/tldr/blob/main/pages/windows/choco.md | anglais | exemples | CC BY
+ressource: Wikipédia, Windows Update | https://fr.wikipedia.org/wiki/Windows_Update | français | article | CC BY-SA
+ressource: Wikipedia, Windows Package Manager | https://en.wikipedia.org/wiki/Windows_Package_Manager | anglais | article | CC BY-SA
+ressource: Wikipedia, Windows Update | https://en.wikipedia.org/wiki/Windows_Update | anglais | article | CC BY-SA
+ressource: Wikipedia, Chocolatey | https://en.wikipedia.org/wiki/Chocolatey | anglais | article | CC BY-SA

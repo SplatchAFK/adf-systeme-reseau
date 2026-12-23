@@ -1,0 +1,13 @@
+titre: Contre les rançons
+genre: liens
+
+ressource: Autodéfense contre la surveillance, EFF, Protéger vos données | https://ssd.eff.org/fr/module/assurer-la-s%C3%A9curit%C3%A9-de-vos-donn%C3%A9es | français | cours | CC BY
+ressource: Aide de GNOME, Sauvegarde de vos fichiers importants | https://help.gnome.org/gnome-help/backup-why.html.fr | français | cours | CC BY-SA
+ressource: Security in a Box, Sauvegarder et se remettre de la perte d’informations | https://securityinabox.org/fr/files/backup | français | cours | CC BY-SA
+ressource: Wikipédia, Rançongiciel | https://fr.wikipedia.org/wiki/Ran%C3%A7ongiciel | français | article | CC BY-SA
+ressource: Wikipédia, WannaCry | https://fr.wikipedia.org/wiki/WannaCry | français | article | CC BY-SA
+ressource: Wikipédia, Chiffrement | https://fr.wikipedia.org/wiki/Chiffrement | français | article | CC BY-SA
+ressource: Wikipedia, Ransomware | https://en.wikipedia.org/wiki/Ransomware | anglais | article | CC BY-SA
+ressource: Wikipedia, Air gap (networking) | https://en.wikipedia.org/wiki/Air_gap_(networking) | anglais | article | CC BY-SA
+ressource: Wikipedia, Immutable object | https://en.wikipedia.org/wiki/Immutable_object | anglais | article | CC BY-SA
+ressource: Wikipedia, Write once read many | https://en.wikipedia.org/wiki/Write_once_read_many | anglais | article | CC BY-SA

@@ -1,0 +1,9 @@
+titre: Le démarrage
+genre: liens
+
+ressource: Cahier de l'administrateur Debian, Services Unix | https://debian-handbook.info/browse/fr-FR/stable/unix-services.html | français | cours | CC BY-SA
+ressource: Wikipedia, Booting process of Linux | https://en.wikipedia.org/wiki/Booting_process_of_Linux | anglais | article | CC BY-SA
+ressource: Wikipedia, Initial ramdisk | https://en.wikipedia.org/wiki/Initial_ramdisk | anglais | article | CC BY-SA
+ressource: Noyau Linux, The kernel’s command-line parameters | https://docs.kernel.org/admin-guide/kernel-parameters.html | anglais | référence | GPL
+ressource: ArchWiki, Arch boot process | https://wiki.archlinux.org/title/Arch_boot_process | anglais | référence | GNU FDL
+ressource: ArchWiki, Kernel parameters | https://wiki.archlinux.org/title/Kernel_parameters | anglais | référence | GNU FDL

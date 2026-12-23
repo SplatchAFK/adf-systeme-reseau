@@ -1,0 +1,11 @@
+titre: Les appels système
+genre: liens
+
+ressource: Wikibooks, Syscalls | https://en.wikibooks.org/wiki/The_Linux_Kernel/Syscalls | anglais | cours | CC BY-SA
+ressource: tldr, strace | https://github.com/tldr-pages/tldr/blob/main/pages/linux/strace.md | anglais | exemples | CC BY
+ressource: tldr, man | https://github.com/tldr-pages/tldr/blob/main/pages/common/man.md | anglais | exemples | CC BY
+ressource: Rosetta Code, Execute a system command | https://rosettacode.org/wiki/Execute_a_system_command | anglais | exemples | GNU FDL
+ressource: Wikipédia, Appel système | https://fr.wikipedia.org/wiki/Appel_syst%C3%A8me | français | article | CC BY-SA
+ressource: Wikipedia, System call | https://en.wikipedia.org/wiki/System_call | anglais | article | CC BY-SA
+ressource: Wikipedia, Strace | https://en.wikipedia.org/wiki/Strace | anglais | article | CC BY-SA
+ressource: Noyau Linux, Adding a New System Call | https://docs.kernel.org/process/adding-syscalls.html | anglais | référence | GPL

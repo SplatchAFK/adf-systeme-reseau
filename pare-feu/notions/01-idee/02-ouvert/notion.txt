@@ -1,0 +1,12 @@
+titre: Voir ce qui est ouvert
+genre: liens
+
+ressource: Cahier de l'administrateur Debian, Outils de diagnostic réseau | https://debian-handbook.info/browse/fr-FR/stable/sect.network-diagnosis-tools.html | français | cours | CC BY-SA
+ressource: tldr, ss | https://github.com/tldr-pages/tldr/blob/main/pages/linux/ss.md | anglais | exemples | CC BY
+ressource: tldr, nmap | https://github.com/tldr-pages/tldr/blob/main/pages/common/nmap.md | anglais | exemples | CC BY
+ressource: tldr, netstat | https://github.com/tldr-pages/tldr/blob/main/pages/common/netstat.md | anglais | exemples | CC BY
+ressource: tldr, nc | https://github.com/tldr-pages/tldr/blob/main/pages/common/nc.md | anglais | exemples | CC BY
+ressource: Wikipédia, Balayage de ports | https://fr.wikipedia.org/wiki/Balayage_de_ports | français | article | CC BY-SA
+ressource: Wikipédia, Nmap | https://fr.wikipedia.org/wiki/Nmap | français | article | CC BY-SA
+ressource: Wikipedia, Port scanner | https://en.wikipedia.org/wiki/Port_scanner | anglais | article | CC BY-SA
+ressource: ArchWiki, Nmap | https://wiki.archlinux.org/title/Nmap | anglais | référence | GNU FDL

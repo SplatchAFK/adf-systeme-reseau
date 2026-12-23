@@ -1,0 +1,9 @@
+id: pare-feu
+genre: cursus
+nom: Les pare-feu
+description: Décider ce qui entre et ce qui sort.
+version: 0.1.0
+base: 0.1.0
+groupe: idee | L'idée
+groupe: regles | Écrire des règles
+groupe: plus | Aller plus loin

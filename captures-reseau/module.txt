@@ -1,0 +1,9 @@
+id: captures-reseau
+genre: cursus
+nom: Lire le trafic
+description: Regarder passer les paquets et comprendre leur histoire.
+version: 0.1.0
+base: 0.1.0
+groupe: voir | Voir passer
+groupe: lire | Lire
+groupe: comprendre | Comprendre

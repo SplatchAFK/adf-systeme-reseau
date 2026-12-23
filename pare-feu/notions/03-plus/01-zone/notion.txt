@@ -1,0 +1,11 @@
+titre: Protéger tout un réseau
+genre: liens
+
+ressource: Cahier de l'administrateur Debian, Autres considérations sur la sécurité | https://debian-handbook.info/browse/fr-FR/stable/sect.other-security-considerations.html | français | cours | CC BY-SA
+ressource: Wikipédia, Zone démilitarisée (informatique) | https://fr.wikipedia.org/wiki/Zone_d%C3%A9militaris%C3%A9e_(informatique) | français | article | CC BY-SA
+ressource: Wikipédia, Network address translation | https://fr.wikipedia.org/wiki/Network_address_translation | français | article | CC BY-SA
+ressource: Wikipédia, OpenWrt | https://fr.wikipedia.org/wiki/OpenWrt | français | article | CC BY-SA
+ressource: Wikipedia, DMZ (computing) | https://en.wikipedia.org/wiki/DMZ_(computing) | anglais | article | CC BY-SA
+ressource: Wikipedia, OpenWrt | https://en.wikipedia.org/wiki/OpenWrt | anglais | article | CC BY-SA
+ressource: Wikipedia, Network segmentation | https://en.wikipedia.org/wiki/Network_segmentation | anglais | article | CC BY-SA
+ressource: ArchWiki, Router | https://wiki.archlinux.org/title/Router | anglais | référence | GNU FDL

@@ -1,0 +1,11 @@
+titre: À quoi il sert
+genre: liens
+
+ressource: Wikilivres, Les systèmes d'exploitation | https://fr.wikibooks.org/wiki/Les_syst%C3%A8mes_d'exploitation | français | cours | CC BY-SA
+ressource: Wikilivres, Le noyau d'un système d'exploitation | https://fr.wikibooks.org/wiki/Les_syst%C3%A8mes_d'exploitation/Le_noyau_d'un_syst%C3%A8me_d'exploitation | français | cours | CC BY-SA
+ressource: Wikibooks, Operating System Design | https://en.wikibooks.org/wiki/Operating_System_Design | anglais | cours | CC BY-SA
+ressource: Wikibooks, The Linux Kernel | https://en.wikibooks.org/wiki/The_Linux_Kernel | anglais | cours | CC BY-SA
+ressource: Wikipédia, Noyau de système d'exploitation | https://fr.wikipedia.org/wiki/Noyau_de_syst%C3%A8me_d'exploitation | français | article | CC BY-SA
+ressource: Wikipédia, Noyau Linux | https://fr.wikipedia.org/wiki/Noyau_Linux | français | article | CC BY-SA
+ressource: Wikipedia, Kernel (operating system) | https://en.wikipedia.org/wiki/Kernel_(operating_system) | anglais | article | CC BY-SA
+ressource: Noyau Linux, HOWTO do Linux kernel development | https://docs.kernel.org/process/howto.html | anglais | référence | GPL

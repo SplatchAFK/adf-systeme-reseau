@@ -1,0 +1,10 @@
+titre: UDP, sans attendre
+genre: liens
+
+ressource: Wikilivres, La couche transport : UDP et TCP | https://fr.wikibooks.org/wiki/Les_r%C3%A9seaux_informatiques/La_couche_transport_:_UDP_et_TCP | français | cours | CC BY-SA
+ressource: Computer Networks, A Systems Approach, Simple Demultiplexor (UDP) | https://book.systemsapproach.org/e2e/udp.html | anglais | cours | CC BY
+ressource: Wikipédia, User Datagram Protocol | https://fr.wikipedia.org/wiki/User_Datagram_Protocol | français | article | CC BY-SA
+ressource: Wikipédia, QUIC | https://fr.wikipedia.org/wiki/QUIC | français | article | CC BY-SA
+ressource: Wikipédia, Real-time Transport Protocol | https://fr.wikipedia.org/wiki/Real-time_Transport_Protocol | français | article | CC BY-SA
+ressource: Wikipedia, User Datagram Protocol | https://en.wikipedia.org/wiki/User_Datagram_Protocol | anglais | article | CC BY-SA
+ressource: Documentation de Python, socketserver : Cadriciel pour serveurs réseaux | https://docs.python.org/fr/3.11/library/socketserver.html | français | référence | PSF

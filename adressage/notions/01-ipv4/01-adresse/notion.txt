@@ -1,0 +1,10 @@
+titre: Lire une adresse
+genre: liens
+
+ressource: Wikilivres, L'adressage IP | https://fr.wikibooks.org/wiki/Les_r%C3%A9seaux_informatiques/L'adressage_IP | français | cours | CC BY-SA
+ressource: Computer Networks, A Systems Approach, Internet (IP) | https://book.systemsapproach.org/internetworking/basic-ip.html | anglais | cours | CC BY
+ressource: tldr, ip address | https://github.com/tldr-pages/tldr/blob/main/pages.fr/linux/ip-address.md | français | exemples | CC BY
+ressource: Wikipédia, Adresse IP | https://fr.wikipedia.org/wiki/Adresse_IP | français | article | CC BY-SA
+ressource: Wikipédia, IPv4 | https://fr.wikipedia.org/wiki/IPv4 | français | article | CC BY-SA
+ressource: Wikipédia, Système binaire | https://fr.wikipedia.org/wiki/Syst%C3%A8me_binaire | français | article | CC BY-SA
+ressource: Wikipedia, IP address | https://en.wikipedia.org/wiki/IP_address | anglais | article | CC BY-SA

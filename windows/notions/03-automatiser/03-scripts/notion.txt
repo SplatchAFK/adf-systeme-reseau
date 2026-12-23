@@ -1,0 +1,10 @@
+titre: Écrire un script
+genre: liens
+
+ressource: Documentation de PowerShell, Chapitre 6 - Contrôle de flux | https://learn.microsoft.com/fr-fr/powershell/scripting/learn/ps101/06-flow-control | français | cours | CC BY
+ressource: Documentation de PowerShell, Chapitre 9 : Fonctions | https://learn.microsoft.com/fr-fr/powershell/scripting/learn/ps101/09-functions | français | cours | CC BY
+ressource: Documentation de PowerShell, Chapitre 10 - Modules de script | https://learn.microsoft.com/fr-fr/powershell/scripting/learn/ps101/10-script-modules | français | cours | CC BY
+ressource: Documentation de PowerShell, Tout ce que vous vouliez savoir sur l’instruction if | https://learn.microsoft.com/fr-fr/powershell/scripting/learn/deep-dives/everything-about-if | français | cours | CC BY
+ressource: Documentation de PowerShell, Tout ce que vous vouliez savoir sur les exceptions | https://learn.microsoft.com/fr-fr/powershell/scripting/learn/deep-dives/everything-about-exceptions | français | cours | CC BY
+ressource: Documentation de PowerShell, Tout ce que vous vouliez savoir sur les tables de hachage | https://learn.microsoft.com/fr-fr/powershell/scripting/learn/deep-dives/everything-about-hashtable | français | cours | CC BY
+ressource: Wikipedia, Scripting language | https://en.wikipedia.org/wiki/Scripting_language | anglais | article | CC BY-SA

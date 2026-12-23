@@ -1,0 +1,11 @@
+titre: Quoi copier, et où
+genre: liens
+
+ressource: Cahier de l'administrateur Debian, Sauvegarde | https://debian-handbook.info/browse/fr-FR/stable/sect.backup.html | français | cours | CC BY-SA
+ressource: Programming Historian, Préserver ses données de recherche | https://programminghistorian.org/fr/lecons/preserver-ses-donnees-de-recherche | français | cours | CC BY
+ressource: Wikipédia, Sauvegarde (informatique) | https://fr.wikipedia.org/wiki/Sauvegarde_(informatique) | français | article | CC BY-SA
+ressource: Wikipédia, Plan de reprise d'activité | https://fr.wikipedia.org/wiki/Plan_de_reprise_d'activit%C3%A9 | français | article | CC BY-SA
+ressource: Wikipedia, Backup | https://en.wikipedia.org/wiki/Backup | anglais | article | CC BY-SA
+ressource: Wikipedia, Backup site | https://en.wikipedia.org/wiki/Backup_site | anglais | article | CC BY-SA
+ressource: Wikipedia, Data loss | https://en.wikipedia.org/wiki/Data_loss | anglais | article | CC BY-SA
+ressource: Wikipedia, Off-site data protection | https://en.wikipedia.org/wiki/Off-site_data_protection | anglais | article | CC BY-SA

@@ -1,0 +1,11 @@
+titre: Quand le disque se remplit
+genre: liens
+
+ressource: Linux Goffinet, Stockage LVM | https://linux.goffinet.org/administration/disques-et-stockage-lvm/stockage-lvm/ | français | cours | CC BY-SA
+ressource: Cahier de l'administrateur Debian, Administration avancée | https://debian-handbook.info/browse/fr-FR/stable/advanced-administration.html | français | cours | CC BY-SA
+ressource: tldr, df | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/df.md | français | exemples | CC BY
+ressource: tldr, du | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/du.md | français | exemples | CC BY
+ressource: tldr, ncdu | https://github.com/tldr-pages/tldr/blob/main/pages/common/ncdu.md | anglais | exemples | CC BY
+ressource: Wikipédia, RAID (informatique) | https://fr.wikipedia.org/wiki/RAID_(informatique) | français | article | CC BY-SA
+ressource: Wikipédia, Gestion par volumes logiques | https://fr.wikipedia.org/wiki/Gestion_par_volumes_logiques | français | article | CC BY-SA
+ressource: ArchWiki, RAID | https://wiki.archlinux.org/title/RAID | anglais | référence | GNU FDL

@@ -1,0 +1,10 @@
+titre: Capturer dans le terminal
+genre: liens
+
+ressource: Cahier de l'administrateur Debian, Outils de diagnostic réseau | https://debian-handbook.info/browse/fr-FR/stable/sect.network-diagnosis-tools.html | français | cours | CC BY-SA
+ressource: tldr, tcpdump | https://github.com/tldr-pages/tldr/blob/main/pages/common/tcpdump.md | anglais | exemples | CC BY
+ressource: Wikipédia, Tcpdump | https://fr.wikipedia.org/wiki/Tcpdump | français | article | CC BY-SA
+ressource: Wikipedia, Tcpdump | https://en.wikipedia.org/wiki/Tcpdump | anglais | article | CC BY-SA
+ressource: Wikipedia, Pcap | https://en.wikipedia.org/wiki/Pcap | anglais | article | CC BY-SA
+ressource: Guide de Wireshark, Tshark: Terminal-based Wireshark | https://www.wireshark.org/docs/wsug_html_chunked/AppToolstshark.html | anglais | référence | GPL
+ressource: Guide de Wireshark, Tcpdump: Capturing with “tcpdump” for viewing with Wireshark | https://www.wireshark.org/docs/wsug_html_chunked/AppToolstcpdump.html | anglais | référence | GPL

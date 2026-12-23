@@ -1,0 +1,11 @@
+titre: Entre les grands réseaux
+genre: liens
+
+ressource: Computer Networks, A Systems Approach, Global Internet | https://book.systemsapproach.org/scaling/global.html | anglais | cours | CC BY
+ressource: Wikipédia, Border Gateway Protocol | https://fr.wikipedia.org/wiki/Border_Gateway_Protocol | français | article | CC BY-SA
+ressource: Wikipédia, Autonomous System | https://fr.wikipedia.org/wiki/Autonomous_System | français | article | CC BY-SA
+ressource: Wikipédia, Internet Exchange Point | https://fr.wikipedia.org/wiki/Internet_Exchange_Point | français | article | CC BY-SA
+ressource: Wikipedia, Border Gateway Protocol | https://en.wikipedia.org/wiki/Border_Gateway_Protocol | anglais | article | CC BY-SA
+ressource: Wikipedia, BGP hijacking | https://en.wikipedia.org/wiki/BGP_hijacking | anglais | article | CC BY-SA
+ressource: Wikipedia, Internet exchange point | https://en.wikipedia.org/wiki/Internet_exchange_point | anglais | article | CC BY-SA
+ressource: Wikipedia, Peering | https://en.wikipedia.org/wiki/Peering | anglais | article | CC BY-SA

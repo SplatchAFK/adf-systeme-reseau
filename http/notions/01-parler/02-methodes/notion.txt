@@ -1,0 +1,10 @@
+titre: Demander, envoyer, effacer
+genre: liens
+
+ressource: MDN, Envoyer et extraire les données des formulaires | https://developer.mozilla.org/fr/docs/Learn_web_development/Extensions/Forms/Sending_and_retrieving_form_data | français | cours | CC BY-SA
+ressource: Everything curl, HTTP POST | https://everything.curl.dev/http/post/index.html | anglais | cours | CC BY
+ressource: Everything curl, Request method | https://everything.curl.dev/http/modify/method.html | anglais | cours | CC BY
+ressource: Wikipédia, Idempotence | https://fr.wikipedia.org/wiki/Idempotence | français | article | CC BY-SA
+ressource: Wikipedia, HTTP, Method | https://en.wikipedia.org/wiki/HTTP#Request_methods | anglais | article | CC BY-SA
+ressource: Wikipedia, Idempotence | https://en.wikipedia.org/wiki/Idempotence | anglais | article | CC BY-SA
+ressource: MDN, Méthodes de requête HTTP | https://developer.mozilla.org/fr/docs/Web/HTTP/Reference/Methods | français | référence | CC BY-SA

@@ -1,0 +1,10 @@
+titre: Le paquet IP
+genre: liens
+
+ressource: Wikilivres, Les datagrammes IP | https://fr.wikibooks.org/wiki/Les_r%C3%A9seaux_informatiques/Les_datagrammes_IP | français | cours | CC BY-SA
+ressource: Wikilivres, L'adressage IP | https://fr.wikibooks.org/wiki/Les_r%C3%A9seaux_informatiques/L'adressage_IP | français | cours | CC BY-SA
+ressource: Computer Networks, A Systems Approach, Internet (IP) | https://book.systemsapproach.org/internetworking/basic-ip.html | anglais | cours | CC BY
+ressource: Wikipédia, Internet Protocol | https://fr.wikipedia.org/wiki/Internet_Protocol | français | article | CC BY-SA
+ressource: Wikipédia, IPv4 | https://fr.wikipedia.org/wiki/IPv4 | français | article | CC BY-SA
+ressource: Wikipédia, Maximum transmission unit | https://fr.wikipedia.org/wiki/Maximum_transmission_unit | français | article | CC BY-SA
+ressource: Wikipedia, Time to live | https://en.wikipedia.org/wiki/Time_to_live | anglais | article | CC BY-SA

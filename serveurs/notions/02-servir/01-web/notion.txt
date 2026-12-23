@@ -1,0 +1,10 @@
+titre: Un serveur web
+genre: liens
+
+ressource: Cahier de l'administrateur Debian, Serveur web (HTTP) | https://debian-handbook.info/browse/fr-FR/stable/sect.http-web-server.html | français | cours | CC BY-SA
+ressource: Wikilivres, Installation Linux | https://fr.wikibooks.org/wiki/Apache/Installation_Linux | français | cours | CC BY-SA
+ressource: Wikilivres, Serveurs virtuels | https://fr.wikibooks.org/wiki/Apache/Serveurs_virtuels | français | cours | CC BY-SA
+ressource: Wikipédia, Nginx | https://fr.wikipedia.org/wiki/Nginx | français | article | CC BY-SA
+ressource: Wikipédia, Apache HTTP Server | https://fr.wikipedia.org/wiki/Apache_HTTP_Server | français | article | CC BY-SA
+ressource: ArchWiki, Nginx | https://wiki.archlinux.org/title/Nginx | anglais | référence | GNU FDL
+ressource: ArchWiki, Apache HTTP Server | https://wiki.archlinux.org/title/Apache_HTTP_Server | anglais | référence | GNU FDL

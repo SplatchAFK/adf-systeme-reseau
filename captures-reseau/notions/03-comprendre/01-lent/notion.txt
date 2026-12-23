@@ -1,0 +1,11 @@
+titre: Pourquoi c'est lent
+genre: liens
+
+ressource: Computer Networks, A Systems Approach, TCP Congestion Control | https://book.systemsapproach.org/congestion/tcpcc.html | anglais | cours | CC BY
+ressource: Wikipedia, Round-trip delay | https://en.wikipedia.org/wiki/Round-trip_delay | anglais | article | CC BY-SA
+ressource: Wikipedia, Retransmission (data networks) | https://en.wikipedia.org/wiki/Retransmission_(data_networks) | anglais | article | CC BY-SA
+ressource: Wikipedia, Network performance | https://en.wikipedia.org/wiki/Network_performance | anglais | article | CC BY-SA
+ressource: Wikipedia, Packet loss | https://en.wikipedia.org/wiki/Packet_loss | anglais | article | CC BY-SA
+ressource: Guide de Wireshark, The “I/O Graphs” Window | https://www.wireshark.org/docs/wsug_html_chunked/ChStatIOGraphs.html | anglais | référence | GPL
+ressource: Guide de Wireshark, Expert Information | https://www.wireshark.org/docs/wsug_html_chunked/ChAdvExpert.html | anglais | référence | GPL
+ressource: Guide de Wireshark, Time Stamps | https://www.wireshark.org/docs/wsug_html_chunked/ChAdvTimestamps.html | anglais | référence | GPL

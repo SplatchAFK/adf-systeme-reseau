@@ -1,0 +1,10 @@
+titre: Une base de données
+genre: liens
+
+ressource: Wikilivres, Installation | https://fr.wikibooks.org/wiki/PostgreSQL/Installation | français | cours | CC BY-SA
+ressource: Wikilivres, Introduction | https://fr.wikibooks.org/wiki/MySQL/Introduction | français | cours | CC BY-SA
+ressource: tldr, psql | https://github.com/tldr-pages/tldr/blob/main/pages/common/psql.md | anglais | exemples | CC BY
+ressource: Wikipédia, PostgreSQL | https://fr.wikipedia.org/wiki/PostgreSQL | français | article | CC BY-SA
+ressource: Wikipédia, MariaDB | https://fr.wikipedia.org/wiki/MariaDB | français | article | CC BY-SA
+ressource: ArchWiki, PostgreSQL | https://wiki.archlinux.org/title/PostgreSQL | anglais | référence | GNU FDL
+ressource: ArchWiki, MariaDB | https://wiki.archlinux.org/title/MariaDB | anglais | référence | GNU FDL

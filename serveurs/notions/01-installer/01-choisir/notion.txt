@@ -1,0 +1,11 @@
+titre: Quel système, quelle machine
+genre: liens
+
+ressource: Cahier de l'administrateur Debian, Pourquoi la distribution Debian ? | https://debian-handbook.info/browse/fr-FR/stable/sect.why-debian.html | français | cours | CC BY-SA
+ressource: Cahier de l'administrateur Debian, Installation | https://debian-handbook.info/browse/fr-FR/stable/installation.html | français | cours | CC BY-SA
+ressource: Wikilivres, Le système d'exploitation GNU-Linux | https://fr.wikibooks.org/wiki/Le_syst%C3%A8me_d'exploitation_GNU-Linux | français | cours | CC BY-SA
+ressource: Wikipédia, Serveur informatique | https://fr.wikipedia.org/wiki/Serveur_informatique | français | article | CC BY-SA
+ressource: Wikipédia, Debian | https://fr.wikipedia.org/wiki/Debian | français | article | CC BY-SA
+ressource: Wikipédia, Serveur dédié virtuel | https://fr.wikipedia.org/wiki/Serveur_d%C3%A9di%C3%A9_virtuel | français | article | CC BY-SA
+ressource: Wikipedia, Server (computing) | https://en.wikipedia.org/wiki/Server_(computing) | anglais | article | CC BY-SA
+ressource: ArchWiki, Category:Servers | https://wiki.archlinux.org/title/Server | anglais | référence | GNU FDL

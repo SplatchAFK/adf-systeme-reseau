@@ -1,0 +1,10 @@
+titre: Ports et connexions
+genre: liens
+
+ressource: Wikilivres, La couche transport : UDP et TCP | https://fr.wikibooks.org/wiki/Les_r%C3%A9seaux_informatiques/La_couche_transport_:_UDP_et_TCP | français | cours | CC BY-SA
+ressource: tldr, ss | https://github.com/tldr-pages/tldr/blob/main/pages/linux/ss.md | anglais | exemples | CC BY
+ressource: tldr, netstat | https://github.com/tldr-pages/tldr/blob/main/pages/common/netstat.md | anglais | exemples | CC BY
+ressource: Wikipédia, Port (logiciel) | https://fr.wikipedia.org/wiki/Port_(logiciel) | français | article | CC BY-SA
+ressource: Wikipédia, Berkeley sockets | https://fr.wikipedia.org/wiki/Berkeley_sockets | français | article | CC BY-SA
+ressource: Wikipedia, Port (computer networking) | https://en.wikipedia.org/wiki/Port_(computer_networking) | anglais | article | CC BY-SA
+ressource: Wikipedia, List of TCP and UDP port numbers | https://en.wikipedia.org/wiki/List_of_TCP_and_UDP_port_numbers | anglais | article | CC BY-SA

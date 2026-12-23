@@ -1,0 +1,9 @@
+titre: Choisir la bonne sécurité
+genre: liens
+
+ressource: Aide de GNOME, Significations de WEP et WPA | https://help.gnome.org/gnome-help/net-wireless-wepwpa.html.fr | français | cours | CC BY-SA
+ressource: Aide de GNOME, Pas de connexion possible, même avec le bon mot de passe | https://help.gnome.org/gnome-help/net-wireless-noconnection.html.fr | français | cours | CC BY-SA
+ressource: Wikipédia, Wi-Fi Protected Access | https://fr.wikipedia.org/wiki/Wi-Fi_Protected_Access | français | article | CC BY-SA
+ressource: Wikipédia, Wired Equivalent Privacy | https://fr.wikipedia.org/wiki/Wired_Equivalent_Privacy | français | article | CC BY-SA
+ressource: Wikipedia, Wi-Fi Protected Access | https://en.wikipedia.org/wiki/Wi-Fi_Protected_Access | anglais | article | CC BY-SA
+ressource: Wikipedia, IEEE 802.11i-2004 | https://en.wikipedia.org/wiki/IEEE_802.11i-2004 | anglais | article | CC BY-SA

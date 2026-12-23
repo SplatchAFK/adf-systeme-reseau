@@ -1,0 +1,12 @@
+titre: Le filtre de Linux
+genre: liens
+
+ressource: Cahier de l'administrateur Debian, Pare-feu ou filtre de paquets | https://debian-handbook.info/browse/fr-FR/stable/sect.firewall-packet-filtering.html | français | cours | CC BY-SA
+ressource: tldr, nft | https://github.com/tldr-pages/tldr/blob/main/pages/linux/nft.md | anglais | exemples | CC BY
+ressource: tldr, iptables | https://github.com/tldr-pages/tldr/blob/main/pages/linux/iptables.md | anglais | exemples | CC BY
+ressource: Wikipédia, Nftables | https://fr.wikipedia.org/wiki/Nftables | français | article | CC BY-SA
+ressource: Wikipédia, Netfilter | https://fr.wikipedia.org/wiki/Netfilter | français | article | CC BY-SA
+ressource: Wikipedia, Netfilter | https://en.wikipedia.org/wiki/Netfilter | anglais | article | CC BY-SA
+ressource: ArchWiki, Nftables | https://wiki.archlinux.org/title/Nftables | anglais | référence | GNU FDL
+ressource: ArchWiki, Simple stateful firewall | https://wiki.archlinux.org/title/Simple_stateful_firewall | anglais | référence | GNU FDL
+ressource: Wiki de Gentoo, Nftables | https://wiki.gentoo.org/wiki/Nftables | anglais | référence | CC BY-SA

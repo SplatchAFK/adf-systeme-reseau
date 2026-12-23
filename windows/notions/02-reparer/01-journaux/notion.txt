@@ -1,0 +1,9 @@
+titre: Lire ce qui s'est passé
+genre: liens
+
+ressource: Documentation de PowerShell, Collecte d’informations sur les ordinateurs | https://learn.microsoft.com/fr-fr/powershell/scripting/samples/collecting-information-about-computers | français | cours | CC BY
+ressource: Wikipédia, Observateur d'événements | https://fr.wikipedia.org/wiki/Observateur_d'%C3%A9v%C3%A9nements | français | article | CC BY-SA
+ressource: Wikipédia, Écran bleu de la mort | https://fr.wikipedia.org/wiki/%C3%89cran_bleu_de_la_mort | français | article | CC BY-SA
+ressource: Wikipedia, Event Viewer | https://en.wikipedia.org/wiki/Event_Viewer | anglais | article | CC BY-SA
+ressource: Wikipedia, Windows Error Reporting | https://en.wikipedia.org/wiki/Windows_Error_Reporting | anglais | article | CC BY-SA
+ressource: Documentation de Windows Server, Wevtutil | https://learn.microsoft.com/fr-fr/windows-server/administration/windows-commands/wevtutil | français | référence | CC BY

@@ -1,0 +1,13 @@
+titre: Le cadenas
+genre: liens
+
+ressource: MDN, Transport Layer Security (TLS) | https://developer.mozilla.org/en-US/docs/Web/Security/Transport_Layer_Security | anglais | cours | CC BY-SA
+ressource: Everything curl, Command line HTTP | https://everything.curl.dev/http/index.html | anglais | cours | CC BY
+ressource: Wikipédia, Hypertext Transfer Protocol Secure | https://fr.wikipedia.org/wiki/Hypertext_Transfer_Protocol_Secure | français | article | CC BY-SA
+ressource: Wikipédia, Transport Layer Security | https://fr.wikipedia.org/wiki/Transport_Layer_Security | français | article | CC BY-SA
+ressource: Wikipédia, Certificat électronique | https://fr.wikipedia.org/wiki/Certificat_%C3%A9lectronique | français | article | CC BY-SA
+ressource: Wikipédia, Let's Encrypt | https://fr.wikipedia.org/wiki/Let's_Encrypt | français | article | CC BY-SA
+ressource: Wikipedia, Transport Layer Security | https://en.wikipedia.org/wiki/Transport_Layer_Security | anglais | article | CC BY-SA
+ressource: Wikipedia, HTTPS | https://en.wikipedia.org/wiki/HTTPS | anglais | article | CC BY-SA
+ressource: Wikipedia, Let's Encrypt | https://en.wikipedia.org/wiki/Let's_Encrypt | anglais | article | CC BY-SA
+ressource: OWASP Cheat Sheets, Transport Layer Security Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Transport_Layer_Security_Cheat_Sheet.html | anglais | référence | CC BY-SA

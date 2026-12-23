@@ -1,0 +1,11 @@
+titre: D'abord l'algorithme
+genre: liens
+
+ressource: Zeste de Savoir, La notion de complexité | https://zestedesavoir.com/tutoriels/621/algorithmique-pour-lapprenti-programmeur/399_presentation-de-la-notion-de-complexite-algorithmique/2020_la-notion-de-complexite/ | français | cours | CC BY-SA
+ressource: Learn X in Y minutes, Notations Asymptotiques | https://learnxinyminutes.com/fr/asymptotic-notation/ | français | exemples | CC BY-SA
+ressource: Wikipédia, Analyse de la complexité des algorithmes | https://fr.wikipedia.org/wiki/Analyse_de_la_complexit%C3%A9_des_algorithmes | français | article | CC BY-SA
+ressource: Wikipédia, Loi d'Amdahl | https://fr.wikipedia.org/wiki/Loi_d'Amdahl | français | article | CC BY-SA
+ressource: Wikipédia, Mémoïsation | https://fr.wikipedia.org/wiki/M%C3%A9mo%C3%AFsation | français | article | CC BY-SA
+ressource: Wikipedia, Big O notation | https://en.wikipedia.org/wiki/Big_O_notation | anglais | article | CC BY-SA
+ressource: Wikipedia, Amdahl's law | https://en.wikipedia.org/wiki/Amdahl's_law | anglais | article | CC BY-SA
+ressource: Wikipedia, Time complexity | https://en.wikipedia.org/wiki/Time_complexity | anglais | article | CC BY-SA

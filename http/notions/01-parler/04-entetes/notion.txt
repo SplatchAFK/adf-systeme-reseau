@@ -1,0 +1,10 @@
+titre: Les en-têtes
+genre: liens
+
+ressource: MDN, La négociation de contenu | https://developer.mozilla.org/fr/docs/Web/HTTP/Guides/Content_negotiation | français | cours | CC BY-SA
+ressource: MDN, Types de média (types MIME) | https://developer.mozilla.org/fr/docs/Web/HTTP/Guides/MIME_types | français | cours | CC BY-SA
+ressource: Everything curl, Customize headers | https://everything.curl.dev/http/modify/headers.html | anglais | cours | CC BY
+ressource: Wikipédia, Type de médias | https://fr.wikipedia.org/wiki/Type_de_m%C3%A9dias | français | article | CC BY-SA
+ressource: Wikipedia, List of HTTP header fields | https://en.wikipedia.org/wiki/List_of_HTTP_header_fields | anglais | article | CC BY-SA
+ressource: Wikipedia, User-Agent header | https://en.wikipedia.org/wiki/User-Agent_header | anglais | article | CC BY-SA
+ressource: MDN, En-têtes HTTP | https://developer.mozilla.org/fr/docs/Web/HTTP/Reference/Headers | français | référence | CC BY-SA

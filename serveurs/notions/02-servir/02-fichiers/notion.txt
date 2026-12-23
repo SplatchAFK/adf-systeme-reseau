@@ -1,0 +1,10 @@
+titre: Partager des fichiers
+genre: liens
+
+ressource: Cahier de l'administrateur Debian, Serveur de fichiers NFS | https://debian-handbook.info/browse/fr-FR/stable/sect.nfs-file-server.html | français | cours | CC BY-SA
+ressource: Cahier de l'administrateur Debian, Partage Windows avec Samba | https://debian-handbook.info/browse/fr-FR/stable/sect.windows-file-server-with-samba.html | français | cours | CC BY-SA
+ressource: Wikipédia, Samba (informatique) | https://fr.wikipedia.org/wiki/Samba_(informatique) | français | article | CC BY-SA
+ressource: Wikipédia, Network File System | https://fr.wikipedia.org/wiki/Network_File_System | français | article | CC BY-SA
+ressource: Wikipedia, Network-attached storage | https://en.wikipedia.org/wiki/Network-attached_storage | anglais | article | CC BY-SA
+ressource: ArchWiki, Samba | https://wiki.archlinux.org/title/Samba | anglais | référence | GNU FDL
+ressource: ArchWiki, NFS | https://wiki.archlinux.org/title/NFS | anglais | référence | GNU FDL

@@ -1,0 +1,10 @@
+titre: Les droits spéciaux
+genre: liens
+
+ressource: Linux Goffinet, Permissions Linux | https://linux.goffinet.org/administration/securite-locale/permissions-linux/ | français | cours | CC BY-SA
+ressource: Cahier de l'administrateur Debian, Gestion des droits | https://debian-handbook.info/browse/fr-FR/stable/sect.rights-management.html | français | cours | CC BY-SA
+ressource: Wikipédia, Permissions UNIX | https://fr.wikipedia.org/wiki/Permissions_UNIX | français | article | CC BY-SA
+ressource: Wikipédia, Setuid | https://fr.wikipedia.org/wiki/Setuid | français | article | CC BY-SA
+ressource: Wikipedia, Setuid | https://en.wikipedia.org/wiki/Setuid | anglais | article | CC BY-SA
+ressource: Wikipedia, Sticky bit | https://en.wikipedia.org/wiki/Sticky_bit | anglais | article | CC BY-SA
+ressource: Wiki de Gentoo, File permissions | https://wiki.gentoo.org/wiki/File_permissions | anglais | référence | CC BY-SA

@@ -1,0 +1,11 @@
+titre: Copier des fichiers
+genre: liens
+
+ressource: Linux Goffinet, Partie 12. Secure Shell | https://linux.goffinet.org/administration/secure-shell/introduction/ | français | cours | CC BY-SA
+ressource: tldr, scp | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/scp.md | français | exemples | CC BY
+ressource: tldr, rsync | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/rsync.md | français | exemples | CC BY
+ressource: tldr, sftp | https://github.com/tldr-pages/tldr/blob/main/pages/common/sftp.md | anglais | exemples | CC BY
+ressource: Wikipédia, Secure copy | https://fr.wikipedia.org/wiki/Secure_copy | français | article | CC BY-SA
+ressource: Wikipédia, SSH File Transfer Protocol | https://fr.wikipedia.org/wiki/SSH_File_Transfer_Protocol | français | article | CC BY-SA
+ressource: Wikipedia, Secure copy protocol | https://en.wikipedia.org/wiki/Secure_copy_protocol | anglais | article | CC BY-SA
+ressource: ArchWiki, SSHFS | https://wiki.archlinux.org/title/SSHFS | anglais | référence | GNU FDL

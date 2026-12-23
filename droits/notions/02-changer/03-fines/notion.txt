@@ -1,0 +1,10 @@
+titre: Des droits plus fins
+genre: liens
+
+ressource: Linux Goffinet, Access control lists (ACLs) Linux | https://linux.goffinet.org/administration/securite-locale/access-control-lists-acls-linux/ | français | cours | CC BY-SA
+ressource: tldr, setfacl | https://github.com/tldr-pages/tldr/blob/main/pages/linux/setfacl.md | anglais | exemples | CC BY
+ressource: tldr, getfacl | https://github.com/tldr-pages/tldr/blob/main/pages/linux/getfacl.md | anglais | exemples | CC BY
+ressource: Wikipédia, Access Control List | https://fr.wikipedia.org/wiki/Access_Control_List | français | article | CC BY-SA
+ressource: Wikipedia, Access-control list | https://en.wikipedia.org/wiki/Access-control_list | anglais | article | CC BY-SA
+ressource: Wikipedia, Mandatory access control | https://en.wikipedia.org/wiki/Mandatory_access_control | anglais | article | CC BY-SA
+ressource: ArchWiki, Access Control Lists | https://wiki.archlinux.org/title/Access_Control_Lists | anglais | référence | GNU FDL

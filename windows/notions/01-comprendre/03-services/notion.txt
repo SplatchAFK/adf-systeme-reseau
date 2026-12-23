@@ -1,0 +1,10 @@
+titre: Services et tâches planifiées
+genre: liens
+
+ressource: Documentation de PowerShell, Gestion des services | https://learn.microsoft.com/fr-fr/powershell/scripting/samples/managing-services | français | cours | CC BY
+ressource: Documentation de PowerShell, Gestion des processus avec les applets de commande Process | https://learn.microsoft.com/fr-fr/powershell/scripting/samples/managing-processes-with-process-cmdlets | français | cours | CC BY
+ressource: tldr, sc | https://github.com/tldr-pages/tldr/blob/main/pages/windows/sc.md | anglais | exemples | CC BY
+ressource: Wikipédia, Service (Windows) | https://fr.wikipedia.org/wiki/Service_(Windows) | français | article | CC BY-SA
+ressource: Wikipedia, Windows service | https://en.wikipedia.org/wiki/Windows_service | anglais | article | CC BY-SA
+ressource: Wikipedia, Windows Task Scheduler | https://en.wikipedia.org/wiki/Windows_Task_Scheduler | anglais | article | CC BY-SA
+ressource: Documentation de Windows Server, Schtasks commands | https://learn.microsoft.com/fr-fr/windows-server/administration/windows-commands/schtasks | français | référence | CC BY

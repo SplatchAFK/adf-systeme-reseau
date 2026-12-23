@@ -1,0 +1,10 @@
+id: tcp-ip
+genre: cursus
+nom: TCP/IP pas à pas
+description: Les règles qui font tenir internet debout.
+version: 0.1.0
+base: 0.1.0
+groupe: carte | La carte
+groupe: bas | En bas
+groupe: transport | Transporter
+groupe: panne | Trouver la panne

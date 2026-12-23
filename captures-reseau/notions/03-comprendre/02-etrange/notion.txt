@@ -1,0 +1,13 @@
+titre: Repérer ce qui est étrange
+genre: liens
+
+ressource: School of SRE, Part II: Network Security | https://linkedin.github.io/school-of-sre/level101/security/network_security/ | anglais | cours | CC BY
+ressource: Wikipédia, Système de détection d'intrusion | https://fr.wikipedia.org/wiki/Syst%C3%A8me_de_d%C3%A9tection_d'intrusion | français | article | CC BY-SA
+ressource: Wikipédia, ARP poisoning | https://fr.wikipedia.org/wiki/ARP_poisoning | français | article | CC BY-SA
+ressource: Wikipedia, Intrusion detection system | https://en.wikipedia.org/wiki/Intrusion_detection_system | anglais | article | CC BY-SA
+ressource: Wikipedia, ARP spoofing | https://en.wikipedia.org/wiki/ARP_spoofing | anglais | article | CC BY-SA
+ressource: Wikipedia, Port scanner | https://en.wikipedia.org/wiki/Port_scanner | anglais | article | CC BY-SA
+ressource: Wikipedia, Botnet | https://en.wikipedia.org/wiki/Botnet | anglais | article | CC BY-SA
+ressource: Wikipedia, Anomaly detection | https://en.wikipedia.org/wiki/Anomaly_detection | anglais | article | CC BY-SA
+ressource: Guide de Wireshark, Expert Information | https://www.wireshark.org/docs/wsug_html_chunked/ChAdvExpert.html | anglais | référence | GPL
+ressource: Guide de Wireshark, The “Protocol Hierarchy” Window | https://www.wireshark.org/docs/wsug_html_chunked/ChStatHierarchy.html | anglais | référence | GPL

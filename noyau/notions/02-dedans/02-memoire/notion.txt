@@ -1,0 +1,10 @@
+titre: Partager la mémoire
+genre: liens
+
+ressource: Wikilivres, L'abstraction mémoire et la mémoire virtuelle | https://fr.wikibooks.org/wiki/Fonctionnement_d'un_ordinateur/L'abstraction_m%C3%A9moire_et_la_m%C3%A9moire_virtuelle | français | cours | CC BY-SA
+ressource: Wikibooks, Memory Management | https://en.wikibooks.org/wiki/Operating_System_Design/Memory_Management | anglais | cours | CC BY-SA
+ressource: Wikipédia, Mémoire virtuelle | https://fr.wikipedia.org/wiki/M%C3%A9moire_virtuelle | français | article | CC BY-SA
+ressource: Wikipedia, Page table | https://en.wikipedia.org/wiki/Page_table | anglais | article | CC BY-SA
+ressource: Wikipedia, Translation lookaside buffer | https://en.wikipedia.org/wiki/Translation_lookaside_buffer | anglais | article | CC BY-SA
+ressource: Wikipedia, Page (computer memory) | https://en.wikipedia.org/wiki/Page_(computer_memory) | anglais | article | CC BY-SA
+ressource: Noyau Linux, Concepts overview | https://docs.kernel.org/admin-guide/mm/concepts.html | anglais | référence | GPL

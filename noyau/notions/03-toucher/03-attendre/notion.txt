@@ -1,0 +1,11 @@
+titre: Verrous et attentes
+genre: liens
+
+ressource: Wikibooks, Multitasking/Synchronization | https://en.wikibooks.org/wiki/The_Linux_Kernel/Multitasking/Synchronization | anglais | cours | CC BY-SA
+ressource: Wikipédia, Verrou (informatique) | https://fr.wikipedia.org/wiki/Verrou_(informatique) | français | article | CC BY-SA
+ressource: Wikipédia, Situation de compétition | https://fr.wikipedia.org/wiki/Situation_de_comp%C3%A9tition | français | article | CC BY-SA
+ressource: Wikipedia, Spinlock | https://en.wikipedia.org/wiki/Spinlock | anglais | article | CC BY-SA
+ressource: Wikipedia, Read-copy-update | https://en.wikipedia.org/wiki/Read-copy-update | anglais | article | CC BY-SA
+ressource: Noyau Linux, Locking | https://docs.kernel.org/locking/index.html | anglais | référence | GPL
+ressource: Noyau Linux, Unreliable Guide To Locking | https://docs.kernel.org/kernel-hacking/locking.html | anglais | référence | GPL
+ressource: Noyau Linux, What is RCU? -- “Read, Copy, Update” | https://docs.kernel.org/RCU/whatisRCU.html | anglais | référence | GPL

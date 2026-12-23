@@ -1,0 +1,10 @@
+titre: Qui a le droit de faire quoi
+genre: liens
+
+ressource: Linux Goffinet, Permissions Linux | https://linux.goffinet.org/administration/securite-locale/permissions-linux/ | français | cours | CC BY-SA
+ressource: Linux Goffinet, Utilisateurs et groupes Linux | https://linux.goffinet.org/administration/securite-locale/utilisateurs-et-groupes-linux/ | français | cours | CC BY-SA
+ressource: tldr, ls | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/ls.md | français | exemples | CC BY
+ressource: Wikipédia, Permissions UNIX | https://fr.wikipedia.org/wiki/Permissions_UNIX | français | article | CC BY-SA
+ressource: Wikipédia, Utilisateur (informatique) | https://fr.wikipedia.org/wiki/Utilisateur_(informatique) | français | article | CC BY-SA
+ressource: Wikipedia, File-system permissions | https://en.wikipedia.org/wiki/File-system_permissions | anglais | article | CC BY-SA
+ressource: ArchWiki, File permissions and attributes | https://wiki.archlinux.org/title/File_permissions_and_attributes | anglais | référence | GNU FDL

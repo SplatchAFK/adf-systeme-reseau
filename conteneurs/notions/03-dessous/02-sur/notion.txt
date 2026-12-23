@@ -1,0 +1,10 @@
+titre: Un conteneur sûr
+genre: liens
+
+ressource: Documentation de Docker, Rootless mode | https://docs.docker.com/engine/security/rootless/ | anglais | cours | Apache 2.0
+ressource: Documentation de Docker, Build secrets | https://docs.docker.com/build/building/secrets/ | anglais | cours | Apache 2.0
+ressource: Documentation de Docker, Docker Engine security | https://docs.docker.com/engine/security/ | anglais | cours | Apache 2.0
+ressource: Wikipedia, Principle of least privilege | https://en.wikipedia.org/wiki/Principle_of_least_privilege | anglais | article | CC BY-SA
+ressource: Wikipedia, OS-level virtualization | https://en.wikipedia.org/wiki/OS-level_virtualization | anglais | article | CC BY-SA
+ressource: OWASP Cheat Sheets, Docker Security Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Docker_Security_Cheat_Sheet.html | anglais | référence | CC BY-SA
+ressource: OWASP Cheat Sheets, Kubernetes Security Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Kubernetes_Security_Cheat_Sheet.html | anglais | référence | CC BY-SA

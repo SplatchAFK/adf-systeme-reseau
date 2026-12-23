@@ -1,0 +1,9 @@
+titre: S'identifier
+genre: liens
+
+ressource: MDN, Authentification HTTP | https://developer.mozilla.org/fr/docs/Web/HTTP/Guides/Authentication | français | cours | CC BY-SA
+ressource: Everything curl, Authentication | https://everything.curl.dev/http/auth.html | anglais | cours | CC BY
+ressource: Wikipédia, Authentification HTTP | https://fr.wikipedia.org/wiki/Authentification_HTTP | français | article | CC BY-SA
+ressource: Wikipédia, JSON Web Token | https://fr.wikipedia.org/wiki/JSON_Web_Token | français | article | CC BY-SA
+ressource: Wikipedia, Basic access authentication | https://en.wikipedia.org/wiki/Basic_access_authentication | anglais | article | CC BY-SA
+ressource: OWASP Cheat Sheets, Authentication Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html | anglais | référence | CC BY-SA

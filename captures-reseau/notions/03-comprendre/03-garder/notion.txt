@@ -1,0 +1,11 @@
+titre: Garder et partager
+genre: liens
+
+ressource: Linux Goffinet, Outils Linux réseau | https://linux.goffinet.org/administration/configuration-du-reseau/outils-linux-reseau/ | français | cours | CC BY-SA
+ressource: Wikipédia, Pcap | https://fr.wikipedia.org/wiki/Pcap | français | article | CC BY-SA
+ressource: Wikipedia, Pcap | https://en.wikipedia.org/wiki/Pcap | anglais | article | CC BY-SA
+ressource: Wikipedia, Data anonymization | https://en.wikipedia.org/wiki/Data_anonymization | anglais | article | CC BY-SA
+ressource: Guide de Wireshark, File Input, Output, And Printing | https://www.wireshark.org/docs/wsug_html_chunked/ChapterIO.html | anglais | référence | GPL
+ressource: Guide de Wireshark, Exporting Data | https://www.wireshark.org/docs/wsug_html_chunked/ChIOExportSection.html | anglais | référence | GPL
+ressource: Guide de Wireshark, Editcap: Edit capture files | https://www.wireshark.org/docs/wsug_html_chunked/AppToolseditcap.html | anglais | référence | GPL
+ressource: Guide de Wireshark, Mergecap: Merging multiple capture files into one | https://www.wireshark.org/docs/wsug_html_chunked/AppToolsmergecap.html | anglais | référence | GPL

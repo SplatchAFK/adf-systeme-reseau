@@ -1,0 +1,11 @@
+titre: Prêter ses pouvoirs
+genre: liens
+
+ressource: Linux Goffinet, Opérations sur les utilisateurs et les groupes | https://linux.goffinet.org/administration/securite-locale/operations-sur-les-utilisateurs-et-les-groupes/ | français | cours | CC BY-SA
+ressource: Cahier de l'administrateur Debian, Autres configurations : synchronisation, logs, partages… | https://debian-handbook.info/browse/fr-FR/stable/sect.config-misc.html | français | cours | CC BY-SA
+ressource: tldr, sudo | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/sudo.md | français | exemples | CC BY
+ressource: Wikipédia, Sudo | https://fr.wikipedia.org/wiki/Sudo | français | article | CC BY-SA
+ressource: Wikipédia, Principe de moindre privilège | https://fr.wikipedia.org/wiki/Principe_de_moindre_privil%C3%A8ge | français | article | CC BY-SA
+ressource: Wikipédia, Utilisateur root | https://fr.wikipedia.org/wiki/Utilisateur_root | français | article | CC BY-SA
+ressource: Wikipedia, Principle of least privilege | https://en.wikipedia.org/wiki/Principle_of_least_privilege | anglais | article | CC BY-SA
+ressource: ArchWiki, Sudo | https://wiki.archlinux.org/title/Sudo | anglais | référence | GNU FDL

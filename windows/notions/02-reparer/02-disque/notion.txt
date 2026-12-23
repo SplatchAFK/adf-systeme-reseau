@@ -1,0 +1,12 @@
+titre: Vérifier le système et le disque
+genre: liens
+
+ressource: Documentation de PowerShell, Gestion des lecteurs PowerShell | https://learn.microsoft.com/fr-fr/powershell/scripting/samples/managing-windows-powershell-drives | français | cours | CC BY
+ressource: tldr, chkdsk | https://github.com/tldr-pages/tldr/blob/main/pages/windows/chkdsk.md | anglais | exemples | CC BY
+ressource: tldr, sfc | https://github.com/tldr-pages/tldr/blob/main/pages/windows/sfc.md | anglais | exemples | CC BY
+ressource: Wikipédia, Check Disk | https://fr.wikipedia.org/wiki/Check_Disk | français | article | CC BY-SA
+ressource: Wikipédia, Défragmentation (informatique) | https://fr.wikipedia.org/wiki/D%C3%A9fragmentation_(informatique) | français | article | CC BY-SA
+ressource: Wikipedia, System File Checker | https://en.wikipedia.org/wiki/System_File_Checker | anglais | article | CC BY-SA
+ressource: Documentation de Windows Server, Chkdsk | https://learn.microsoft.com/fr-fr/windows-server/administration/windows-commands/chkdsk | français | référence | CC BY
+ressource: Documentation de Windows Server, Sfc | https://learn.microsoft.com/fr-fr/windows-server/administration/windows-commands/sfc | français | référence | CC BY
+ressource: Documentation de Windows Server, Vue d’ensemble de Gestion des disques | https://learn.microsoft.com/fr-fr/windows-server/storage/disk-management/overview-of-disk-management | français | référence | CC BY

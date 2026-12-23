@@ -1,0 +1,10 @@
+titre: Plusieurs conteneurs ensemble
+genre: liens
+
+ressource: Wikilivres, Docker compose | https://fr.wikibooks.org/wiki/Docker/Docker_compose | français | cours | CC BY-SA
+ressource: Documentation de Docker, Docker Compose | https://docs.docker.com/compose/ | anglais | cours | Apache 2.0
+ressource: Documentation de Docker, Docker Compose Quickstart | https://docs.docker.com/compose/gettingstarted/ | anglais | cours | Apache 2.0
+ressource: Documentation de Docker, Run a multi-container app with Compose | https://docs.docker.com/get-started/docker-concepts/the-basics/what-is-docker-compose/ | anglais | cours | Apache 2.0
+ressource: tldr, docker compose | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/docker-compose.md | français | exemples | CC BY
+ressource: Learn X in Y minutes, YAML | https://learnxinyminutes.com/fr/yaml/ | français | exemples | CC BY-SA
+ressource: Wikipédia, YAML | https://fr.wikipedia.org/wiki/YAML | français | article | CC BY-SA

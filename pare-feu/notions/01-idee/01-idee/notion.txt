@@ -1,0 +1,10 @@
+titre: Décider ce qui entre
+genre: liens
+
+ressource: Cahier de l'administrateur Debian, Pare-feu ou filtre de paquets | https://debian-handbook.info/browse/fr-FR/stable/sect.firewall-packet-filtering.html | français | cours | CC BY-SA
+ressource: Linux Goffinet, Partie 14. Routage et Pare-feu | https://linux.goffinet.org/administration/routage-et-pare-feu/introduction/ | français | cours | CC BY-SA
+ressource: Cahier de l'administrateur Debian, Autres considérations sur la sécurité | https://debian-handbook.info/browse/fr-FR/stable/sect.other-security-considerations.html | français | cours | CC BY-SA
+ressource: Wikipédia, Pare-feu (informatique) | https://fr.wikipedia.org/wiki/Pare-feu_(informatique) | français | article | CC BY-SA
+ressource: Wikipédia, Pare-feu à états | https://fr.wikipedia.org/wiki/Pare-feu_%C3%A0_%C3%A9tats | français | article | CC BY-SA
+ressource: Wikipedia, Firewall (computing) | https://en.wikipedia.org/wiki/Firewall_(computing) | anglais | article | CC BY-SA
+ressource: Wikipedia, Stateful firewall | https://en.wikipedia.org/wiki/Stateful_firewall | anglais | article | CC BY-SA

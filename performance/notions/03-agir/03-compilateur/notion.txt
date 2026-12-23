@@ -1,0 +1,11 @@
+titre: Laisser faire le compilateur
+genre: liens
+
+ressource: Wiki de Gentoo, GCC optimization | https://wiki.gentoo.org/wiki/GCC_optimization | anglais | cours | CC BY-SA
+ressource: Tutoriel de LLVM, Kaleidoscope: Adding JIT and Optimizer Support | https://llvm.org/docs/tutorial/MyFirstLanguageFrontend/LangImpl04.html | anglais | cours | Apache 2.0
+ressource: Wikipédia, Optimisation de code | https://fr.wikipedia.org/wiki/Optimisation_de_code | français | article | CC BY-SA
+ressource: Wikipedia, Optimizing compiler | https://en.wikipedia.org/wiki/Optimizing_compiler | anglais | article | CC BY-SA
+ressource: Wikipedia, Inline expansion | https://en.wikipedia.org/wiki/Inline_expansion | anglais | article | CC BY-SA
+ressource: Wikipedia, Loop unrolling | https://en.wikipedia.org/wiki/Loop_unrolling | anglais | article | CC BY-SA
+ressource: Wikipedia, Profile-guided optimization | https://en.wikipedia.org/wiki/Profile-guided_optimization | anglais | article | CC BY-SA
+ressource: ArchWiki, Optimization | https://wiki.archlinux.org/title/Makepkg#Optimization | anglais | référence | GNU FDL

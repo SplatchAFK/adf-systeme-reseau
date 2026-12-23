@@ -1,0 +1,11 @@
+titre: Un conteneur, c'est quoi
+genre: liens
+
+ressource: Wikilivres, Introduction | https://fr.wikibooks.org/wiki/Docker/Introduction | français | cours | CC BY-SA
+ressource: Documentation de Docker, What is a container? | https://docs.docker.com/get-started/docker-concepts/the-basics/what-is-a-container/ | anglais | cours | Apache 2.0
+ressource: Documentation de Kubernetes, Overview | https://kubernetes.io/docs/concepts/overview/what-is-kubernetes/ | anglais | cours | CC BY
+ressource: Wikipédia, Conteneur (informatique) | https://fr.wikipedia.org/wiki/Conteneur_(informatique) | français | article | CC BY-SA
+ressource: Wikipédia, Docker (logiciel) | https://fr.wikipedia.org/wiki/Docker_(logiciel) | français | article | CC BY-SA
+ressource: Wikipedia, Containerization (computing) | https://en.wikipedia.org/wiki/Containerization_(computing) | anglais | article | CC BY-SA
+ressource: Wikipedia, Docker (software) | https://en.wikipedia.org/wiki/Docker_(software) | anglais | article | CC BY-SA
+ressource: Wikipedia, OS-level virtualization | https://en.wikipedia.org/wiki/OS-level_virtualization | anglais | article | CC BY-SA

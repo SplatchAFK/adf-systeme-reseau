@@ -1,0 +1,9 @@
+id: conteneurs
+genre: cursus
+nom: Les conteneurs
+description: Emballer un programme avec tout ce qu'il lui faut.
+version: 0.1.0
+base: 0.1.0
+groupe: idee | L'idée
+groupe: faire | Construire
+groupe: dessous | Sous le capot

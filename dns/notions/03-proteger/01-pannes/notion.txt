@@ -1,0 +1,9 @@
+titre: Quand rien ne répond
+genre: liens
+
+ressource: Documentation de GitHub, Résolution des problèmes liés aux domaines personnalisés et aux pages GitHub | https://docs.github.com/fr/pages/configuring-a-custom-domain-for-your-github-pages-site/troubleshooting-custom-domains-and-github-pages | français | cours | CC BY
+ressource: tldr, resolvectl | https://github.com/tldr-pages/tldr/blob/main/pages.fr/linux/resolvectl.md | français | exemples | CC BY
+ressource: tldr, dig | https://github.com/tldr-pages/tldr/blob/main/pages/common/dig.md | anglais | exemples | CC BY
+ressource: tldr, ipconfig | https://github.com/tldr-pages/tldr/blob/main/pages/windows/ipconfig.md | anglais | exemples | CC BY
+ressource: Wikipedia, Domain Name System | https://en.wikipedia.org/wiki/Domain_Name_System | anglais | article | CC BY-SA
+ressource: Wikipedia, Name server | https://en.wikipedia.org/wiki/Name_server | anglais | article | CC BY-SA

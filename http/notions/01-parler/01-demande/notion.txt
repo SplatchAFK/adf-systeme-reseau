@@ -1,0 +1,10 @@
+titre: Lire une requête
+genre: liens
+
+ressource: MDN, Un aperçu de HTTP | https://developer.mozilla.org/fr/docs/Web/HTTP/Guides/Overview | français | cours | CC BY-SA
+ressource: MDN, Messages HTTP | https://developer.mozilla.org/fr/docs/Web/HTTP/Guides/Messages | français | cours | CC BY-SA
+ressource: Everything curl, Curl protocols | https://everything.curl.dev/protocols/curl.html | anglais | cours | CC BY
+ressource: tldr, curl | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/curl.md | français | exemples | CC BY
+ressource: Rosetta Code, HTTP | https://rosettacode.org/wiki/HTTP | anglais | exemples | GNU FDL
+ressource: Wikipédia, Hypertext Transfer Protocol | https://fr.wikipedia.org/wiki/Hypertext_Transfer_Protocol | français | article | CC BY-SA
+ressource: Wikipedia, HTTP | https://en.wikipedia.org/wiki/HTTP | anglais | article | CC BY-SA

@@ -1,0 +1,11 @@
+titre: Sans y penser
+genre: liens
+
+ressource: Linux Goffinet, Tâches planifiées at cron | https://linux.goffinet.org/administration/gestion-securisee/taches-planifiees-at-cron-systemd/ | français | cours | CC BY-SA
+ressource: Cahier de l'administrateur Debian, Planification de tâches : cron et atd | https://debian-handbook.info/browse/fr-FR/stable/sect.task-scheduling-cron-atd.html | français | cours | CC BY-SA
+ressource: tldr, rsync | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/rsync.md | français | exemples | CC BY
+ressource: tldr, crontab | https://github.com/tldr-pages/tldr/blob/main/pages/common/crontab.md | anglais | exemples | CC BY
+ressource: Wikipédia, Cron | https://fr.wikipedia.org/wiki/Cron | français | article | CC BY-SA
+ressource: Wikipedia, Continuous data protection | https://en.wikipedia.org/wiki/Continuous_data_protection | anglais | article | CC BY-SA
+ressource: Wikipedia, Cron | https://en.wikipedia.org/wiki/Cron | anglais | article | CC BY-SA
+ressource: ArchWiki, Systemd/Timers | https://wiki.archlinux.org/title/Systemd/Timers | anglais | référence | GNU FDL

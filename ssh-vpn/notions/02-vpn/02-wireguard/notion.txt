@@ -1,0 +1,9 @@
+titre: Monter le sien
+genre: liens
+
+ressource: Cahier de l'administrateur Debian, Réseau privé virtuel | https://debian-handbook.info/browse/fr-FR/stable/sect.virtual-private-network.html | français | cours | CC BY-SA
+ressource: Wikipédia, WireGuard | https://fr.wikipedia.org/wiki/WireGuard | français | article | CC BY-SA
+ressource: Wikipédia, OpenVPN | https://fr.wikipedia.org/wiki/OpenVPN | français | article | CC BY-SA
+ressource: Wikipedia, WireGuard | https://en.wikipedia.org/wiki/WireGuard | anglais | article | CC BY-SA
+ressource: ArchWiki, WireGuard | https://wiki.archlinux.org/title/WireGuard | anglais | référence | GNU FDL
+ressource: ArchWiki, OpenVPN | https://wiki.archlinux.org/title/OpenVPN | anglais | référence | GNU FDL

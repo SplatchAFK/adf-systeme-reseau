@@ -1,0 +1,10 @@
+titre: Lire une table de routage
+genre: liens
+
+ressource: Wikilivres, Le matériel de couche réseau : les routeurs | https://fr.wikibooks.org/wiki/Les_r%C3%A9seaux_informatiques/Le_mat%C3%A9riel_de_couche_r%C3%A9seau_:_les_routeurs | français | cours | CC BY-SA
+ressource: Computer Networks, A Systems Approach, Internet (IP) | https://book.systemsapproach.org/internetworking/basic-ip.html | anglais | cours | CC BY
+ressource: tldr, ip route | https://github.com/tldr-pages/tldr/blob/main/pages/linux/ip-route.md | anglais | exemples | CC BY
+ressource: Wikipédia, Table de routage | https://fr.wikipedia.org/wiki/Table_de_routage | français | article | CC BY-SA
+ressource: Wikipédia, Routeur | https://fr.wikipedia.org/wiki/Routeur | français | article | CC BY-SA
+ressource: Wikipedia, Routing table | https://en.wikipedia.org/wiki/Routing_table | anglais | article | CC BY-SA
+ressource: Wikipedia, Longest prefix match | https://en.wikipedia.org/wiki/Longest_prefix_match | anglais | article | CC BY-SA

@@ -1,0 +1,9 @@
+titre: Trois copies, deux supports, une ailleurs
+genre: liens
+
+ressource: Cahier de l'administrateur Debian, Sauvegarde | https://debian-handbook.info/browse/fr-FR/stable/sect.backup.html | français | cours | CC BY-SA
+ressource: Wikipédia, Stockage d'information | https://fr.wikipedia.org/wiki/Stockage_d'information | français | article | CC BY-SA
+ressource: Wikipédia, Sauvegarde (informatique) | https://fr.wikipedia.org/wiki/Sauvegarde_(informatique) | français | article | CC BY-SA
+ressource: Wikipedia, Backup rotation scheme | https://en.wikipedia.org/wiki/Backup_rotation_scheme | anglais | article | CC BY-SA
+ressource: Wikipedia, Off-site data protection | https://en.wikipedia.org/wiki/Off-site_data_protection | anglais | article | CC BY-SA
+ressource: Wikipedia, Glossary of backup terms | https://en.wikipedia.org/wiki/Glossary_of_backup_terms | anglais | article | CC BY-SA

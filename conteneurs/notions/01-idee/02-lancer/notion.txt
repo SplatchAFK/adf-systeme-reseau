@@ -1,0 +1,10 @@
+titre: En lancer un
+genre: liens
+
+ressource: Wikilivres, Gestion des conteneurs | https://fr.wikibooks.org/wiki/Docker/Gestion_des_conteneurs | français | cours | CC BY-SA
+ressource: Documentation de Docker, Get Docker | https://docs.docker.com/get-started/introduction/get-docker-desktop/ | anglais | cours | Apache 2.0
+ressource: School of SRE, Containerization With Docker | https://linkedin.github.io/school-of-sre/level102/containerization_and_orchestration/containerization_with_docker/ | anglais | cours | CC BY
+ressource: tldr, docker | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/docker.md | français | exemples | CC BY
+ressource: tldr, docker run | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/docker-run.md | français | exemples | CC BY
+ressource: Wikipedia, Docker (software) | https://en.wikipedia.org/wiki/Docker_(software) | anglais | article | CC BY-SA
+ressource: ArchWiki, Docker | https://wiki.archlinux.org/title/Docker | anglais | référence | GNU FDL

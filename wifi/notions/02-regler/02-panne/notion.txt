@@ -1,0 +1,11 @@
+titre: Un Wi-Fi lent ou coupé
+genre: liens
+
+ressource: Aide de GNOME, Dépannage du réseau sans fil | https://help.gnome.org/gnome-help/net-wireless-troubleshooting.html.fr | français | cours | CC BY-SA
+ressource: Aide de GNOME, Interruptions intempestives du réseau sans fil | https://help.gnome.org/gnome-help/net-wireless-disconnecting.html.fr | français | cours | CC BY-SA
+ressource: Aide de GNOME, Ralentissement de la navigation internet | https://help.gnome.org/gnome-help/net-slow.html.fr | français | cours | CC BY-SA
+ressource: tldr, iwctl | https://github.com/tldr-pages/tldr/blob/main/pages.fr/linux/iwctl.md | français | exemples | CC BY
+ressource: tldr, iwconfig | https://github.com/tldr-pages/tldr/blob/main/pages/linux/iwconfig.md | anglais | exemples | CC BY
+ressource: tldr, speedtest cli | https://github.com/tldr-pages/tldr/blob/main/pages/common/speedtest-cli.md | anglais | exemples | CC BY
+ressource: Wikipedia, Hidden node problem | https://en.wikipedia.org/wiki/Hidden_node_problem | anglais | article | CC BY-SA
+ressource: ArchWiki, Network configuration/Wireless | https://wiki.archlinux.org/title/Network_configuration/Wireless | anglais | référence | GNU FDL

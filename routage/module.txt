@@ -1,0 +1,9 @@
+id: routage
+genre: cursus
+nom: Commuter et router
+description: Comment un paquet choisit son chemin.
+version: 0.1.0
+base: 0.1.0
+groupe: commuter | Commuter
+groupe: router | Router
+groupe: panne | Quand ça coince

@@ -1,0 +1,11 @@
+titre: Son propre serveur
+genre: liens
+
+ressource: Cahier de l'administrateur Debian, Serveur de noms (DNS) | https://debian-handbook.info/browse/fr-FR/stable/sect.domain-name-servers.html | français | cours | CC BY-SA
+ressource: Wikipédia, BIND | https://fr.wikipedia.org/wiki/BIND | français | article | CC BY-SA
+ressource: Wikipédia, Hosts | https://fr.wikipedia.org/wiki/Hosts | français | article | CC BY-SA
+ressource: Wikipedia, Comparison of DNS server software | https://en.wikipedia.org/wiki/Comparison_of_DNS_server_software | anglais | article | CC BY-SA
+ressource: Wikipedia, Hosts (file) | https://en.wikipedia.org/wiki/Hosts_(file) | anglais | article | CC BY-SA
+ressource: ArchWiki, Unbound | https://wiki.archlinux.org/title/Unbound | anglais | référence | GNU FDL
+ressource: ArchWiki, BIND | https://wiki.archlinux.org/title/BIND | anglais | référence | GNU FDL
+ressource: ArchWiki, Dnsmasq | https://wiki.archlinux.org/title/Dnsmasq | anglais | référence | GNU FDL

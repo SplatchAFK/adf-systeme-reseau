@@ -1,0 +1,10 @@
+titre: TCP, l'accusé de réception
+genre: liens
+
+ressource: Wikilivres, La couche transport : UDP et TCP | https://fr.wikibooks.org/wiki/Les_r%C3%A9seaux_informatiques/La_couche_transport_:_UDP_et_TCP | français | cours | CC BY-SA
+ressource: Computer Networks, A Systems Approach, Reliable Byte Stream (TCP) | https://book.systemsapproach.org/e2e/tcp.html | anglais | cours | CC BY
+ressource: Rosetta Code, Sockets | https://rosettacode.org/wiki/Sockets | anglais | exemples | GNU FDL
+ressource: Wikipédia, Transmission Control Protocol | https://fr.wikipedia.org/wiki/Transmission_Control_Protocol | français | article | CC BY-SA
+ressource: Wikipedia, Transmission Control Protocol | https://en.wikipedia.org/wiki/Transmission_Control_Protocol | anglais | article | CC BY-SA
+ressource: Wikipedia, Handshake (computing) | https://en.wikipedia.org/wiki/Handshake_(computing) | anglais | article | CC BY-SA
+ressource: Wikipedia, Sliding window protocol | https://en.wikipedia.org/wiki/Sliding_window_protocol | anglais | article | CC BY-SA

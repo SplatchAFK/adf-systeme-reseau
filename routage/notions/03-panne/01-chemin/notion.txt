@@ -1,0 +1,11 @@
+titre: Suivre le chemin
+genre: liens
+
+ressource: Cahier de l'administrateur Debian, Outils de diagnostic réseau | https://debian-handbook.info/browse/fr-FR/stable/sect.network-diagnosis-tools.html | français | cours | CC BY-SA
+ressource: tldr, traceroute | https://github.com/tldr-pages/tldr/blob/main/pages/common/traceroute.md | anglais | exemples | CC BY
+ressource: tldr, tracert | https://github.com/tldr-pages/tldr/blob/main/pages/windows/tracert.md | anglais | exemples | CC BY
+ressource: tldr, mtr | https://github.com/tldr-pages/tldr/blob/main/pages/common/mtr.md | anglais | exemples | CC BY
+ressource: Wikipédia, Traceroute | https://fr.wikipedia.org/wiki/Traceroute | français | article | CC BY-SA
+ressource: Wikipedia, Traceroute | https://en.wikipedia.org/wiki/Traceroute | anglais | article | CC BY-SA
+ressource: Wikipedia, Looking Glass server | https://en.wikipedia.org/wiki/Looking_Glass_server | anglais | article | CC BY-SA
+ressource: Wikipedia, Routing loop | https://en.wikipedia.org/wiki/Routing_loop | anglais | article | CC BY-SA

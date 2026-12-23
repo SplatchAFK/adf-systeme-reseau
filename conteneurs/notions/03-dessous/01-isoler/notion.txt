@@ -1,0 +1,12 @@
+titre: Comment Linux isole
+genre: liens
+
+ressource: Documentation de Docker, Docker Engine security | https://docs.docker.com/engine/security/ | anglais | cours | Apache 2.0
+ressource: tldr, unshare | https://github.com/tldr-pages/tldr/blob/main/pages/linux/unshare.md | anglais | exemples | CC BY
+ressource: Wikipédia, Cgroups | https://fr.wikipedia.org/wiki/Cgroups | français | article | CC BY-SA
+ressource: Wikipédia, Chroot | https://fr.wikipedia.org/wiki/Chroot | français | article | CC BY-SA
+ressource: Wikipédia, LXC | https://fr.wikipedia.org/wiki/LXC | français | article | CC BY-SA
+ressource: Wikipedia, Linux namespaces | https://en.wikipedia.org/wiki/Linux_namespaces | anglais | article | CC BY-SA
+ressource: Wikipedia, Cgroups | https://en.wikipedia.org/wiki/Cgroups | anglais | article | CC BY-SA
+ressource: ArchWiki, Cgroups | https://wiki.archlinux.org/title/Cgroups | anglais | référence | GNU FDL
+ressource: ArchWiki, Linux Containers | https://wiki.archlinux.org/title/Linux_Containers | anglais | référence | GNU FDL

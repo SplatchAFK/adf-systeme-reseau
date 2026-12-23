@@ -1,0 +1,11 @@
+titre: Freiner les essais répétés
+genre: liens
+
+ressource: Linux Goffinet, Partie 14. Routage et Pare-feu | https://linux.goffinet.org/administration/routage-et-pare-feu/introduction/ | français | cours | CC BY-SA
+ressource: tldr, fail2ban client | https://github.com/tldr-pages/tldr/blob/main/pages/linux/fail2ban-client.md | anglais | exemples | CC BY
+ressource: Wikipédia, Fail2ban | https://fr.wikipedia.org/wiki/Fail2ban | français | article | CC BY-SA
+ressource: Wikipédia, Attaque par force brute | https://fr.wikipedia.org/wiki/Attaque_par_force_brute | français | article | CC BY-SA
+ressource: Wikipedia, Fail2ban | https://en.wikipedia.org/wiki/Fail2ban | anglais | article | CC BY-SA
+ressource: Wikipedia, Rate limiting | https://en.wikipedia.org/wiki/Rate_limiting | anglais | article | CC BY-SA
+ressource: ArchWiki, Fail2ban | https://wiki.archlinux.org/title/Fail2ban | anglais | référence | GNU FDL
+ressource: OWASP Cheat Sheets, Denial of Service Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Denial_of_Service_Cheat_Sheet.html | anglais | référence | CC BY-SA

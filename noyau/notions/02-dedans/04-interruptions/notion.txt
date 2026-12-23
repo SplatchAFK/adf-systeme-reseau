@@ -1,0 +1,11 @@
+titre: Une touche du clavier, jusqu'à l'écran
+genre: liens
+
+ressource: Wikilivres, L'adressage des périphériques | https://fr.wikibooks.org/wiki/Fonctionnement_d'un_ordinateur/L'adressage_des_p%C3%A9riph%C3%A9riques | français | cours | CC BY-SA
+ressource: Wikipédia, Interruption (informatique) | https://fr.wikipedia.org/wiki/Interruption_(informatique) | français | article | CC BY-SA
+ressource: Wikipédia, Accès direct à la mémoire | https://fr.wikipedia.org/wiki/Acc%C3%A8s_direct_%C3%A0_la_m%C3%A9moire | français | article | CC BY-SA
+ressource: Wikipedia, Interrupt | https://en.wikipedia.org/wiki/Interrupt | anglais | article | CC BY-SA
+ressource: Wikipedia, Interrupt handler | https://en.wikipedia.org/wiki/Interrupt_handler | anglais | article | CC BY-SA
+ressource: Wikipedia, Computer keyboard | https://en.wikipedia.org/wiki/Computer_keyboard | anglais | article | CC BY-SA
+ressource: Noyau Linux, Linux generic IRQ handling | https://docs.kernel.org/core-api/genericirq.html | anglais | référence | GPL
+ressource: Noyau Linux, Introduction | https://docs.kernel.org/input/input.html | anglais | référence | GPL

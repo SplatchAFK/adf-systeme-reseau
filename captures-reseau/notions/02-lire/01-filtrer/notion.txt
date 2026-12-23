@@ -1,0 +1,11 @@
+titre: Filtrer
+genre: liens
+
+ressource: Linux Goffinet, Outils Linux réseau | https://linux.goffinet.org/administration/configuration-du-reseau/outils-linux-reseau/ | français | cours | CC BY-SA
+ressource: Wikipédia, Berkeley Packet Filter | https://fr.wikipedia.org/wiki/Berkeley_Packet_Filter | français | article | CC BY-SA
+ressource: Wikipedia, Berkeley Packet Filter | https://en.wikipedia.org/wiki/Berkeley_Packet_Filter | anglais | article | CC BY-SA
+ressource: Guide de Wireshark, Filtering Packets While Viewing | https://www.wireshark.org/docs/wsug_html_chunked/ChWorkDisplayFilterSection.html | anglais | référence | GPL
+ressource: Guide de Wireshark, Building Display Filter Expressions | https://www.wireshark.org/docs/wsug_html_chunked/ChWorkBuildDisplayFilterSection.html | anglais | référence | GPL
+ressource: Guide de Wireshark, Filtering while capturing | https://www.wireshark.org/docs/wsug_html_chunked/ChCapCaptureFilterSection.html | anglais | référence | GPL
+ressource: Guide de Wireshark, Defining And Saving Filters | https://www.wireshark.org/docs/wsug_html_chunked/ChWorkDefineFilterSection.html | anglais | référence | GPL
+ressource: Guide de Wireshark, Finding Packets | https://www.wireshark.org/docs/wsug_html_chunked/ChWorkFindPacketSection.html | anglais | référence | GPL

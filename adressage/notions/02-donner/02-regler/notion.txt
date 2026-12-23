@@ -1,0 +1,10 @@
+titre: Régler sa carte réseau
+genre: liens
+
+ressource: Linux Goffinet, Gestion du réseau Linux avec la librairie Iproute2 | https://linux.goffinet.org/administration/configuration-du-reseau/gestion-du-reseau-linux-avec-iproute2/ | français | cours | CC BY-SA
+ressource: Cahier de l'administrateur Debian, Configuration du réseau | https://debian-handbook.info/browse/fr-FR/stable/sect.network-config.html | français | cours | CC BY-SA
+ressource: tldr, ip address | https://github.com/tldr-pages/tldr/blob/main/pages.fr/linux/ip-address.md | français | exemples | CC BY
+ressource: tldr, nmcli | https://github.com/tldr-pages/tldr/blob/main/pages/linux/nmcli.md | anglais | exemples | CC BY
+ressource: tldr, ipconfig | https://github.com/tldr-pages/tldr/blob/main/pages/windows/ipconfig.md | anglais | exemples | CC BY
+ressource: ArchWiki, Network configuration | https://wiki.archlinux.org/title/Network_configuration | anglais | référence | GNU FDL
+ressource: ArchWiki, NetworkManager | https://wiki.archlinux.org/title/NetworkManager | anglais | référence | GNU FDL

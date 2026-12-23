@@ -1,0 +1,10 @@
+titre: Ce que fait un commutateur
+genre: liens
+
+ressource: Wikilivres, Le matériel des couches 1 et 2 (physique et liaison) | https://fr.wikibooks.org/wiki/Les_r%C3%A9seaux_informatiques/Le_mat%C3%A9riel_des_couches_1_et_2_(physique_et_liaison) | français | cours | CC BY-SA
+ressource: Computer Networks, A Systems Approach, Switching Basics | https://book.systemsapproach.org/internetworking/switching.html | anglais | cours | CC BY
+ressource: Computer Networks, A Systems Approach, Switched Ethernet | https://book.systemsapproach.org/internetworking/ethernet.html | anglais | cours | CC BY
+ressource: Wikipédia, Commutateur réseau | https://fr.wikipedia.org/wiki/Commutateur_r%C3%A9seau | français | article | CC BY-SA
+ressource: Wikipédia, Adresse MAC | https://fr.wikipedia.org/wiki/Adresse_MAC | français | article | CC BY-SA
+ressource: Wikipedia, Network switch | https://en.wikipedia.org/wiki/Network_switch | anglais | article | CC BY-SA
+ressource: Wikipedia, Forwarding information base | https://en.wikipedia.org/wiki/Forwarding_information_base | anglais | article | CC BY-SA

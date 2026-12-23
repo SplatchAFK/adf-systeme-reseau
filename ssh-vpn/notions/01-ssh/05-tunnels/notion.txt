@@ -1,0 +1,11 @@
+titre: Faire passer autre chose
+genre: liens
+
+ressource: Cahier de l'administrateur Debian, Connexion à distance | https://debian-handbook.info/browse/fr-FR/stable/sect.remote-login.html | français | cours | CC BY-SA
+ressource: tldr, sshuttle | https://github.com/tldr-pages/tldr/blob/main/pages/common/sshuttle.md | anglais | exemples | CC BY
+ressource: Wikipédia, Tunnel (réseau informatique) | https://fr.wikipedia.org/wiki/Tunnel_(r%C3%A9seau_informatique) | français | article | CC BY-SA
+ressource: Wikipedia, Tunneling protocol | https://en.wikipedia.org/wiki/Tunneling_protocol | anglais | article | CC BY-SA
+ressource: Wikipedia, Port forwarding | https://en.wikipedia.org/wiki/Port_forwarding | anglais | article | CC BY-SA
+ressource: Wikipedia, SOCKS | https://en.wikipedia.org/wiki/SOCKS | anglais | article | CC BY-SA
+ressource: ArchWiki, Forwarding other ports | https://wiki.archlinux.org/title/OpenSSH#Forwarding_other_ports | anglais | référence | GNU FDL
+ressource: Manuel d'OpenBSD, Ssh(1) | https://man.openbsd.org/ssh.1 | anglais | référence | BSD

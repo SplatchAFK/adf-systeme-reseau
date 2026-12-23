@@ -1,0 +1,10 @@
+id: windows
+genre: cursus
+nom: Windows en profondeur
+description: Le registre, les services et PowerShell, enfin expliqués.
+version: 0.1.0
+base: 0.1.0
+groupe: comprendre | Comprendre
+groupe: reparer | Réparer
+groupe: automatiser | PowerShell
+groupe: entretenir | L'entretenir

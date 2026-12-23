@@ -1,0 +1,9 @@
+titre: Linux dans Windows
+genre: liens
+
+ressource: Documentation de VS Code, Developing in WSL | https://code.visualstudio.com/docs/remote/wsl | anglais | cours | CC BY
+ressource: Documentation de Docker, Docker Desktop WSL 2 backend on Windows | https://docs.docker.com/desktop/features/wsl/ | anglais | cours | Apache 2.0
+ressource: tldr, wsl | https://github.com/tldr-pages/tldr/blob/main/pages/windows/wsl.md | anglais | exemples | CC BY
+ressource: Wikipédia, Windows Subsystem for Linux | https://fr.wikipedia.org/wiki/Windows_Subsystem_for_Linux | français | article | CC BY-SA
+ressource: Wikipedia, Windows Subsystem for Linux | https://en.wikipedia.org/wiki/Windows_Subsystem_for_Linux | anglais | article | CC BY-SA
+ressource: ArchWiki, Install Arch Linux on WSL | https://wiki.archlinux.org/title/Install_Arch_Linux_on_WSL | anglais | référence | GNU FDL

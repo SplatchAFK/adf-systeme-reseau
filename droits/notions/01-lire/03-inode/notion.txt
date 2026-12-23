@@ -1,0 +1,10 @@
+titre: Un fichier vu par le système
+genre: liens
+
+ressource: Linux Goffinet, Opérations sur les fichiers | https://linux.goffinet.org/administration/arborescence-de-fichiers/operations-sur-les-fichiers/ | français | cours | CC BY-SA
+ressource: Cahier de l'administrateur Debian, Organisation de l'arborescence des fichiers | https://debian-handbook.info/browse/fr-FR/stable/sect.filesystem-hierarchy.html | français | cours | CC BY-SA
+ressource: tldr, ls | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/ls.md | français | exemples | CC BY
+ressource: tldr, stat | https://github.com/tldr-pages/tldr/blob/main/pages/common/stat.md | anglais | exemples | CC BY
+ressource: Wikipédia, Nœud d'index | https://fr.wikipedia.org/wiki/N%C5%93ud_d'index | français | article | CC BY-SA
+ressource: Wikipédia, Lien symbolique | https://fr.wikipedia.org/wiki/Lien_symbolique | français | article | CC BY-SA
+ressource: Wikipedia, Inode | https://en.wikipedia.org/wiki/Inode | anglais | article | CC BY-SA

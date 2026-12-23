@@ -1,0 +1,9 @@
+id: noyau
+genre: cursus
+nom: Dans le noyau
+description: Le programme qui commande tous les autres.
+version: 0.1.0
+base: 0.1.0
+groupe: idee | L'idée
+groupe: dedans | Dedans
+groupe: toucher | Y toucher

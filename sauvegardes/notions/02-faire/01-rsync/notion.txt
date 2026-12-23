@@ -1,0 +1,11 @@
+titre: Copier avec rsync
+genre: liens
+
+ressource: Linux Goffinet, Logiciels de sauvegarde (Backup) | https://linux.goffinet.org/administration/gestion-securisee/logiciels-sauvegarde-backup/ | français | cours | CC BY-SA
+ressource: Cahier de l'administrateur Debian, Sauvegarde | https://debian-handbook.info/browse/fr-FR/stable/sect.backup.html | français | cours | CC BY-SA
+ressource: tldr, rsync | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/rsync.md | français | exemples | CC BY
+ressource: tldr, rclone | https://github.com/tldr-pages/tldr/blob/main/pages/common/rclone.md | anglais | exemples | CC BY
+ressource: Wikipédia, Rsync | https://fr.wikipedia.org/wiki/Rsync | français | article | CC BY-SA
+ressource: Wikipedia, Rsync | https://en.wikipedia.org/wiki/Rsync | anglais | article | CC BY-SA
+ressource: ArchWiki, Rsync | https://wiki.archlinux.org/title/Rsync | anglais | référence | GNU FDL
+ressource: ArchWiki, As a backup utility | https://wiki.archlinux.org/title/Rsync#As_a_backup_utility | anglais | référence | GNU FDL

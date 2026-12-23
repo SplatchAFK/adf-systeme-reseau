@@ -1,0 +1,9 @@
+id: wifi
+genre: cursus
+nom: Le Wi-Fi
+description: Des ondes, des canaux et beaucoup de voisins.
+version: 0.1.0
+base: 0.1.0
+groupe: ondes | Les ondes
+groupe: regler | Bien le régler
+groupe: securite | Le protéger

@@ -1,0 +1,10 @@
+titre: Brancher un domaine
+genre: liens
+
+ressource: Documentation de GitHub, Gestion d’un domaine personnalisé pour votre site GitHub Pages | https://docs.github.com/fr/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site | français | cours | CC BY
+ressource: Cahier de l'administrateur Debian, Serveur de noms (DNS) | https://debian-handbook.info/browse/fr-FR/stable/sect.domain-name-servers.html | français | cours | CC BY-SA
+ressource: Wikipédia, Registraire de nom de domaine | https://fr.wikipedia.org/wiki/Registraire_de_nom_de_domaine | français | article | CC BY-SA
+ressource: Wikipedia, Domain name registrar | https://en.wikipedia.org/wiki/Domain_name_registrar | anglais | article | CC BY-SA
+ressource: Wikipedia, Zone file | https://en.wikipedia.org/wiki/Zone_file | anglais | article | CC BY-SA
+ressource: Wikipedia, Time to live | https://en.wikipedia.org/wiki/Time_to_live | anglais | article | CC BY-SA
+ressource: Wikipedia, Domain name | https://en.wikipedia.org/wiki/Domain_name | anglais | article | CC BY-SA

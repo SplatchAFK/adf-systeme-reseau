@@ -1,0 +1,9 @@
+id: dns
+genre: cursus
+nom: Le DNS
+description: L'annuaire d'internet, et ses pannes.
+version: 0.1.0
+base: 0.1.0
+groupe: suivre | Suivre un nom
+groupe: regler | Régler
+groupe: proteger | Pannes et protection

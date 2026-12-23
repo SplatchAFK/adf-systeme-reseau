@@ -1,0 +1,10 @@
+titre: Le Wi-Fi des autres
+genre: liens
+
+ressource: Autodéfense contre la surveillance, EFF, Choisir le VPN qui vous convient le plus | https://ssd.eff.org/fr/module/choisir-le-rpv-qui-vous-convient | français | cours | CC BY
+ressource: Privacy Guides, Introduction aux VPNs | https://www.privacyguides.org/fr/basics/vpn-overview/ | français | cours | CC BY-SA
+ressource: Aide de GNOME, Connexion à un VPN | https://help.gnome.org/gnome-help/net-vpn-connect.html.fr | français | cours | CC BY-SA
+ressource: Wikipédia, Borne Wi-Fi | https://fr.wikipedia.org/wiki/Borne_Wi-Fi | français | article | CC BY-SA
+ressource: Wikipédia, Portail captif | https://fr.wikipedia.org/wiki/Portail_captif | français | article | CC BY-SA
+ressource: Wikipedia, Captive portal | https://en.wikipedia.org/wiki/Captive_portal | anglais | article | CC BY-SA
+ressource: Wikipedia, Wi-Fi hotspot | https://en.wikipedia.org/wiki/Wi-Fi_hotspot | anglais | article | CC BY-SA

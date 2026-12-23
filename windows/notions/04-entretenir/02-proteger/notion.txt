@@ -1,0 +1,10 @@
+titre: Le protéger
+genre: liens
+
+ressource: Privacy Guides, Aperçu de Windows | https://www.privacyguides.org/fr/os/windows/ | français | cours | CC BY-SA
+ressource: Documentation de PowerShell, Exécution de commandes à distance | https://learn.microsoft.com/fr-fr/powershell/scripting/learn/remoting/running-remote-commands | français | cours | CC BY
+ressource: Wikipédia, BitLocker Drive Encryption | https://fr.wikipedia.org/wiki/BitLocker_Drive_Encryption | français | article | CC BY-SA
+ressource: Wikipédia, User Account Control | https://fr.wikipedia.org/wiki/User_Account_Control | français | article | CC BY-SA
+ressource: Wikipédia, Pare-feu (informatique) | https://fr.wikipedia.org/wiki/Pare-feu_(informatique) | français | article | CC BY-SA
+ressource: Wikipedia, Microsoft Defender Antivirus | https://en.wikipedia.org/wiki/Microsoft_Defender_Antivirus | anglais | article | CC BY-SA
+ressource: Wikipedia, BitLocker | https://en.wikipedia.org/wiki/BitLocker | anglais | article | CC BY-SA

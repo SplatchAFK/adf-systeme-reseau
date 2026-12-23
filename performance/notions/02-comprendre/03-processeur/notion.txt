@@ -1,0 +1,10 @@
+titre: Ce que le processeur devine
+genre: liens
+
+ressource: Wikilivres, La prédiction de branchement | https://fr.wikibooks.org/wiki/Fonctionnement_d'un_ordinateur/La_pr%C3%A9diction_de_branchement | français | cours | CC BY-SA
+ressource: Wikilivres, L'exécution dans le désordre | https://fr.wikibooks.org/wiki/Fonctionnement_d'un_ordinateur/L'ex%C3%A9cution_dans_le_d%C3%A9sordre | français | cours | CC BY-SA
+ressource: Wikipédia, Prédiction de branchement | https://fr.wikipedia.org/wiki/Pr%C3%A9diction_de_branchement | français | article | CC BY-SA
+ressource: Wikipédia, Pipeline (architecture des processeurs) | https://fr.wikipedia.org/wiki/Pipeline_(architecture_des_processeurs) | français | article | CC BY-SA
+ressource: Wikipedia, Branch predictor | https://en.wikipedia.org/wiki/Branch_predictor | anglais | article | CC BY-SA
+ressource: Wikipedia, Instruction pipelining | https://en.wikipedia.org/wiki/Instruction_pipelining | anglais | article | CC BY-SA
+ressource: Wikipedia, Single instruction, multiple data | https://en.wikipedia.org/wiki/Single_instruction,_multiple_data | anglais | article | CC BY-SA

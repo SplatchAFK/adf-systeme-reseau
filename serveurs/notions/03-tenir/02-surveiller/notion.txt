@@ -1,0 +1,10 @@
+titre: Voir venir les ennuis
+genre: liens
+
+ressource: Cahier de l'administrateur Debian, Supervision : prévention, détection, dissuasion | https://debian-handbook.info/browse/fr-FR/stable/sect.supervision.html | français | cours | CC BY-SA
+ressource: Cahier de l'administrateur Debian, Supervision | https://debian-handbook.info/browse/fr-FR/stable/sect.monitoring.html | français | cours | CC BY-SA
+ressource: Wikipédia, Nagios | https://fr.wikipedia.org/wiki/Nagios | français | article | CC BY-SA
+ressource: Wikipédia, Prometheus (logiciel) | https://fr.wikipedia.org/wiki/Prometheus_(logiciel) | français | article | CC BY-SA
+ressource: Wikipédia, Grafana | https://fr.wikipedia.org/wiki/Grafana | français | article | CC BY-SA
+ressource: Wikipedia, System monitor | https://en.wikipedia.org/wiki/System_monitor | anglais | article | CC BY-SA
+ressource: Wikipedia, Munin (software) | https://en.wikipedia.org/wiki/Munin_(software) | anglais | article | CC BY-SA

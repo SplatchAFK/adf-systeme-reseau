@@ -1,0 +1,10 @@
+titre: Le registre
+genre: liens
+
+ressource: Documentation de PowerShell, Utilisation de clés de Registre | https://learn.microsoft.com/fr-fr/powershell/scripting/samples/working-with-registry-keys | français | cours | CC BY
+ressource: Documentation de PowerShell, Utilisation d’entrées de Registre | https://learn.microsoft.com/fr-fr/powershell/scripting/samples/working-with-registry-entries | français | cours | CC BY
+ressource: tldr, reg | https://github.com/tldr-pages/tldr/blob/main/pages/windows/reg.md | anglais | exemples | CC BY
+ressource: Wikipédia, Base de registre | https://fr.wikipedia.org/wiki/Base_de_registre | français | article | CC BY-SA
+ressource: Wikipedia, Windows Registry | https://en.wikipedia.org/wiki/Windows_Registry | anglais | article | CC BY-SA
+ressource: Wikipedia, INI file | https://en.wikipedia.org/wiki/INI_file | anglais | article | CC BY-SA
+ressource: Documentation de Windows Server, Reg commands | https://learn.microsoft.com/fr-fr/windows-server/administration/windows-commands/reg | français | référence | CC BY

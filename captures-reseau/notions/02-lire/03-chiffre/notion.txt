@@ -1,0 +1,10 @@
+titre: Quand c'est chiffré
+genre: liens
+
+ressource: Everything curl, SSLKEYLOGFILE | https://everything.curl.dev/usingcurl/tls/sslkeylogfile.html | anglais | cours | CC BY
+ressource: MDN, Transport Layer Security (TLS) | https://developer.mozilla.org/en-US/docs/Web/Security/Transport_Layer_Security | anglais | cours | CC BY-SA
+ressource: Wikipédia, Transport Layer Security | https://fr.wikipedia.org/wiki/Transport_Layer_Security | français | article | CC BY-SA
+ressource: Wikipedia, Transport Layer Security | https://en.wikipedia.org/wiki/Transport_Layer_Security | anglais | article | CC BY-SA
+ressource: Wikipedia, Server Name Indication | https://en.wikipedia.org/wiki/Server_Name_Indication | anglais | article | CC BY-SA
+ressource: Wikipedia, Traffic analysis | https://en.wikipedia.org/wiki/Traffic_analysis | anglais | article | CC BY-SA
+ressource: Guide de Wireshark, Advanced Topics | https://www.wireshark.org/docs/wsug_html_chunked/ChapterAdvanced.html | anglais | référence | GPL

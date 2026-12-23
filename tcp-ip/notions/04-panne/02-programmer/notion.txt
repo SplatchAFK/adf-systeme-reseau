@@ -1,0 +1,9 @@
+titre: Écrire deux programmes qui se parlent
+genre: liens
+
+ressource: Documentation de Python, Guide pratique : programmation avec les sockets | https://docs.python.org/fr/3.11/howto/sockets.html | français | cours | PSF
+ressource: Rosetta Code, Sockets | https://rosettacode.org/wiki/Sockets | anglais | exemples | GNU FDL
+ressource: Rosetta Code, Echo server | https://rosettacode.org/wiki/Echo_server | anglais | exemples | GNU FDL
+ressource: tldr, nc | https://github.com/tldr-pages/tldr/blob/main/pages/common/nc.md | anglais | exemples | CC BY
+ressource: Wikipédia, Berkeley sockets | https://fr.wikipedia.org/wiki/Berkeley_sockets | français | article | CC BY-SA
+ressource: Wikipedia, Network socket | https://en.wikipedia.org/wiki/Network_socket | anglais | article | CC BY-SA

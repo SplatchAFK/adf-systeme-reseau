@@ -1,0 +1,10 @@
+titre: Le masque
+genre: liens
+
+ressource: Wikilivres, Les masques de sous-réseau | https://fr.wikibooks.org/wiki/Les_r%C3%A9seaux_informatiques/Les_masques_de_sous-r%C3%A9seau | français | cours | CC BY-SA
+ressource: Documentation de Python, Introduction au module ipaddress | https://docs.python.org/fr/3.11/howto/ipaddress.html | français | cours | PSF
+ressource: Wikipédia, Sous-réseau | https://fr.wikipedia.org/wiki/Sous-r%C3%A9seau | français | article | CC BY-SA
+ressource: Wikipedia, Subnet | https://en.wikipedia.org/wiki/Subnet | anglais | article | CC BY-SA
+ressource: Wikipedia, Classful network | https://en.wikipedia.org/wiki/Classful_network | anglais | article | CC BY-SA
+ressource: Wikipedia, Classless Inter-Domain Routing | https://en.wikipedia.org/wiki/Classless_Inter-Domain_Routing | anglais | article | CC BY-SA
+ressource: Wikipedia, IP address | https://en.wikipedia.org/wiki/IP_address | anglais | article | CC BY-SA

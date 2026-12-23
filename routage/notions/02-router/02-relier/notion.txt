@@ -1,0 +1,10 @@
+titre: Relier deux réseaux
+genre: liens
+
+ressource: Cahier de l'administrateur Debian, Infrastructure réseau | https://debian-handbook.info/browse/fr-FR/stable/network-infrastructure.html | français | cours | CC BY-SA
+ressource: Wikilivres, Le matériel de couche réseau : les routeurs | https://fr.wikibooks.org/wiki/Les_r%C3%A9seaux_informatiques/Le_mat%C3%A9riel_de_couche_r%C3%A9seau_:_les_routeurs | français | cours | CC BY-SA
+ressource: Wikipédia, Routage | https://fr.wikipedia.org/wiki/Routage | français | article | CC BY-SA
+ressource: Wikipedia, Static routing | https://en.wikipedia.org/wiki/Static_routing | anglais | article | CC BY-SA
+ressource: Wikipedia, Default gateway | https://en.wikipedia.org/wiki/Default_gateway | anglais | article | CC BY-SA
+ressource: ArchWiki, Router | https://wiki.archlinux.org/title/Router | anglais | référence | GNU FDL
+ressource: ArchWiki, Internet sharing | https://wiki.archlinux.org/title/Internet_sharing | anglais | référence | GNU FDL

@@ -1,0 +1,10 @@
+titre: Séparer sans tirer de câble
+genre: liens
+
+ressource: Cahier de l'administrateur Debian, Configuration du réseau | https://debian-handbook.info/browse/fr-FR/stable/sect.network-config.html | français | cours | CC BY-SA
+ressource: Computer Networks, A Systems Approach, Switched Ethernet | https://book.systemsapproach.org/internetworking/ethernet.html | anglais | cours | CC BY
+ressource: Wikipédia, Réseau local virtuel | https://fr.wikipedia.org/wiki/R%C3%A9seau_local_virtuel | français | article | CC BY-SA
+ressource: Wikipédia, IEEE 802.1Q | https://fr.wikipedia.org/wiki/IEEE_802.1Q | français | article | CC BY-SA
+ressource: Wikipedia, VLAN | https://en.wikipedia.org/wiki/VLAN | anglais | article | CC BY-SA
+ressource: Wikipedia, IEEE 802.1Q | https://en.wikipedia.org/wiki/IEEE_802.1Q | anglais | article | CC BY-SA
+ressource: ArchWiki, VLAN | https://wiki.archlinux.org/title/VLAN | anglais | référence | GNU FDL

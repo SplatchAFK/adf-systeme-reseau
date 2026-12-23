@@ -1,0 +1,10 @@
+titre: Faire plusieurs choses à la fois
+genre: liens
+
+ressource: Wikilivres, Architectures multiprocesseurs et multicœurs | https://fr.wikibooks.org/wiki/Fonctionnement_d'un_ordinateur/Architectures_multiprocesseurs_et_multic%C5%93urs | français | cours | CC BY-SA
+ressource: Le langage Rust, Utiliser les tâches pour exécuter simultanément du code | https://jimskapt.github.io/rust-book-fr/ch16-01-threads.html | français | cours | MIT
+ressource: Rosetta Code, Parallel calculations | https://rosettacode.org/wiki/Parallel_calculations | anglais | exemples | GNU FDL
+ressource: Wikipédia, Parallélisme (informatique) | https://fr.wikipedia.org/wiki/Parall%C3%A9lisme_(informatique) | français | article | CC BY-SA
+ressource: Wikipedia, Parallel computing | https://en.wikipedia.org/wiki/Parallel_computing | anglais | article | CC BY-SA
+ressource: Wikipedia, False sharing | https://en.wikipedia.org/wiki/False_sharing | anglais | article | CC BY-SA
+ressource: Documentation de Python, concurrent.futures --- Launching parallel tasks | https://docs.python.org/fr/3.11/library/concurrent.futures.html | français | référence | PSF

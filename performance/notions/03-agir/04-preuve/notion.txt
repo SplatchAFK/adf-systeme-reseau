@@ -1,0 +1,10 @@
+titre: Prouver le gain
+genre: liens
+
+ressource: Learn Go with tests, Iteration | https://quii.gitbook.io/learn-go-with-tests/go-fundamentals/iteration | anglais | cours | MIT
+ressource: tldr, hyperfine | https://github.com/tldr-pages/tldr/blob/main/pages/common/hyperfine.md | anglais | exemples | CC BY
+ressource: Wikipédia, Banc de test | https://fr.wikipedia.org/wiki/Banc_de_test | français | article | CC BY-SA
+ressource: Wikipedia, Benchmark (computing) | https://en.wikipedia.org/wiki/Benchmark_(computing) | anglais | article | CC BY-SA
+ressource: Wikipedia, Benchmarking | https://en.wikipedia.org/wiki/Benchmarking | anglais | article | CC BY-SA
+ressource: Wikipedia, Statistical significance | https://en.wikipedia.org/wiki/Statistical_significance | anglais | article | CC BY-SA
+ressource: Documentation de Python, timeit : Mesurer le temps d'exécution de fragments de code | https://docs.python.org/fr/3.11/library/timeit.html | français | référence | PSF

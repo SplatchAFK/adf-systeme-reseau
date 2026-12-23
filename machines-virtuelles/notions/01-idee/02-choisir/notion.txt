@@ -1,0 +1,12 @@
+titre: Quel logiciel
+genre: liens
+
+ressource: Cahier de l'administrateur Debian, Virtualisation | https://debian-handbook.info/browse/fr-FR/stable/sect.virtualization.html | français | cours | CC BY-SA
+ressource: Wikipédia, Oracle VM VirtualBox | https://fr.wikipedia.org/wiki/Oracle_VM_VirtualBox | français | article | CC BY-SA
+ressource: Wikipédia, QEMU | https://fr.wikipedia.org/wiki/QEMU | français | article | CC BY-SA
+ressource: Wikipédia, Kernel-based Virtual Machine | https://fr.wikipedia.org/wiki/Kernel-based_Virtual_Machine | français | article | CC BY-SA
+ressource: Wikipédia, Hyper-V | https://fr.wikipedia.org/wiki/Hyper-V | français | article | CC BY-SA
+ressource: Wikipedia, Comparison of platform virtualization software | https://en.wikipedia.org/wiki/Comparison_of_platform_virtualization_software | anglais | article | CC BY-SA
+ressource: ArchWiki, VirtualBox | https://wiki.archlinux.org/title/VirtualBox | anglais | référence | GNU FDL
+ressource: ArchWiki, QEMU | https://wiki.archlinux.org/title/QEMU | anglais | référence | GNU FDL
+ressource: Documentation de QEMU, About QEMU | https://www.qemu.org/docs/master/about/index.html | anglais | référence | GPL

@@ -1,0 +1,9 @@
+titre: Les faire se parler
+genre: liens
+
+ressource: Documentation de Kubernetes, Services, équilibrage de charge et réseau | https://kubernetes.io/fr/docs/concepts/services-networking/ | français | cours | CC BY
+ressource: Documentation de Docker, Networking overview | https://docs.docker.com/engine/network/ | anglais | cours | Apache 2.0
+ressource: Documentation de Docker, Bridge network driver | https://docs.docker.com/engine/network/drivers/bridge/ | anglais | cours | Apache 2.0
+ressource: tldr, docker network | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/docker-network.md | français | exemples | CC BY
+ressource: Wikipédia, Redirection de port | https://fr.wikipedia.org/wiki/Redirection_de_port | français | article | CC BY-SA
+ressource: Wikipedia, Port forwarding | https://en.wikipedia.org/wiki/Port_forwarding | anglais | article | CC BY-SA

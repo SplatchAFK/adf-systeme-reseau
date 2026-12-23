@@ -1,0 +1,9 @@
+titre: Éviter les boucles
+genre: liens
+
+ressource: Computer Networks, A Systems Approach, Switched Ethernet | https://book.systemsapproach.org/internetworking/ethernet.html | anglais | cours | CC BY
+ressource: Wikipédia, Spanning Tree Protocol | https://fr.wikipedia.org/wiki/Spanning_Tree_Protocol | français | article | CC BY-SA
+ressource: Wikipédia, Broadcast storm | https://fr.wikipedia.org/wiki/Broadcast_storm | français | article | CC BY-SA
+ressource: Wikipedia, Spanning Tree Protocol | https://en.wikipedia.org/wiki/Spanning_Tree_Protocol | anglais | article | CC BY-SA
+ressource: Wikipedia, Broadcast storm | https://en.wikipedia.org/wiki/Broadcast_storm | anglais | article | CC BY-SA
+ressource: Wikipedia, Switching loop | https://en.wikipedia.org/wiki/Switching_loop | anglais | article | CC BY-SA
