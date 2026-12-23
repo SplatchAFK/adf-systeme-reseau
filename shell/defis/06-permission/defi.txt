@@ -1,8 +1,0 @@
-titre: Porte fermée
-niveau: 1
-consigne: porte.sh donne le drapeau si tu le lances avec ./porte.sh, mais le système refuse. Donne-lui le droit de s'exécuter.
-piece: moteur
-apres: shell/defi-couloir
-apres: shell/defi-fabrique
-notion: shell/droits
-empreinte: 602483b5e1756aaa94f03f439114857ba961c34306356fa7bfe601ac83db1425

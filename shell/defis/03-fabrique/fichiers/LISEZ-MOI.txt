@@ -1,1 +1,0 @@
-Quand c'est prêt, lance : sh porte.sh

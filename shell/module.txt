@@ -2,7 +2,7 @@ id: shell
 genre: cursus
 nom: Le shell
 description: Parler à ton ordinateur avec des mots. Tu l'utilises déjà un peu en ouvrant cet outil.
-version: 0.1.0
+version: 0.1.1
 base: 0.1.0
 groupe: premiers-pas | Premiers pas
 groupe: fichiers | Fichiers et dossiers

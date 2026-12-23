@@ -1,2 +1,0 @@
-page: 24
-signe: T

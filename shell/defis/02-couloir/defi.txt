@@ -1,9 +1,0 @@
-titre: Au bout du couloir
-niveau: 1
-consigne: Quatre chemins, un seul mène au coffre. Déplace-toi de dossier en dossier et lis les panneaux.
-piece: clavier
-apres: shell/defi-bonjour
-lieu: outil
-notion: shell/changer-de-dossier
-notion: shell/ou-suis-je
-empreinte: c355e10a3ff6bc108b8f79ac24cf8b64a307212b5c8d01b9d6e520de97d3ff3a

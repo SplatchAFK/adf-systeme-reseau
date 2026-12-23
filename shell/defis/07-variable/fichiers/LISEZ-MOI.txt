@@ -1,1 +1,0 @@
-Lance : sh porte.sh. Il lit une variable que tu dois lui transmettre.

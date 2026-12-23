@@ -1,2 +1,0 @@
-page: 06
-signe: d

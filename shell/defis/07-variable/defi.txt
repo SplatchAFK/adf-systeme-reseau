@@ -1,7 +1,0 @@
-titre: La saison
-niveau: 2
-consigne: porte.sh s'ouvre si une variable nommée SAISON vaut hiver. L'écrire dans ton terminal ne suffit pas : elle doit passer au programme.
-piece: moteur
-apres: shell/defi-fabrique
-notion: shell/variables
-empreinte: 10affbc3c50427cb1b1c802f7159e5e5a2c18252984f0476e08d828c38d65262
