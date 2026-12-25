@@ -1,7 +1,7 @@
 titre: Disques et copies d'état
 genre: liens
 
-ressource: Cahier de l'administrateur Debian, Virtualisation | https://debian-handbook.info/browse/fr-FR/stable/sect.virtualization.html | français | cours | CC BY-SA
+ressource: Cahier de l'administrateur Debian, Virtualisation | https://debian-handbook.info/browse/fr-FR/stable/sect.virtualization.html | anglais | cours | CC BY-SA
 ressource: tldr, qemu img | https://github.com/tldr-pages/tldr/blob/main/pages/common/qemu-img.md | anglais | exemples | CC BY
 ressource: Wikipédia, Instantané (informatique) | https://fr.wikipedia.org/wiki/Instantan%C3%A9_(informatique) | français | article | CC BY-SA
 ressource: Wikipédia, Copy-on-write | https://fr.wikipedia.org/wiki/Copy-on-write | français | article | CC BY-SA

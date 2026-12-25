@@ -2,7 +2,7 @@ titre: Lire une adresse IPv6
 genre: liens
 
 ressource: Documentation de Python, Introduction au module ipaddress | https://docs.python.org/fr/3.11/howto/ipaddress.html | français | cours | PSF
-ressource: Cahier de l'administrateur Debian, IPv6 | https://debian-handbook.info/browse/fr-FR/stable/sect.ipv6.html | français | cours | CC BY-SA
+ressource: Cahier de l'administrateur Debian, IPv6 | https://debian-handbook.info/browse/fr-FR/stable/sect.ipv6.html | anglais | cours | CC BY-SA
 ressource: Rosetta Code, Parse an IP Address | https://rosettacode.org/wiki/Parse_an_IP_Address | anglais | exemples | GNU FDL
 ressource: Wikipédia, Adresse IPv6 | https://fr.wikipedia.org/wiki/Adresse_IPv6 | français | article | CC BY-SA
 ressource: Wikipédia, Neighbor Discovery Protocol | https://fr.wikipedia.org/wiki/Neighbor_Discovery_Protocol | français | article | CC BY-SA

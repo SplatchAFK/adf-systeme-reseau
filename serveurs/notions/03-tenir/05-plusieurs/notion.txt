@@ -1,7 +1,7 @@
 titre: En gérer plusieurs
 genre: liens
 
-ressource: Cahier de l'administrateur Debian, Installation automatisée | https://debian-handbook.info/browse/fr-FR/stable/sect.automated-installation.html | français | cours | CC BY-SA
+ressource: Cahier de l'administrateur Debian, Installation automatisée | https://debian-handbook.info/browse/fr-FR/stable/sect.automated-installation.html | anglais | cours | CC BY-SA
 ressource: tldr, ansible playbook | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/ansible-playbook.md | français | exemples | CC BY
 ressource: Learn X in Y minutes, Ansible | https://learnxinyminutes.com/ansible/ | anglais | exemples | CC BY-SA
 ressource: Wikipédia, Ansible (logiciel) | https://fr.wikipedia.org/wiki/Ansible_(logiciel) | français | article | CC BY-SA

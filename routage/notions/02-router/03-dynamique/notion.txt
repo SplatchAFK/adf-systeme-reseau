@@ -2,8 +2,8 @@ titre: Des routes qui se trouvent seules
 genre: liens
 
 ressource: Wikilivres, Les protocoles de routage | https://fr.wikibooks.org/wiki/Les_r%C3%A9seaux_informatiques/Les_protocoles_de_routage | français | cours | CC BY-SA
-ressource: Cahier de l'administrateur Debian, Routage dynamique | https://debian-handbook.info/browse/fr-FR/stable/sect.dynamic-routing.html | français | cours | CC BY-SA
 ressource: Computer Networks, A Systems Approach, Routing | https://book.systemsapproach.org/internetworking/routing.html | anglais | cours | CC BY
+ressource: Cahier de l'administrateur Debian, Routage dynamique | https://debian-handbook.info/browse/fr-FR/stable/sect.dynamic-routing.html | anglais | cours | CC BY-SA
 ressource: Rosetta Code, Dijkstra's algorithm | https://rosettacode.org/wiki/Dijkstra's_algorithm | anglais | exemples | GNU FDL
 ressource: Wikipédia, Open Shortest Path First | https://fr.wikipedia.org/wiki/Open_Shortest_Path_First | français | article | CC BY-SA
 ressource: Wikipédia, Routing Information Protocol | https://fr.wikipedia.org/wiki/Routing_Information_Protocol | français | article | CC BY-SA

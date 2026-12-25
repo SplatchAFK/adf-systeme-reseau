@@ -1,7 +1,7 @@
 titre: L'ordre des règles
 genre: liens
 
-ressource: Cahier de l'administrateur Debian, Pare-feu ou filtre de paquets | https://debian-handbook.info/browse/fr-FR/stable/sect.firewall-packet-filtering.html | français | cours | CC BY-SA
+ressource: Cahier de l'administrateur Debian, Pare-feu ou filtre de paquets | https://debian-handbook.info/browse/fr-FR/stable/sect.firewall-packet-filtering.html | anglais | cours | CC BY-SA
 ressource: Wikipédia, Iptables | https://fr.wikipedia.org/wiki/Iptables | français | article | CC BY-SA
 ressource: Wikipédia, Packet Filter | https://fr.wikipedia.org/wiki/Packet_Filter | français | article | CC BY-SA
 ressource: Wikipedia, Iptables | https://en.wikipedia.org/wiki/Iptables | anglais | article | CC BY-SA

@@ -2,7 +2,7 @@ id: droits
 genre: cursus
 nom: Fichiers, droits et utilisateurs
 description: Qui a le droit de faire quoi sur une machine.
-version: 0.1.0
+version: 0.1.1
 base: 0.1.0
 groupe: lire | Lire des droits
 groupe: changer | Changer sans danger

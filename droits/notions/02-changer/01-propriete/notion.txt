@@ -2,7 +2,7 @@ titre: Donner un fichier à quelqu'un
 genre: liens
 
 ressource: Linux Goffinet, Permissions Linux | https://linux.goffinet.org/administration/securite-locale/permissions-linux/ | français | cours | CC BY-SA
-ressource: Cahier de l'administrateur Debian, Gestion des droits | https://debian-handbook.info/browse/fr-FR/stable/sect.rights-management.html | français | cours | CC BY-SA
+ressource: Cahier de l'administrateur Debian, Gestion des droits | https://debian-handbook.info/browse/fr-FR/stable/sect.rights-management.html | anglais | cours | CC BY-SA
 ressource: tldr, chown | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/chown.md | français | exemples | CC BY
 ressource: tldr, chgrp | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/chgrp.md | français | exemples | CC BY
 ressource: Wikipédia, Chown | https://fr.wikipedia.org/wiki/Chown | français | article | CC BY-SA

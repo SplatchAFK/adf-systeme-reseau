@@ -7,4 +7,4 @@ ressource: Wikipédia, Thread (informatique) | https://fr.wikipedia.org/wiki/Thr
 ressource: Wikipédia, Exclusion mutuelle | https://fr.wikipedia.org/wiki/Exclusion_mutuelle | français | article | CC BY-SA
 ressource: Wikipédia, Interblocage | https://fr.wikipedia.org/wiki/Interblocage | français | article | CC BY-SA
 ressource: Wikipédia, Situation de compétition | https://fr.wikipedia.org/wiki/Situation_de_comp%C3%A9tition | français | article | CC BY-SA
-ressource: Documentation de Python, threading : Parallélisme basé sur les fils d’exécution (threads) | https://docs.python.org/fr/3.11/library/threading.html | français | référence | PSF
+ressource: Documentation de Python, threading : Parallélisme basé sur les fils d’exécution (threads) | https://docs.python.org/fr/3.11/library/threading.html | anglais | référence | PSF

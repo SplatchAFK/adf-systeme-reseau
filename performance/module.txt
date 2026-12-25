@@ -2,7 +2,7 @@ id: performance
 genre: cursus
 nom: Mesurer et accélérer
 description: Trouver ce qui est lent avant de changer quoi que ce soit.
-version: 0.1.0
+version: 0.1.1
 base: 0.1.0
 groupe: mesurer | Mesurer
 groupe: comprendre | Comprendre

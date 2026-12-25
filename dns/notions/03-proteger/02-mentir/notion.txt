@@ -1,7 +1,7 @@
 titre: Réponses truquées
 genre: liens
 
-ressource: Cahier de l'administrateur Debian, Serveur de noms (DNS) | https://debian-handbook.info/browse/fr-FR/stable/sect.domain-name-servers.html | français | cours | CC BY-SA
+ressource: Cahier de l'administrateur Debian, Serveur de noms (DNS) | https://debian-handbook.info/browse/fr-FR/stable/sect.domain-name-servers.html | anglais | cours | CC BY-SA
 ressource: Wikipédia, Empoisonnement du cache DNS | https://fr.wikipedia.org/wiki/Empoisonnement_du_cache_DNS | français | article | CC BY-SA
 ressource: Wikipédia, Domain Name System Security Extensions | https://fr.wikipedia.org/wiki/Domain_Name_System_Security_Extensions | français | article | CC BY-SA
 ressource: Wikipedia, DNS spoofing | https://en.wikipedia.org/wiki/DNS_spoofing | anglais | article | CC BY-SA

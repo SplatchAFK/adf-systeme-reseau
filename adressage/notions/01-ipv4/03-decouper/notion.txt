@@ -7,4 +7,4 @@ ressource: Computer Networks, A Systems Approach, Internet (IP) | https://boo
 ressource: Rosetta Code, Canonicalize CIDR | https://rosettacode.org/wiki/Canonicalize_CIDR | anglais | exemples | GNU FDL
 ressource: tldr, ipcalc | https://github.com/tldr-pages/tldr/blob/main/pages/common/ipcalc.md | anglais | exemples | CC BY
 ressource: Wikipedia, Classless Inter-Domain Routing | https://en.wikipedia.org/wiki/Classless_Inter-Domain_Routing | anglais | article | CC BY-SA
-ressource: Documentation de Python, ipaddress : Bibliothèque de manipulation IPv4/IPv6 | https://docs.python.org/fr/3.11/library/ipaddress.html | français | référence | PSF
+ressource: Documentation de Python, ipaddress : Bibliothèque de manipulation IPv4/IPv6 | https://docs.python.org/fr/3.11/library/ipaddress.html | anglais | référence | PSF

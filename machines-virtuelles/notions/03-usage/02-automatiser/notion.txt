@@ -1,7 +1,7 @@
 titre: La recréer en une commande
 genre: liens
 
-ressource: Cahier de l'administrateur Debian, Installation automatisée | https://debian-handbook.info/browse/fr-FR/stable/sect.automated-installation.html | français | cours | CC BY-SA
+ressource: Cahier de l'administrateur Debian, Installation automatisée | https://debian-handbook.info/browse/fr-FR/stable/sect.automated-installation.html | anglais | cours | CC BY-SA
 ressource: tldr, vagrant | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/vagrant.md | français | exemples | CC BY
 ressource: tldr, virsh | https://github.com/tldr-pages/tldr/blob/main/pages/common/virsh.md | anglais | exemples | CC BY
 ressource: Wikipédia, Vagrant | https://fr.wikipedia.org/wiki/Vagrant | français | article | CC BY-SA

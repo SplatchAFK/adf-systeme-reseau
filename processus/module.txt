@@ -2,7 +2,7 @@ id: processus
 genre: cursus
 nom: Les programmes en cours
 description: Voir, arrêter et surveiller ce qui tourne.
-version: 0.1.0
+version: 0.1.1
 base: 0.1.0
 groupe: observer | Observer
 groupe: agir | Agir

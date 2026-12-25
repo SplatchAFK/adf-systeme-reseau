@@ -1,7 +1,7 @@
 titre: Quel logiciel
 genre: liens
 
-ressource: Cahier de l'administrateur Debian, Virtualisation | https://debian-handbook.info/browse/fr-FR/stable/sect.virtualization.html | français | cours | CC BY-SA
+ressource: Cahier de l'administrateur Debian, Virtualisation | https://debian-handbook.info/browse/fr-FR/stable/sect.virtualization.html | anglais | cours | CC BY-SA
 ressource: Wikipédia, Oracle VM VirtualBox | https://fr.wikipedia.org/wiki/Oracle_VM_VirtualBox | français | article | CC BY-SA
 ressource: Wikipédia, QEMU | https://fr.wikipedia.org/wiki/QEMU | français | article | CC BY-SA
 ressource: Wikipédia, Kernel-based Virtual Machine | https://fr.wikipedia.org/wiki/Kernel-based_Virtual_Machine | français | article | CC BY-SA

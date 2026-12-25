@@ -2,7 +2,7 @@ titre: DHCP
 genre: liens
 
 ressource: Wikilivres, L'obtention d'une IPv4 : le protocole DHCP | https://fr.wikibooks.org/wiki/Les_r%C3%A9seaux_informatiques/L'obtention_d'une_IPv4_:_le_protocole_DHCP | français | cours | CC BY-SA
-ressource: Cahier de l'administrateur Debian, DHCP | https://debian-handbook.info/browse/fr-FR/stable/sect.dhcp.html | français | cours | CC BY-SA
+ressource: Cahier de l'administrateur Debian, DHCP | https://debian-handbook.info/browse/fr-FR/stable/sect.dhcp.html | anglais | cours | CC BY-SA
 ressource: Wikipédia, Dynamic Host Configuration Protocol | https://fr.wikipedia.org/wiki/Dynamic_Host_Configuration_Protocol | français | article | CC BY-SA
 ressource: Wikipedia, Dynamic Host Configuration Protocol | https://en.wikipedia.org/wiki/Dynamic_Host_Configuration_Protocol | anglais | article | CC BY-SA
 ressource: Wikipedia, Link-local address | https://en.wikipedia.org/wiki/Link-local_address | anglais | article | CC BY-SA

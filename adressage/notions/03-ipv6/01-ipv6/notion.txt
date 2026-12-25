@@ -1,8 +1,8 @@
 titre: Pourquoi IPv6
 genre: liens
 
-ressource: Cahier de l'administrateur Debian, IPv6 | https://debian-handbook.info/browse/fr-FR/stable/sect.ipv6.html | français | cours | CC BY-SA
 ressource: Computer Networks, A Systems Approach, IP Version 6 | https://book.systemsapproach.org/scaling/ipv6.html | anglais | cours | CC BY
+ressource: Cahier de l'administrateur Debian, IPv6 | https://debian-handbook.info/browse/fr-FR/stable/sect.ipv6.html | anglais | cours | CC BY-SA
 ressource: Wikipédia, IPv6 | https://fr.wikipedia.org/wiki/IPv6 | français | article | CC BY-SA
 ressource: Wikipédia, Épuisement des adresses IPv4 | https://fr.wikipedia.org/wiki/%C3%89puisement_des_adresses_IPv4 | français | article | CC BY-SA
 ressource: Wikipédia, Transition d'IPv4 vers IPv6 | https://fr.wikipedia.org/wiki/Transition_d'IPv4_vers_IPv6 | français | article | CC BY-SA

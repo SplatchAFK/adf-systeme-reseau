@@ -7,4 +7,4 @@ ressource: Rosetta Code, Parallel calculations | https://rosettacode.org/wiki/Pa
 ressource: Wikipédia, Parallélisme (informatique) | https://fr.wikipedia.org/wiki/Parall%C3%A9lisme_(informatique) | français | article | CC BY-SA
 ressource: Wikipedia, Parallel computing | https://en.wikipedia.org/wiki/Parallel_computing | anglais | article | CC BY-SA
 ressource: Wikipedia, False sharing | https://en.wikipedia.org/wiki/False_sharing | anglais | article | CC BY-SA
-ressource: Documentation de Python, concurrent.futures --- Launching parallel tasks | https://docs.python.org/fr/3.11/library/concurrent.futures.html | français | référence | PSF
+ressource: Documentation de Python, concurrent.futures --- Launching parallel tasks | https://docs.python.org/fr/3.11/library/concurrent.futures.html | anglais | référence | PSF

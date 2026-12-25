@@ -1,8 +1,8 @@
 titre: Quand on attend le disque ou le réseau
 genre: liens
 
-ressource: web.dev, Learn Performance | https://web.dev/learn/performance/?hl=fr | français | cours | CC BY
 ressource: System Design Primer, Latency numbers every programmer should know | https://github.com/donnemartin/system-design-primer#latency-numbers-every-programmer-should-know | anglais | cours | CC BY
+ressource: web.dev, Learn Performance | https://web.dev/learn/performance/ | anglais | cours | CC BY
 ressource: Wikipédia, Latence (informatique) | https://fr.wikipedia.org/wiki/Latence_(informatique) | français | article | CC BY-SA
 ressource: Wikipédia, File d'attente | https://fr.wikipedia.org/wiki/File_d'attente | français | article | CC BY-SA
 ressource: Wikipedia, Input/output | https://en.wikipedia.org/wiki/Input/output | anglais | article | CC BY-SA

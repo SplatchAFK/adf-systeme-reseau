@@ -2,7 +2,7 @@
 
 La sélection et le classement des liens ont été faits pour ce projet. Aucun texte, exercice ou image des sites cités n'est recopié : seuls le titre des pages et leur adresse apparaissent.
 
-Dernière mise à jour : 24/12/2026. Licences lues sur ces pages :
+Dernière mise à jour : 25/12/2026. Licences lues sur ces pages :
 
 - https://docs.python.org/fr/3.11/ : PSF, https://docs.python.org/fr/3.11/license.html
 - https://github.com/donnemartin/system-design-primer : CC BY, https://github.com/donnemartin/system-design-primer/blob/master/LICENSE.txt

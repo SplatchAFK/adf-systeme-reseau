@@ -1,8 +1,8 @@
 titre: Machine ou conteneur
 genre: liens
 
-ressource: Cahier de l'administrateur Debian, Virtualisation | https://debian-handbook.info/browse/fr-FR/stable/sect.virtualization.html | français | cours | CC BY-SA
 ressource: Documentation de Docker, What is a container? | https://docs.docker.com/get-started/docker-concepts/the-basics/what-is-a-container/ | anglais | cours | Apache 2.0
+ressource: Cahier de l'administrateur Debian, Virtualisation | https://debian-handbook.info/browse/fr-FR/stable/sect.virtualization.html | anglais | cours | CC BY-SA
 ressource: Wikipédia, Conteneur (informatique) | https://fr.wikipedia.org/wiki/Conteneur_(informatique) | français | article | CC BY-SA
 ressource: Wikipédia, Paravirtualisation | https://fr.wikipedia.org/wiki/Paravirtualisation | français | article | CC BY-SA
 ressource: Wikipedia, OS-level virtualization | https://en.wikipedia.org/wiki/OS-level_virtualization | anglais | article | CC BY-SA

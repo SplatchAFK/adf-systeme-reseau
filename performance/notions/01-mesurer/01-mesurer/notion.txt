@@ -1,7 +1,7 @@
 titre: Mesurer avant de toucher
 genre: liens
 
-ressource: Documentation de Python, The Python Profilers | https://docs.python.org/fr/3.11/library/profile.html | français | cours | PSF
+ressource: Documentation de Python, The Python Profilers | https://docs.python.org/fr/3.11/library/profile.html | anglais | cours | PSF
 ressource: System Design Primer | https://github.com/donnemartin/system-design-primer | anglais | cours | CC BY
 ressource: tldr, time | https://github.com/tldr-pages/tldr/blob/main/pages/common/time.md | anglais | exemples | CC BY
 ressource: tldr, hyperfine | https://github.com/tldr-pages/tldr/blob/main/pages/common/hyperfine.md | anglais | exemples | CC BY

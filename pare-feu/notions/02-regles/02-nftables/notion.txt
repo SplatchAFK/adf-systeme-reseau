@@ -1,7 +1,7 @@
 titre: Le filtre de Linux
 genre: liens
 
-ressource: Cahier de l'administrateur Debian, Pare-feu ou filtre de paquets | https://debian-handbook.info/browse/fr-FR/stable/sect.firewall-packet-filtering.html | français | cours | CC BY-SA
+ressource: Cahier de l'administrateur Debian, Pare-feu ou filtre de paquets | https://debian-handbook.info/browse/fr-FR/stable/sect.firewall-packet-filtering.html | anglais | cours | CC BY-SA
 ressource: tldr, nft | https://github.com/tldr-pages/tldr/blob/main/pages/linux/nft.md | anglais | exemples | CC BY
 ressource: tldr, iptables | https://github.com/tldr-pages/tldr/blob/main/pages/linux/iptables.md | anglais | exemples | CC BY
 ressource: Wikipédia, Nftables | https://fr.wikipedia.org/wiki/Nftables | français | article | CC BY-SA
