@@ -1,0 +1,11 @@
+titre: Pouvoir partir
+genre: liens
+
+ressource: Glossaire du cloud natif, CNCF, Portabilité | https://glossary.cncf.io/fr/portability/ | français | cours | CC BY
+ressource: Les 12 facteurs, The Twelve-Factor App | https://12factor.net/fr/dev-prod-parity | français | cours | MIT
+ressource: Documentation d'Azure, Qu’est-ce que le service Sauvegarde Azure ? | https://learn.microsoft.com/fr-fr/azure/backup/backup-overview | français | cours | CC BY
+ressource: Wikipédia, Enfermement propriétaire | https://fr.wikipedia.org/wiki/Enfermement_propri%C3%A9taire | français | article | CC BY-SA
+ressource: Wikipédia, Nextcloud | https://fr.wikipedia.org/wiki/Nextcloud | français | article | CC BY-SA
+ressource: Wikipedia, Vendor lock-in | https://en.wikipedia.org/wiki/Vendor_lock-in | anglais | article | CC BY-SA
+ressource: Wikipedia, Data portability | https://en.wikipedia.org/wiki/Data_portability | anglais | article | CC BY-SA
+ressource: Wikipedia, Multicloud | https://en.wikipedia.org/wiki/Multicloud | anglais | article | CC BY-SA

@@ -1,0 +1,11 @@
+titre: Des conteneurs qui se relèvent seuls
+genre: liens
+
+ressource: Glossaire du cloud natif, CNCF, Orchestration de conteneurs | https://glossary.cncf.io/fr/container-orchestration/ | français | cours | CC BY
+ressource: Glossaire du cloud natif, CNCF, Auto-réparant | https://glossary.cncf.io/fr/self-healing/ | français | cours | CC BY
+ressource: Glossaire du cloud natif, CNCF, Kubernetes | https://glossary.cncf.io/fr/kubernetes/ | français | cours | CC BY
+ressource: Documentation de Kubernetes, Apprendre les bases de Kubernetes | https://kubernetes.io/fr/docs/tutorials/kubernetes-basics/ | français | cours | CC BY
+ressource: Glossaire du cloud natif, CNCF, Pod | https://glossary.cncf.io/fr/pod/ | français | cours | CC BY
+ressource: Documentation de Kubernetes, Overview | https://kubernetes.io/docs/concepts/overview/what-is-kubernetes/ | anglais | cours | CC BY
+ressource: Wikipédia, Kubernetes | https://fr.wikipedia.org/wiki/Kubernetes | français | article | CC BY-SA
+ressource: Wikipedia, Orchestration (computing) | https://en.wikipedia.org/wiki/Orchestration_(computing) | anglais | article | CC BY-SA

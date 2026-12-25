@@ -1,0 +1,11 @@
+titre: Donner le moins de droits possible
+genre: liens
+
+ressource: Documentation d'Azure, Qu’est-ce que le contrôle d’accès en fonction du rôle Azure (RBAC Azure) ? | https://learn.microsoft.com/fr-fr/azure/role-based-access-control/overview | français | cours | CC BY
+ressource: Documentation d'Azure, Meilleures pratiques pour Azure RBAC | https://learn.microsoft.com/fr-fr/azure/role-based-access-control/best-practices | français | cours | CC BY
+ressource: Glossaire du cloud natif, CNCF, Contrôle d'accès basé sur les rôles (RBAC) | https://glossary.cncf.io/fr/role-based-access-control/ | français | cours | CC BY
+ressource: Wikipédia, Gestion des identités et des accès | https://fr.wikipedia.org/wiki/Gestion_des_identit%C3%A9s_et_des_acc%C3%A8s | français | article | CC BY-SA
+ressource: Wikipédia, Principe de moindre privilège | https://fr.wikipedia.org/wiki/Principe_de_moindre_privil%C3%A8ge | français | article | CC BY-SA
+ressource: Wikipedia, Identity and access management | https://en.wikipedia.org/wiki/Identity_and_access_management | anglais | article | CC BY-SA
+ressource: Wikipedia, Principle of least privilege | https://en.wikipedia.org/wiki/Principle_of_least_privilege | anglais | article | CC BY-SA
+ressource: OWASP Cheat Sheets, Secrets Management Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html | anglais | référence | CC BY-SA

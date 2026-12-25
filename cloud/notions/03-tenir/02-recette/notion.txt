@@ -1,0 +1,13 @@
+titre: Décrire ses machines dans un fichier
+genre: liens
+
+ressource: Glossaire du cloud natif, CNCF, Infrastructure en tant que code | https://glossary.cncf.io/fr/infrastructure-as-code/ | français | cours | CC BY
+ressource: Glossaire du cloud natif, CNCF, Infrastructure immuable | https://glossary.cncf.io/fr/immutable-infrastructure/ | français | cours | CC BY
+ressource: Les 12 facteurs, The Twelve-Factor App | https://12factor.net/fr/config | français | cours | MIT
+ressource: tldr, terraform | https://github.com/tldr-pages/tldr/blob/main/pages/common/terraform.md | anglais | exemples | CC BY
+ressource: tldr, ansible playbook | https://github.com/tldr-pages/tldr/blob/main/pages/common/ansible-playbook.md | anglais | exemples | CC BY
+ressource: Wikipédia, Infrastructure as code | https://fr.wikipedia.org/wiki/Infrastructure_as_code | français | article | CC BY-SA
+ressource: Wikipédia, Terraform (logiciel) | https://fr.wikipedia.org/wiki/Terraform_(logiciel) | français | article | CC BY-SA
+ressource: Wikipédia, Ansible (logiciel) | https://fr.wikipedia.org/wiki/Ansible_(logiciel) | français | article | CC BY-SA
+ressource: Wikipedia, Infrastructure as code | https://en.wikipedia.org/wiki/Infrastructure_as_code | anglais | article | CC BY-SA
+ressource: Wikipedia, OpenTofu | https://en.wikipedia.org/wiki/OpenTofu | anglais | article | CC BY-SA

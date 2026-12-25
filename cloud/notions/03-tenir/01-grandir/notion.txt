@@ -1,0 +1,12 @@
+titre: Grandir et rétrécir tout seul
+genre: liens
+
+ressource: Glossaire du cloud natif, CNCF, Mise à l'échelle automatique (Autoscaling) | https://glossary.cncf.io/fr/auto-scaling/ | français | cours | CC BY
+ressource: Glossaire du cloud natif, CNCF, Mise à l'échelle horizontale (Horizontal Scaling) | https://glossary.cncf.io/fr/horizontal-scaling/ | français | cours | CC BY
+ressource: Glossaire du cloud natif, CNCF, Mise à l'échelle verticale (vertical scaling) | https://glossary.cncf.io/fr/vertical-scaling/ | français | cours | CC BY
+ressource: Documentation d'Azure, Qu’est-ce qu’Azure Load Balancer ? | https://learn.microsoft.com/fr-fr/azure/load-balancer/load-balancer-overview | français | cours | CC BY
+ressource: Les 12 facteurs, The Twelve-Factor App | https://12factor.net/fr/concurrency | français | cours | MIT
+ressource: System Design Primer | https://github.com/donnemartin/system-design-primer | anglais | cours | CC BY
+ressource: Wikipédia, Répartition de charge | https://fr.wikipedia.org/wiki/R%C3%A9partition_de_charge | français | article | CC BY-SA
+ressource: Wikipédia, Extensibilité | https://fr.wikipedia.org/wiki/Extensibilit%C3%A9 | français | article | CC BY-SA
+ressource: Wikipedia, Load balancing (computing) | https://en.wikipedia.org/wiki/Load_balancing_(computing) | anglais | article | CC BY-SA

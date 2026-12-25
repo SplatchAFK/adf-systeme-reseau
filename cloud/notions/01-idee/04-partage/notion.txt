@@ -1,0 +1,11 @@
+titre: Qui protège quoi
+genre: liens
+
+ressource: Documentation d'Azure, Responsabilité partagée dans le cloud | https://learn.microsoft.com/fr-fr/azure/security/fundamentals/shared-responsibility | français | cours | CC BY
+ressource: Glossaire du cloud natif, CNCF, Sécurité Cloud Native | https://glossary.cncf.io/fr/cloud-native-security/ | français | cours | CC BY
+ressource: Glossaire du cloud natif, CNCF, Architecture zéro confiance | https://glossary.cncf.io/fr/zero-trust-architecture/ | français | cours | CC BY
+ressource: Wikipédia, Sécurité du cloud | https://fr.wikipedia.org/wiki/S%C3%A9curit%C3%A9_du_cloud | français | article | CC BY-SA
+ressource: Wikipédia, Service-level agreement | https://fr.wikipedia.org/wiki/Service-level_agreement | français | article | CC BY-SA
+ressource: Wikipedia, Cloud computing security | https://en.wikipedia.org/wiki/Cloud_computing_security | anglais | article | CC BY-SA
+ressource: Wikipedia, Service-level agreement | https://en.wikipedia.org/wiki/Service-level_agreement | anglais | article | CC BY-SA
+ressource: OWASP Cheat Sheets, Cloud Architecture Security Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Secure_Cloud_Architecture_Cheat_Sheet.html | anglais | référence | CC BY-SA

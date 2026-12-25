@@ -1,0 +1,10 @@
+id: cloud
+genre: cursus
+nom: Le cloud
+description: Louer des machines et des services au lieu de les acheter, en gardant la main.
+version: 0.1.0
+base: 0.1.0
+groupe: idee | Comprendre
+groupe: utiliser | S'en servir
+groupe: tenir | Tenir la charge
+groupe: garder | Garder la main

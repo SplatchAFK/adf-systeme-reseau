@@ -1,0 +1,9 @@
+titre: Éviter la mauvaise surprise sur la facture
+genre: liens
+
+ressource: Documentation d'Azure, Qu’est-ce que Microsoft Cost Management ? | https://learn.microsoft.com/fr-fr/azure/cost-management-billing/costs/overview-cost-management | français | cours | CC BY
+ressource: Glossaire du cloud natif, CNCF, Capacité de mise à l'échelle (scalabilité) | https://glossary.cncf.io/fr/scalability/ | français | cours | CC BY
+ressource: Wikipédia, Coût du cycle de vie | https://fr.wikipedia.org/wiki/Co%C3%BBt_du_cycle_de_vie | français | article | CC BY-SA
+ressource: Wikipedia, Utility computing | https://en.wikipedia.org/wiki/Utility_computing | anglais | article | CC BY-SA
+ressource: Wikipedia, Total cost of ownership | https://en.wikipedia.org/wiki/Total_cost_of_ownership | anglais | article | CC BY-SA
+ressource: Wikipedia, Capacity planning | https://en.wikipedia.org/wiki/Capacity_planning | anglais | article | CC BY-SA

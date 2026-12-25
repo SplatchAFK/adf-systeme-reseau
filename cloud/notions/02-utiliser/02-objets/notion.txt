@@ -1,0 +1,10 @@
+titre: Ranger des fichiers par millions
+genre: liens
+
+ressource: Documentation d'Azure, Présentation du Stockage Blob Azure | https://learn.microsoft.com/fr-fr/azure/storage/blobs/storage-blobs-introduction | français | cours | CC BY
+ressource: Documentation d'Azure, Niveaux d’accès pour les données d’objets blob | https://learn.microsoft.com/fr-fr/azure/storage/blobs/access-tiers-overview | français | cours | CC BY
+ressource: tldr, rclone | https://github.com/tldr-pages/tldr/blob/main/pages/common/rclone.md | anglais | exemples | CC BY
+ressource: Wikipédia, Stockage objet | https://fr.wikipedia.org/wiki/Stockage_objet | français | article | CC BY-SA
+ressource: Wikipedia, Object storage | https://en.wikipedia.org/wiki/Object_storage | anglais | article | CC BY-SA
+ressource: Wikipedia, Amazon S3 | https://en.wikipedia.org/wiki/Amazon_S3 | anglais | article | CC BY-SA
+ressource: Wikipedia, Cloud storage | https://en.wikipedia.org/wiki/Cloud_storage | anglais | article | CC BY-SA

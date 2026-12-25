@@ -1,0 +1,12 @@
+titre: Louer une machine, un service ou un logiciel
+genre: liens
+
+ressource: Glossaire du cloud natif, CNCF, Infrastructure en tant que Service (IaaS) | https://glossary.cncf.io/fr/infrastructure-as-a-service/ | français | cours | CC BY
+ressource: Glossaire du cloud natif, CNCF, Abstraction | https://glossary.cncf.io/fr/abstraction/ | français | cours | CC BY
+ressource: Les 12 facteurs, The Twelve-Factor App | https://12factor.net/fr/backing-services | français | cours | MIT
+ressource: Wikipédia, Infrastructure as a service | https://fr.wikipedia.org/wiki/Infrastructure_as_a_service | français | article | CC BY-SA
+ressource: Wikipédia, Platform as a service | https://fr.wikipedia.org/wiki/Platform_as_a_service | français | article | CC BY-SA
+ressource: Wikipédia, Software as a service | https://fr.wikipedia.org/wiki/Software_as_a_service | français | article | CC BY-SA
+ressource: Wikipedia, Platform as a service | https://en.wikipedia.org/wiki/Platform_as_a_service | anglais | article | CC BY-SA
+ressource: Wikipedia, Software as a service | https://en.wikipedia.org/wiki/Software_as_a_service | anglais | article | CC BY-SA
+ressource: Wikipedia, As a service | https://en.wikipedia.org/wiki/As_a_service | anglais | article | CC BY-SA

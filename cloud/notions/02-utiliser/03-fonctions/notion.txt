@@ -1,0 +1,11 @@
+titre: Du code sans serveur à gérer
+genre: liens
+
+ressource: Glossaire du cloud natif, CNCF, Serverless | https://glossary.cncf.io/fr/serverless/ | français | cours | CC BY
+ressource: Glossaire du cloud natif, CNCF, Fonction en tant que Service (FaaS) | https://glossary.cncf.io/fr/function-as-a-service/ | français | cours | CC BY
+ressource: Documentation d'Azure, Qu’est-ce que Azure Functions ? | https://learn.microsoft.com/fr-fr/azure/azure-functions/functions-overview | français | cours | CC BY
+ressource: Glossaire du cloud natif, CNCF, Architecture orientée événements (Event-Driven Architecture) | https://glossary.cncf.io/fr/event-driven-architecture/ | français | cours | CC BY
+ressource: Glossaire du cloud natif, CNCF, WebAssembly | https://glossary.cncf.io/fr/webassembly/ | français | cours | CC BY
+ressource: Wikipédia, Informatique sans serveur | https://fr.wikipedia.org/wiki/Informatique_sans_serveur | français | article | CC BY-SA
+ressource: Wikipedia, Serverless computing | https://en.wikipedia.org/wiki/Serverless_computing | anglais | article | CC BY-SA
+ressource: Wikipedia, Function as a service | https://en.wikipedia.org/wiki/Function_as_a_service | anglais | article | CC BY-SA

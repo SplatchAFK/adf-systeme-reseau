@@ -1,0 +1,11 @@
+titre: Le cloud, c'est quoi
+genre: liens
+
+ressource: Glossaire du cloud natif, CNCF, Cloud computing | https://glossary.cncf.io/fr/cloud-computing/ | français | cours | CC BY
+ressource: Glossaire du cloud natif, CNCF, Centre de données (Datacenter) | https://glossary.cncf.io/fr/data-center/ | français | cours | CC BY
+ressource: Documentation d'Azure, Machines virtuelles dans Azure | https://learn.microsoft.com/fr-fr/azure/virtual-machines/overview | français | cours | CC BY
+ressource: Glossaire du cloud natif, CNCF, Virtualisation | https://glossary.cncf.io/fr/virtualization/ | français | cours | CC BY
+ressource: Wikipédia, Cloud computing | https://fr.wikipedia.org/wiki/Cloud_computing | français | article | CC BY-SA
+ressource: Wikipédia, Centre de données | https://fr.wikipedia.org/wiki/Centre_de_donn%C3%A9es | français | article | CC BY-SA
+ressource: Wikipedia, Cloud computing | https://en.wikipedia.org/wiki/Cloud_computing | anglais | article | CC BY-SA
+ressource: Wikipedia, Data center | https://en.wikipedia.org/wiki/Data_center | anglais | article | CC BY-SA

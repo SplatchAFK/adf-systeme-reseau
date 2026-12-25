@@ -1,0 +1,12 @@
+titre: Où sont vraiment tes données
+genre: liens
+
+ressource: Documentation d'Azure, Qu’est-ce que les régions Azure ? | https://learn.microsoft.com/fr-fr/azure/reliability/regions-overview | français | cours | CC BY
+ressource: Documentation d'Azure, Qu’est-ce que les zones de disponibilité ? | https://learn.microsoft.com/fr-fr/azure/reliability/availability-zones-overview | français | cours | CC BY
+ressource: Glossaire du cloud natif, CNCF, Informatique en périphérie (Edge Computing) | https://glossary.cncf.io/fr/edge-computing/ | français | cours | CC BY
+ressource: Wikipédia, Souveraineté numérique | https://fr.wikipedia.org/wiki/Souverainet%C3%A9_num%C3%A9rique | français | article | CC BY-SA
+ressource: Wikipédia, Règlement général sur la protection des données | https://fr.wikipedia.org/wiki/R%C3%A8glement_g%C3%A9n%C3%A9ral_sur_la_protection_des_donn%C3%A9es | français | article | CC BY-SA
+ressource: Wikipédia, CLOUD Act | https://fr.wikipedia.org/wiki/CLOUD_Act | français | article | CC BY-SA
+ressource: Wikipedia, Data sovereignty | https://en.wikipedia.org/wiki/Data_sovereignty | anglais | article | CC BY-SA
+ressource: Wikipedia, Data localization | https://en.wikipedia.org/wiki/Data_localization | anglais | article | CC BY-SA
+ressource: Wikipedia, CLOUD Act | https://en.wikipedia.org/wiki/CLOUD_Act | anglais | article | CC BY-SA

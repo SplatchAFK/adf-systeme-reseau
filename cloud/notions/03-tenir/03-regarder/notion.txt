@@ -1,0 +1,11 @@
+titre: Savoir ce qui se passe
+genre: liens
+
+ressource: Glossaire du cloud natif, CNCF, Observabilité | https://glossary.cncf.io/fr/observability/ | français | cours | CC BY
+ressource: Glossaire du cloud natif, CNCF, Ingénierie de la fiabilité des sites (SRE) | https://glossary.cncf.io/fr/site-reliability-engineering/ | français | cours | CC BY
+ressource: Documentation d'Azure, Vue d’ensemble d’Azure Monitor | https://learn.microsoft.com/fr-fr/azure/azure-monitor/overview | français | cours | CC BY
+ressource: Les 12 facteurs, The Twelve-Factor App | https://12factor.net/fr/logs | français | cours | MIT
+ressource: School of SRE, Prerequisites | https://linkedin.github.io/school-of-sre/level101/metrics_and_monitoring/introduction/ | anglais | cours | CC BY
+ressource: Wikipédia, Prometheus (logiciel) | https://fr.wikipedia.org/wiki/Prometheus_(logiciel) | français | article | CC BY-SA
+ressource: Wikipedia, Observability (software) | https://en.wikipedia.org/wiki/Observability_(software) | anglais | article | CC BY-SA
+ressource: Wikipedia, Prometheus (software) | https://en.wikipedia.org/wiki/Prometheus_(software) | anglais | article | CC BY-SA

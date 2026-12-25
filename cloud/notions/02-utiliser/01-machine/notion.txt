@@ -1,0 +1,12 @@
+titre: Louer une machine
+genre: liens
+
+ressource: Documentation d'Azure, Machines virtuelles dans Azure | https://learn.microsoft.com/fr-fr/azure/virtual-machines/linux/overview | français | cours | CC BY
+ressource: Glossaire du cloud natif, CNCF, Machine virtuelle | https://glossary.cncf.io/fr/virtual-machine/ | français | cours | CC BY
+ressource: Glossaire du cloud natif, CNCF, Machine physique (bare metal) | https://glossary.cncf.io/fr/bare-metal-machine/ | français | cours | CC BY
+ressource: Wikipédia, Serveur dédié virtuel | https://fr.wikipedia.org/wiki/Serveur_d%C3%A9di%C3%A9_virtuel | français | article | CC BY-SA
+ressource: Wikipédia, OpenStack | https://fr.wikipedia.org/wiki/OpenStack | français | article | CC BY-SA
+ressource: Wikipedia, Virtual private server | https://en.wikipedia.org/wiki/Virtual_private_server | anglais | article | CC BY-SA
+ressource: Wikipedia, Cloud-init | https://en.wikipedia.org/wiki/Cloud-init | anglais | article | CC BY-SA
+ressource: Wikipedia, OpenStack | https://en.wikipedia.org/wiki/OpenStack | anglais | article | CC BY-SA
+ressource: ArchWiki, Cloud-init | https://wiki.archlinux.org/title/Cloud-init | anglais | référence | GNU FDL
