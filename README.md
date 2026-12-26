@@ -5,6 +5,7 @@ Une famille de modules de l'Atlas des fous : le terminal, les systèmes, les ser
 | Dossier | Contenu |
 |---|---|
 | `adressage` | Adresses et sous-réseaux |
+| `cloud` | Le cloud |
 | `routage` | Commuter et router |
 | `conteneurs` | Les conteneurs |
 | `noyau` | Dans le noyau |
